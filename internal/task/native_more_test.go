@@ -5,7 +5,10 @@ package task
 
 import (
 	"context"
+	"fmt"
 	"os"
+	"path/filepath"
+	"strings"
 	"testing"
 
 	"github.com/snowdreamtech/unirtm/internal/config"
@@ -22,6 +25,26 @@ func TestNativeRunner_runTaskWithGraph_Cycle(t *testing.T) {
 	err := runner.Run(context.Background(), t.TempDir(), "A", nil, nil)
 	require.Error(t, err)
 	require.Contains(t, err.Error(), "circular dependency")
+}
+
+func TestNativeRunner_runTaskWithGraph_SharedDependency(t *testing.T) {
+	runLog := filepath.Join(t.TempDir(), "shared-task.log")
+	tasks := map[string]config.Task{
+		"root":  {Depends: []string{"left", "right"}},
+		"left":  {Depends: []string{"shared"}},
+		"right": {Depends: []string{"shared"}},
+		"shared": {
+			Run: config.StringArray{fmt.Sprintf(`echo shared >> "%s"`, runLog)},
+		},
+	}
+	runner := NewNativeRunner(tasks, config.Settings{Jobs: 4})
+
+	err := runner.Run(context.Background(), t.TempDir(), "root", nil, nil)
+	require.NoError(t, err)
+
+	output, err := os.ReadFile(runLog)
+	require.NoError(t, err)
+	require.Equal(t, 1, strings.Count(string(output), "shared"))
 }
 
 func TestNativeRunner_runTaskWithGraph_MissingDep(t *testing.T) {

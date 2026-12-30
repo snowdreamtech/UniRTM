@@ -31,6 +31,16 @@ type NativeRunner struct {
 	settings config.Settings
 }
 
+type taskRunCall struct {
+	done chan struct{}
+	err  error
+}
+
+type taskRunState struct {
+	mu    sync.Mutex
+	calls map[string]*taskRunCall
+}
+
 // NewNativeRunner creates a new NativeRunner with the parsed configuration tasks and settings.
 func NewNativeRunner(tasks map[string]config.Task, settings config.Settings) *NativeRunner {
 	return &NativeRunner{tasks: tasks, settings: settings}
@@ -58,9 +68,12 @@ func (r *NativeRunner) ListTasks(dir string) ([]string, error) {
 
 // Run executes a task defined in the unirtm.toml configuration.
 func (r *NativeRunner) Run(ctx context.Context, dir string, taskName string, args []string, env []string) error {
-	// Use a visited map (protected by a mutex) for cycle detection across goroutines.
-	visited := &sync.Map{}
-	return r.runTaskWithGraph(ctx, dir, taskName, args, env, visited)
+	if err := r.validateTaskGraph(taskName); err != nil {
+		return err
+	}
+
+	state := &taskRunState{calls: make(map[string]*taskRunCall)}
+	return r.runTaskWithGraph(ctx, dir, taskName, args, env, state)
 }
 
 // maxJobs returns the effective concurrency ceiling for parallel dependency execution.
@@ -71,18 +84,57 @@ func (r *NativeRunner) maxJobs() int {
 	return runtime.NumCPU()
 }
 
-// runTaskWithGraph executes a task and its dependencies via a parallel DAG walk.
-func (r *NativeRunner) runTaskWithGraph(ctx context.Context, dir string, taskName string, args []string, env []string, visited *sync.Map) error {
-	// Cycle detection: mark before recursing, clear after.
-	if _, alreadyVisiting := visited.LoadOrStore(taskName, true); alreadyVisiting {
-		return fmt.Errorf("circular dependency detected involving task %q", taskName)
+func (r *NativeRunner) validateTaskGraph(root string) error {
+	visited := make(map[string]bool)
+	visiting := make(map[string]bool)
+	var visit func(string) error
+	visit = func(taskName string) error {
+		if visiting[taskName] {
+			return fmt.Errorf("circular dependency detected involving task %q", taskName)
+		}
+		if visited[taskName] {
+			return nil
+		}
+		taskDef, exists := r.tasks[taskName]
+		if !exists {
+			return fmt.Errorf("task %q not found in UniRTM configuration", taskName)
+		}
+		visiting[taskName] = true
+		for _, dep := range taskDef.Depends {
+			if err := visit(dep); err != nil {
+				return fmt.Errorf("dependency failed: %w", err)
+			}
+		}
+		delete(visiting, taskName)
+		visited[taskName] = true
+		return nil
 	}
-	defer visited.Delete(taskName)
+	return visit(root)
+}
 
-	taskDef, exists := r.tasks[taskName]
-	if !exists {
-		return fmt.Errorf("task %q not found in UniRTM configuration", taskName)
+// runTaskWithGraph executes each task once while allowing independent dependencies to run concurrently.
+func (r *NativeRunner) runTaskWithGraph(ctx context.Context, dir string, taskName string, args []string, env []string, state *taskRunState) error {
+	state.mu.Lock()
+	if call, exists := state.calls[taskName]; exists {
+		state.mu.Unlock()
+		select {
+		case <-call.done:
+			return call.err
+		case <-ctx.Done():
+			return ctx.Err()
+		}
 	}
+	call := &taskRunCall{done: make(chan struct{})}
+	state.calls[taskName] = call
+	state.mu.Unlock()
+
+	defer close(call.done)
+	call.err = r.executeTaskWithGraph(ctx, dir, taskName, args, env, state)
+	return call.err
+}
+
+func (r *NativeRunner) executeTaskWithGraph(ctx context.Context, dir string, taskName string, args []string, env []string, state *taskRunState) error {
+	taskDef := r.tasks[taskName]
 
 	// ── Parallel dependency execution ──────────────────────────────────────────
 	if len(taskDef.Depends) > 0 {
@@ -93,7 +145,7 @@ func (r *NativeRunner) runTaskWithGraph(ctx context.Context, dir string, taskNam
 			sem <- struct{}{}
 			g.Go(func() error {
 				defer func() { <-sem }()
-				return r.runTaskWithGraph(gCtx, dir, dep, nil, env, visited)
+				return r.runTaskWithGraph(gCtx, dir, dep, nil, env, state)
 			})
 		}
 		if err := g.Wait(); err != nil {
