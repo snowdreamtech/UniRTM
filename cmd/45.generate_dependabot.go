@@ -40,7 +40,7 @@ func init() {
 	generateDependabotCmd.Flags().StringVar(&depTargetBranch, "target-branch", "dev", "Target branch for PRs")
 	generateDependabotCmd.Flags().IntVar(&depPrLimit, "pr-limit", 5, "Max open PRs per ecosystem")
 	generateDependabotCmd.Flags().IntVar(&depCooldownDays, "cooldown", 7, "Days to wait before updating")
-	generateDependabotCmd.Flags().StringVar(&depUpdateInterval, "interval", "weekly", "Update frequency")
+	generateDependabotCmd.Flags().StringVar(&depUpdateInterval, "interval", "monthly", "Update frequency")
 	generateDependabotCmd.Flags().StringVar(&depUpdateDay, "day", "monday", "Day of week for updates")
 	generateDependabotCmd.Flags().BoolVar(&depDryRun, "dry-run", false, "Show what would be generated without writing")
 
@@ -96,8 +96,8 @@ updates:{{range .}}
           - "minor"
           - "major"
     schedule:
-      interval: "{{.Interval}}"
-      day: "{{.Day}}"
+      interval: "{{.Interval}}"{{if eq .Interval "weekly"}}
+      day: "{{.Day}}"{{end}}
     cooldown:
       default-days: {{.Cooldown}}
     commit-message:
