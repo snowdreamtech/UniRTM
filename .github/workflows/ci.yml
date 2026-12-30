@@ -140,7 +140,7 @@ jobs:
           - os: ubuntu-latest
             runner: ubuntu-latest
           - os: macos-self-hosted
-            runner: [self-hosted, macOS, X64, mbp]
+            runner: [self-hosted, macOS]
           - os: windows-latest
             runner: windows-latest
     permissions:
