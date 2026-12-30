@@ -103,8 +103,13 @@ func TestPromptIfAvailable_Blacklist(t *testing.T) {
 
 func TestFetchLatestRelease_Mock(t *testing.T) {
 	var count int32
+	var ready sync.WaitGroup
+	ready.Add(5)
+
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		atomic.AddInt32(&count, 1)
+		// Ensure all goroutines are scheduled before completing the singleflight request.
+		ready.Wait()
 		time.Sleep(50 * time.Millisecond)
 		w.Header().Set("Content-Type", "application/json")
 		w.Write([]byte(`{"tag_name": "v1.2.3"}`))
@@ -123,6 +128,7 @@ func TestFetchLatestRelease_Mock(t *testing.T) {
 		wg.Add(1)
 		go func(idx int) {
 			defer wg.Done()
+			ready.Done()
 			v, err := fetchLatestRelease()
 			versions[idx] = v
 			errs[idx] = err
