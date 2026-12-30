@@ -157,8 +157,7 @@ export const mlIn: TranslationDict = {
   "statusbar.user_tools_count": "{count}  tool(s) in User Scope",
   "statusbar.scope_workspace_tooltip":
     "നിലവിലെ സ്കോപ്പ്: വർക്ക്‌സ്‌പേസ് (.unirtm.toml) • ഉപയോക്താവിലേക്ക് മാറാൻ ക്ലിക്കുചെയ്യുക (Alt+S)",
-  "statusbar.scope_user_tooltip":
-    "നിലവിലെ സ്കോപ്പ്: ഉപയോക്താവ് (~/.unirtm) • വർക്ക്‌സ്‌പേസിലേക്ക് മാറാൻ ക്ലിക്കുചെയ്യുക (Alt+S)",
+  "statusbar.scope_user_tooltip": "നിലവിലെ സ്കോപ്പ്: ഉപയോക്താവ് (~/.unirtm) • വർക്ക്‌സ്‌പേസിലേക്ക് മാറാൻ ക്ലിക്കുചെയ്യുക (Alt+S)",
   "statusbar.sync_tooltip": "Sync changes:  {behind}  behind,  {ahead}  ahead (Click to sync)",
   "statusbar.git_tooltip":
     "Git:  {repo}  {branch}  {upstream}  ( {behind} ↓  {ahead} ↑) • Click to open Source Control",
@@ -196,8 +195,7 @@ export const mlIn: TranslationDict = {
   "explorer.time_seconds_ago": "{sec} s ago",
   "explorer.time_just_now": "ഇപ്പോള്",
   "explorer.history_restored": "Successfully restored to snapshot at  {time}",
-  "explorer.history_footer_tip":
-    "💡 പ്രാദേശിക ചരിത്രം Git-ൽ നിന്ന് സ്വതന്ത്രമാണ് കൂടാതെ പ്രതിബദ്ധതയില്ലാത്ത ഡ്രാഫ്റ്റുകൾ രക്ഷപ്പെടുത്തുന്നു.",
+  "explorer.history_footer_tip": "💡 പ്രാദേശിക ചരിത്രം Git-ൽ നിന്ന് സ്വതന്ത്രമാണ് കൂടാതെ പ്രതിബദ്ധതയില്ലാത്ത ഡ്രാഫ്റ്റുകൾ രക്ഷപ്പെടുത്തുന്നു.",
   "explorer.history_restore": "പതിപ്പ് പുനഃസ്ഥാപിക്കുക",
   "explorer.history_restore_tip": "ഈ സ്നാപ്പ്ഷോട്ടിലേക്ക് വർക്ക്സ്പേസ് ഫയൽ ഉള്ളടക്കം പുനഃസ്ഥാപിക്കുക",
   "explorer.history_compare": "വ്യത്യാസം താരതമ്യം ചെയ്യുക",
@@ -264,16 +262,14 @@ export const mlIn: TranslationDict = {
   "about.copied_cmd": "കമാൻഡ് പകർത്തി",
   "about.copy_upgrade_cmd": "അപ്‌ഗ്രേഡ് കമാൻഡ് പകർത്തുക",
   "guard.modal.restore_defaults": "ഡിഫോൾട്ടുകൾ പുനഃസ്ഥാപിക്കുക",
-  "guard.modal.ext_hint":
-    "ഡിഫോൾട്ടുകൾ ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക. കോമയാൽ വേർതിരിച്ച വിപുലീകരണങ്ങൾ (ഉദാ. പോകുക, .ts, .vue).",
+  "guard.modal.ext_hint": "ഡിഫോൾട്ടുകൾ ഉപയോഗിക്കാൻ ശൂന്യമായി വിടുക. കോമയാൽ വേർതിരിച്ച വിപുലീകരണങ്ങൾ (ഉദാ. പോകുക, .ts, .vue).",
   "guard.modal.exclude_files_hint": "കോമയാൽ വേർതിരിച്ച ഫയൽനാമങ്ങൾ അല്ലെങ്കിൽ ഒഴിവാക്കാനുള്ള ഗ്ലോബ് പാറ്റേണുകൾ.",
   "guard.modal.exclude_dirs_hint": "ഈ നിയമത്തിൽ നിന്ന് ഒഴിവാക്കാനുള്ള കോമ കൊണ്ട് വേർതിരിച്ച ഡയറക്‌ടറികൾ.",
   "guard.modal.max_size_hint": "പരിധി കവിയുന്ന വലിയ ഫയലുകൾ Git റിപ്പോസിറ്ററിയിൽ ഉൾപ്പെടുത്തുന്നതിൽ നിന്ന് തടയുക.",
   "guard.modal.severity_warn_opt": "⚠️ മുന്നറിയിപ്പ് (വർക്ക്ഫ്ലോ തകർക്കാതെയുള്ള ലംഘനം ഹൈലൈറ്റ് ചെയ്യുക)",
   "guard.modal.severity_blocker_opt": "🛑 തടയുന്നയാൾ (നിയമലംഘനം തടയുക, കെട്ടിപ്പടുക്കുക)",
   "guard.modal.follow_default": "സ്ഥിരസ്ഥിതി പിന്തുടരുക ({sev})",
-  "guard.modal.skip_desc":
-    ".unirtm.toml എന്നതിലെ [ഗാർഡ്] സ്‌കിപ്പ് ലിസ്റ്റിലേക്ക് റൂൾ ചേർക്കുകയും പരിശോധനയ്ക്കിടെ ഒഴിവാക്കുകയും ചെയ്യും.",
+  "guard.modal.skip_desc": ".unirtm.toml എന്നതിലെ [ഗാർഡ്] സ്‌കിപ്പ് ലിസ്റ്റിലേക്ക് റൂൾ ചേർക്കുകയും പരിശോധനയ്ക്കിടെ ഒഴിവാക്കുകയും ചെയ്യും.",
   "guard.modal.active_desc": "പ്രീ-കമ്മിറ്റ്, ചെക്ക് ഇൻസ്പെക്‌ഷൻ സമയങ്ങളിൽ ചട്ടം സാധാരണയായി പ്രവർത്തിക്കുന്നു.",
   "guard.modal.skip_opt": "ഒഴിവാക്കുക",
   "guard.modal.active_opt": "സജീവമാണ്",
@@ -569,16 +565,14 @@ export const mlIn: TranslationDict = {
   "shortcuts.workbench.view.explorer.title": "എക്സ്പ്ലോറർ കാണിക്കുക",
   "shortcuts.workbench.action.problems.show.desc": "ഡോക്‌ടർ ഹെൽത്ത് ഡയഗ്‌നോസ്റ്റിക്‌സ് കാഴ്‌ചയിലേക്ക് പോകുക",
   "shortcuts.workbench.action.problems.show.title": "സിസ്റ്റം ഹെൽത്ത് & ഡോക്ടറെ കാണിക്കുക",
-  "shortcuts.workbench.action.output.show.desc":
-    "താഴെയുള്ള ഡ്രോയർ റൺടൈം ഔട്ട്പുട്ടിലേക്കും സിസ്റ്റം ലോഗുകളിലേക്കും മാറ്റുക",
+  "shortcuts.workbench.action.output.show.desc": "താഴെയുള്ള ഡ്രോയർ റൺടൈം ഔട്ട്പുട്ടിലേക്കും സിസ്റ്റം ലോഗുകളിലേക്കും മാറ്റുക",
   "shortcuts.workbench.action.output.show.title": "ഔട്ട്‌പുട്ട് ചാനലും ലോഗുകളും കാണിക്കുക",
   "shortcuts.workbench.action.terminal.new.desc": "സംയോജിത ടെർമിനലിൽ ഒരു പുതിയ ഷെൽ ടാബ് ഉണ്ടാക്കുക",
   "shortcuts.workbench.action.terminal.new.title": "പുതിയ ടെർമിനൽ സെഷൻ സൃഷ്ടിക്കുക",
   "shortcuts.workbench.action.terminal.toggleTerminal.desc":
     "സജീവമായ ഇൻ്റഗ്രേറ്റഡ് ടെർമിനൽ ഫോക്കസ് ചെയ്യുക അല്ലെങ്കിൽ ടോഗിൾ ചെയ്യുക",
   "shortcuts.workbench.action.terminal.toggleTerminal.title": "ഇൻ്റഗ്രേറ്റഡ് ടെർമിനൽ ടോഗിൾ ചെയ്യുക",
-  "shortcuts.workbench.action.togglePanel.desc":
-    "ടെർമിനൽ, ടാസ്ക്കുകൾ, ഔട്ട്പുട്ട് എന്നിവയ്ക്കായി താഴെയുള്ള ഡ്രോയർ ടോഗിൾ ചെയ്യുക",
+  "shortcuts.workbench.action.togglePanel.desc": "ടെർമിനൽ, ടാസ്ക്കുകൾ, ഔട്ട്പുട്ട് എന്നിവയ്ക്കായി താഴെയുള്ള ഡ്രോയർ ടോഗിൾ ചെയ്യുക",
   "shortcuts.workbench.action.togglePanel.title": "താഴെയുള്ള പാനൽ ടോഗിൾ ചെയ്യുക",
   "shortcuts.workbench.action.toggleSidebarVisibility.desc": "പ്രൈമറി കൊളാപ്സിബിൾ സൈഡ് ബാർ നാവിഗേഷൻ ടോഗിൾ ചെയ്യുക",
   "shortcuts.workbench.action.toggleSidebarVisibility.title": "പ്രൈമറി സൈഡ് ബാർ ടോഗിൾ ചെയ്യുക",
@@ -590,11 +584,9 @@ export const mlIn: TranslationDict = {
   "shortcuts.workbench.action.openGlobalKeybindings.title": "കീബോർഡ് കുറുക്കുവഴികൾ തുറക്കുക",
   "shortcuts.workbench.action.openSettings.desc": "മുൻഗണനകളും സിസ്റ്റം ക്രമീകരണ മോഡൽ തുറക്കുക",
   "shortcuts.workbench.action.openSettings.title": "ക്രമീകരണങ്ങൾ തുറക്കുക",
-  "shortcuts.workbench.action.quickOpen.desc":
-    "ഫയലുകളിലേക്കോ കാഴ്‌ചകളിലേക്കോ പ്രവൃത്തികളിലേക്കോ വേഗത്തിൽ നാവിഗേറ്റ് ചെയ്യുക",
+  "shortcuts.workbench.action.quickOpen.desc": "ഫയലുകളിലേക്കോ കാഴ്‌ചകളിലേക്കോ പ്രവൃത്തികളിലേക്കോ വേഗത്തിൽ നാവിഗേറ്റ് ചെയ്യുക",
   "shortcuts.workbench.action.quickOpen.title": "വേഗത്തിൽ തുറക്കുക / നാവിഗേറ്റ് ചെയ്യുക",
-  "shortcuts.vscode.desc":
-    "സവിശേഷതകൾ, പേജുകൾ, അല്ലെങ്കിൽ കമാൻഡുകൾ എക്സിക്യൂട്ട് ചെയ്യുന്നതിനായി കമാൻഡ് പാലറ്റ് തുറക്കുക",
+  "shortcuts.vscode.desc": "സവിശേഷതകൾ, പേജുകൾ, അല്ലെങ്കിൽ കമാൻഡുകൾ എക്സിക്യൂട്ട് ചെയ്യുന്നതിനായി കമാൻഡ് പാലറ്റ് തുറക്കുക",
   "shortcuts.vscode.title": "എല്ലാ കമാൻഡുകളും കാണിക്കുക (കമാൻഡ് പാലറ്റ്)",
   "shortcuts.preset_sublime_desc": "മികച്ച ടെക്‌സ്‌റ്റ് കീബൈൻഡിംഗുകൾ: Ctrl+Shift+P, Ctrl+P, Ctrl+K Ctrl+B, Ctrl+B",
   "shortcuts.preset_sublime_name": "ഉദാത്തമായ വാചകം",
@@ -604,8 +596,7 @@ export const mlIn: TranslationDict = {
   "shortcuts.preset_jetbrains_name": "JetBrains / IntelliJ IDEA",
   "shortcuts.preset_vscode_desc": "ക്ലാസിക് VS കോഡ് കീബൈൻഡിംഗുകൾ: Ctrl+Shift+P, Ctrl+P, Ctrl+`, Ctrl+B",
   "shortcuts.preset_vscode_name": "വിഎസ് കോഡ് (സ്ഥിരസ്ഥിതി)",
-  "cmdpalette.cmd_output_desc":
-    "പശ്ചാത്തല ഇവൻ്റുകൾ, സിസ്റ്റം അറിയിപ്പുകൾ എന്നിവ പരിശോധിക്കുക, ഔട്ട്പുട്ടുകൾ നിർമ്മിക്കുക",
+  "cmdpalette.cmd_output_desc": "പശ്ചാത്തല ഇവൻ്റുകൾ, സിസ്റ്റം അറിയിപ്പുകൾ എന്നിവ പരിശോധിക്കുക, ഔട്ട്പുട്ടുകൾ നിർമ്മിക്കുക",
   "cmdpalette.cmd_output_title": "റൺടൈം ഔട്ട്പുട്ടും ലോഗുകളും കാണിക്കുക",
   "cmdpalette.cmd_new_terminal_desc": "താഴെയുള്ള ഡ്രോയറിൽ ഒരു പുതിയ ടെർമിനൽ ഷെൽ സെഷൻ സൃഷ്ടിക്കുക",
   "cmdpalette.cmd_new_terminal_title": "പുതിയ ടെർമിനൽ സെഷൻ സൃഷ്ടിക്കുക",
@@ -619,8 +610,7 @@ export const mlIn: TranslationDict = {
   "cmdpalette.cmd_shortcuts_title": "കീബോർഡ് കുറുക്കുവഴി റഫറൻസ് (VS കോഡ് വിന്യസിച്ചു)",
   "cmdpalette.cmd_about_desc": "പതിപ്പ് ബിൽഡ് വിവരം, ലൈസൻസ് വിവരങ്ങൾ, ചേഞ്ച്ലോഗ് എന്നിവ കാണുക",
   "cmdpalette.cmd_about_title": "UniRTM-നെ കുറിച്ച് (ഏകദേശം)",
-  "cmdpalette.cmd_settings_desc":
-    "തീമുകൾ, നെറ്റ്‌വർക്ക് പ്രോക്സികൾ, യാന്ത്രിക അപ്‌ഡേറ്റ്, സുരക്ഷാ കീകൾ എന്നിവ കോൺഫിഗർ ചെയ്യുക",
+  "cmdpalette.cmd_settings_desc": "തീമുകൾ, നെറ്റ്‌വർക്ക് പ്രോക്സികൾ, യാന്ത്രിക അപ്‌ഡേറ്റ്, സുരക്ഷാ കീകൾ എന്നിവ കോൺഫിഗർ ചെയ്യുക",
   "cmdpalette.cmd_settings_title": "മുൻഗണനകളും ക്രമീകരണങ്ങളും (ക്രമീകരണങ്ങൾ)",
   "cmdpalette.cmd_environments_desc":
     "വർക്ക്‌സ്‌പെയ്‌സും ഉപയോക്തൃ ആഗോള പരിസ്ഥിതി വേരിയബിളുകളും കോൺഫിഗർ ചെയ്യുകയും നിയന്ത്രിക്കുകയും ചെയ്യുക",
@@ -629,13 +619,11 @@ export const mlIn: TranslationDict = {
   "cmdpalette.cmd_tasks_title": "പ്രോജക്റ്റ് ഓട്ടോമേഷൻ ടാസ്‌ക്കുകൾ (ടാസ്‌ക്കുകൾ)",
   "cmdpalette.cmd_tools_desc": "Node.js, പൈത്തൺ, ഗോ, റസ്റ്റ്, റൺടൈം പതിപ്പുകൾ വേഗത്തിൽ നിയന്ത്രിക്കുക",
   "cmdpalette.cmd_tools_title": "ടൂൾചെയിനുകളും പ്രവർത്തന സമയവും (ടൂളുകൾ)",
-  "cmdpalette.cmd_guard_desc":
-    "സുരക്ഷാ സ്കാനിംഗ്, ലീക്ക് ഇൻ്റർസെപ്ഷൻ, ഫോർമാറ്റ് കംപ്ലയൻസ് എന്നിവ മുൻകൂട്ടി കമ്മിറ്റ് ചെയ്യുക",
+  "cmdpalette.cmd_guard_desc": "സുരക്ഷാ സ്കാനിംഗ്, ലീക്ക് ഇൻ്റർസെപ്ഷൻ, ഫോർമാറ്റ് കംപ്ലയൻസ് എന്നിവ മുൻകൂട്ടി കമ്മിറ്റ് ചെയ്യുക",
   "cmdpalette.cmd_guard_title": "ക്വാളിറ്റി ഗാർഡ് ഹാർനെസ് (ഗാർഡ്)",
   "cmdpalette.cmd_dashboard_desc": "UniRTM പ്രോജക്റ്റ് സ്റ്റാറ്റസ് അവലോകനം, റൺടൈം മെട്രിക്‌സ്, ദ്രുത പ്രവർത്തനങ്ങൾ",
   "cmdpalette.cmd_dashboard_title": "പ്രോജക്റ്റ് അവലോകന ഡാഷ്ബോർഡ് (ഡാഷ്ബോർഡ്)",
-  "cmdpalette.cmd_marketplace_desc":
-    "തീമുകൾ, പ്ലഗിനുകൾ, ഇക്കോസിസ്റ്റം വിപുലീകരണങ്ങൾ എന്നിവ കണ്ടെത്തി ഇൻസ്റ്റാൾ ചെയ്യുക",
+  "cmdpalette.cmd_marketplace_desc": "തീമുകൾ, പ്ലഗിനുകൾ, ഇക്കോസിസ്റ്റം വിപുലീകരണങ്ങൾ എന്നിവ കണ്ടെത്തി ഇൻസ്റ്റാൾ ചെയ്യുക",
   "cmdpalette.cmd_marketplace_title": "എക്സ്റ്റൻഷൻ മാർക്കറ്റ്പ്ലേസ് (മാർക്കറ്റ്പ്ലേസ്)",
   "cmdpalette.cmd_doctor_desc": "കോർ റൺടൈമുകൾ, ഷിംസ് റൂട്ടിംഗ്, ഡിസ്ക് കാൽപ്പാടുകൾ, API ക്വാട്ടകൾ എന്നിവ അന്വേഷിക്കുക",
   "cmdpalette.cmd_doctor_title": "സിസ്റ്റം ഹെൽത്ത് ഡയഗ്നോസിസ് (ഡോക്ടർ)",
@@ -691,8 +679,7 @@ export const mlIn: TranslationDict = {
   "settings.profile_china_desc":
     "ദ്രുതഗതിയിലുള്ള പ്രീ-ബിൽഡ് ഡിപൻഡൻസി ഡൗൺലോഡുകൾക്കായി മുൻനിര ചൈനീസ് സർവകലാശാലകളിൽ നിന്നും ക്ലൗഡ് ദാതാക്കളിൽ നിന്നുമുള്ള പൊതു മിറർ മാട്രിക്സ്",
   "settings.profile_china_name": "ചൈന മിറർ ആക്സിലറേഷൻ",
-  "settings.profile_official_desc":
-    "പ്രോക്സികളോ മൂന്നാം കക്ഷി മിററുകളോ ഇല്ലാത്ത പൂർണ്ണ ഔദ്യോഗിക ഉറവിടങ്ങളും ഔദ്യോഗിക ബൈനറി CDN-കളും",
+  "settings.profile_official_desc": "പ്രോക്സികളോ മൂന്നാം കക്ഷി മിററുകളോ ഇല്ലാത്ത പൂർണ്ണ ഔദ്യോഗിക ഉറവിടങ്ങളും ഔദ്യോഗിക ബൈനറി CDN-കളും",
   "settings.profile_official_name": "ഔദ്യോഗിക നേരിട്ടുള്ള",
   "settings.appearance_unirtm_dark": "UniRTM ഔദ്യോഗിക ഇരുട്ട്",
   "settings.appearance_unirtm_light": "UniRTM ഔദ്യോഗിക ലൈറ്റ്",
@@ -760,12 +747,10 @@ export const mlIn: TranslationDict = {
   "settings.profile_creating": "സൃഷ്ടിക്കുന്നു...",
   "settings.profile_name_placeholder": "ഉദാ. കോർപ്പറേറ്റ് ഡയറക്ട് ലൈൻ",
   "settings.profile_name_label": "പ്രദർശന നാമം",
-  "settings.profile_id_hint":
-    "CLI സ്വിച്ചിംഗിനായി ഉപയോഗിക്കുന്നു; ആൽഫാന്യൂമെറിക് പ്രതീകങ്ങൾ, ഹൈഫനുകൾ, അടിവരകൾ എന്നിവ മാത്രം",
+  "settings.profile_id_hint": "CLI സ്വിച്ചിംഗിനായി ഉപയോഗിക്കുന്നു; ആൽഫാന്യൂമെറിക് പ്രതീകങ്ങൾ, ഹൈഫനുകൾ, അടിവരകൾ എന്നിവ മാത്രം",
   "settings.profile_id_placeholder": "ഉദാ. കമ്പനി-ആന്തരിക അല്ലെങ്കിൽ ഫാസ്റ്റ്-മിറർ",
   "settings.profile_id_label": "പ്രൊഫൈൽ ഐഡി",
-  "settings.profile_modal_sub":
-    "നിലവിലെ നെറ്റ്‌വർക്കും ഇക്കോസിസ്റ്റം മിറർ ക്രമീകരണങ്ങളും ഒരു സ്വതന്ത്ര പ്രൊഫൈലായി സംരക്ഷിക്കുക",
+  "settings.profile_modal_sub": "നിലവിലെ നെറ്റ്‌വർക്കും ഇക്കോസിസ്റ്റം മിറർ ക്രമീകരണങ്ങളും ഒരു സ്വതന്ത്ര പ്രൊഫൈലായി സംരക്ഷിക്കുക",
   "settings.scroll_right": "വലത്തേക്ക് സ്ക്രോൾ ചെയ്യുക",
   "settings.scroll_left": "ഇടത്തേക്ക് സ്ക്രോൾ ചെയ്യുക",
   "settings.mirrors_ping_all_btn": "എല്ലാ വേഗതയും പരിശോധിക്കുക",
@@ -777,8 +762,7 @@ export const mlIn: TranslationDict = {
   "settings.proxy_import_btn": "ഇറക്കുമതി ചെയ്യുക",
   "settings.proxy_detect_btn": "ഹോസ്റ്റ് പ്രോക്സി സ്വയമേവ കണ്ടെത്തുക",
   "settings.proxy_detecting": "കണ്ടുപിടിക്കുന്നു...",
-  "settings.proxy_detect_tip":
-    "ഹോസ്റ്റിൽ (sing-box, Clash, മുതലായവ) പ്രവർത്തിക്കുന്ന പ്രോക്സി ക്ലയൻ്റുകൾ സ്വയമേവ കണ്ടെത്തുക.",
+  "settings.proxy_detect_tip": "ഹോസ്റ്റിൽ (sing-box, Clash, മുതലായവ) പ്രവർത്തിക്കുന്ന പ്രോക്സി ക്ലയൻ്റുകൾ സ്വയമേവ കണ്ടെത്തുക.",
   "settings.proxy_test_btn": "ടെസ്റ്റ് കണക്റ്റിവിറ്റി",
   "settings.proxy_testing": "പരീക്ഷിക്കുന്നു...",
   "settings.proxy_test_tip": "പ്രോക്സി കണക്റ്റിവിറ്റി പരിശോധിക്കാൻ യഥാർത്ഥ നെറ്റ്‌വർക്ക് അഭ്യർത്ഥന അയയ്ക്കുക",
@@ -816,8 +800,7 @@ export const mlIn: TranslationDict = {
   "marketplace.downloads_suffix": "ഡൗൺലോഡുകൾ",
   "marketplace.publisher": "പ്രസാധകൻ",
   "marketplace.detail_in_use": "● നിലവിൽ സജീവമാണ്",
-  "marketplace.not_found_desc":
-    "നെറ്റ്‌വർക്ക് അഭ്യർത്ഥന പരാജയപ്പെട്ടു അല്ലെങ്കിൽ ഓപ്പൺ VSX ശേഖരത്തിൽ വിപുലീകരണം നിലവിലില്ല.",
+  "marketplace.not_found_desc": "നെറ്റ്‌വർക്ക് അഭ്യർത്ഥന പരാജയപ്പെട്ടു അല്ലെങ്കിൽ ഓപ്പൺ VSX ശേഖരത്തിൽ വിപുലീകരണം നിലവിലില്ല.",
   "marketplace.not_found_title": "വിപുലീകരണ വിവരങ്ങൾ കണ്ടെത്തിയില്ല",
   "marketplace.loading_detail": "വിപുലീകരണ വിശദാംശങ്ങൾ ലഭ്യമാക്കുന്നു, README, തീം മാനിഫെസ്റ്റുകൾ...",
   "marketplace.back_to_list": "മാർക്കറ്റ്പ്ലേസിലേക്ക് മടങ്ങുക",
@@ -854,13 +837,10 @@ export const mlIn: TranslationDict = {
   "marketplace.empty_product_icons": "പൊരുത്തപ്പെടുന്ന ഉൽപ്പന്ന ഐക്കൺ തീമുകളൊന്നും കണ്ടെത്തിയില്ല",
   "marketplace.empty_file_icons": "പൊരുത്തപ്പെടുന്ന ഫയൽ ഐക്കൺ തീമുകളൊന്നും കണ്ടെത്തിയില്ല",
   "marketplace.empty_color_themes": "പൊരുത്തപ്പെടുന്ന വർണ്ണ തീമുകളൊന്നും കണ്ടെത്തിയില്ല",
-  "marketplace.search_product_icons_ph":
-    "ഓപ്പൺ VSX-ൽ ഉൽപ്പന്ന ഐക്കൺ തീമുകൾ തിരയുക (ഉദാ. ഫ്ലൂയൻ്റ് ഐക്കണുകൾ, കോഡിക്കോണുകൾ)...",
+  "marketplace.search_product_icons_ph": "ഓപ്പൺ VSX-ൽ ഉൽപ്പന്ന ഐക്കൺ തീമുകൾ തിരയുക (ഉദാ. ഫ്ലൂയൻ്റ് ഐക്കണുകൾ, കോഡിക്കോണുകൾ)...",
   "marketplace.search_icons_ph": "ഓപ്പൺ VSX-ൽ ഫയൽ ഐക്കൺ തീമുകൾ തിരയുക (ഉദാ. മെറ്റീരിയൽ ഐക്കൺ, വിഎസ്‌കോഡ് ഐക്കണുകൾ)...",
-  "marketplace.search_themes_ph":
-    "ഓപ്പൺ വിഎസ്എക്‌സിൽ വർണ്ണ തീമുകൾ തിരയുക (ഉദാ. ഡ്രാക്കുള, വൺ ഡാർക്ക്, ക്യാറ്റ്‌പുച്ചിൻ)...",
-  "marketplace.search_installed_ph":
-    "ഇൻസ്റ്റാൾ ചെയ്ത കളർ തീമുകൾ, ഫയൽ ഐക്കണുകൾ, അല്ലെങ്കിൽ ഉൽപ്പന്ന ഐക്കണുകൾ എന്നിവ തിരയുക...",
+  "marketplace.search_themes_ph": "ഓപ്പൺ വിഎസ്എക്‌സിൽ വർണ്ണ തീമുകൾ തിരയുക (ഉദാ. ഡ്രാക്കുള, വൺ ഡാർക്ക്, ക്യാറ്റ്‌പുച്ചിൻ)...",
+  "marketplace.search_installed_ph": "ഇൻസ്റ്റാൾ ചെയ്ത കളർ തീമുകൾ, ഫയൽ ഐക്കണുകൾ, അല്ലെങ്കിൽ ഉൽപ്പന്ന ഐക്കണുകൾ എന്നിവ തിരയുക...",
   "marketplace.category_dracula": "ഡ്രാക്കുള (നിറങ്ങൾ)",
   "marketplace.category_material": "മെറ്റീരിയൽ (ഫയലുകൾ)",
   "marketplace.category_fluent": "ഫ്ലൂയൻ്റ് ഐക്കണുകൾ (UI)",
@@ -923,14 +903,12 @@ export const mlIn: TranslationDict = {
   "runtimes.empty_user_title": "ഉപയോക്തൃ പ്രൊഫൈലിൽ ഉപകരണങ്ങളൊന്നും കോൺഫിഗർ ചെയ്തിട്ടില്ല",
   "runtimes.check_updates": "അപ്ഡേറ്റുകൾ പരിശോധിക്കുക",
   "runtimes.checking_updates": "അപ്‌ഡേറ്റുകൾ പരിശോധിക്കുന്നു...",
-  "runtimes.check_updates_title":
-    "ഏറ്റവും പുതിയ റിമോട്ട് റിലീസുകൾക്കും എല്ലാ ടൂളുകൾക്കുമുള്ള അപ്‌ഡേറ്റുകൾക്കും പരിശോധിക്കുക",
+  "runtimes.check_updates_title": "ഏറ്റവും പുതിയ റിമോട്ട് റിലീസുകൾക്കും എല്ലാ ടൂളുകൾക്കുമുള്ള അപ്‌ഡേറ്റുകൾക്കും പരിശോധിക്കുക",
   "runtimes.batch_update_failed": "Batch upgrade failed:  {error}",
   "runtimes.skipped_pinned": ", skipped  {count}  protected item(s)",
   "runtimes.batch_update_success": "Batch upgrade complete: Successfully upgraded  {count}  tool(s)",
   "runtimes.check_updates_failed": "Failed to check for updates:  {error}",
-  "runtimes.all_tools_latest":
-    "പൂർത്തിയായി പരിശോധിക്കുക: എല്ലാ ഉപകരണങ്ങളും കാലികമാണ് അല്ലെങ്കിൽ പിൻ ഉപയോഗിച്ച് പരിരക്ഷിച്ചിരിക്കുന്നു",
+  "runtimes.all_tools_latest": "പൂർത്തിയായി പരിശോധിക്കുക: എല്ലാ ഉപകരണങ്ങളും കാലികമാണ് അല്ലെങ്കിൽ പിൻ ഉപയോഗിച്ച് പരിരക്ഷിച്ചിരിക്കുന്നു",
   "runtimes.pinned_protected": "(Protected  {count}  pinned tool(s))",
   "runtimes.check_updates_found": "Check complete: Found  {count}  upgradable tool(s) {pinned}",
   "runtimes.set_version_failed": "Failed to set version:  {error} , reverted to previous version",
@@ -962,8 +940,7 @@ export const mlIn: TranslationDict = {
   "runtimes.all_up_to_date": "എല്ലാ ഉപകരണങ്ങളും ഇതിനകം കാലികമാണ്.",
   "runtimes.upgrades_found": "Found  {count}  tools that can be upgraded to latest version.",
   "runtimes.upgradable_tools": "അപ്‌ഗ്രേഡബിൾ ടൂളുകൾ",
-  "runtimes.latest_warning":
-    "ബിൽഡ് പുനരുൽപാദനക്ഷമത ഉറപ്പ് നൽകാൻ ഏറ്റവും പുതിയ പതിപ്പിന് പകരം കൃത്യമായ പതിപ്പ് പിൻ ചെയ്യുക",
+  "runtimes.latest_warning": "ബിൽഡ് പുനരുൽപാദനക്ഷമത ഉറപ്പ് നൽകാൻ ഏറ്റവും പുതിയ പതിപ്പിന് പകരം കൃത്യമായ പതിപ്പ് പിൻ ചെയ്യുക",
   "runtimes.ver_missing_workspace": "വർക്ക്‌സ്‌പെയ്‌സിൽ കോൺഫിഗർ ചെയ്‌തു, പക്ഷേ പ്രാദേശികമായി ഡൗൺലോഡ് ചെയ്‌തിട്ടില്ല",
   "runtimes.ver_missing_user": "ഉപയോക്തൃ പ്രൊഫൈലിൽ കോൺഫിഗർ ചെയ്‌തു, പക്ഷേ പ്രാദേശികമായി ഡൗൺലോഡ് ചെയ്‌തിട്ടില്ല",
   "runtimes.ver_cached": "ലോക്കൽ പൂളിൽ കാഷെ ചെയ്‌തു, ഡൗൺലോഡ് ചെയ്യാതെ തൽക്ഷണം മാറുക",
@@ -1029,8 +1006,7 @@ export const mlIn: TranslationDict = {
   "doctor.core_version": "കോർ പതിപ്പ്",
   "doctor.warning_desc": "കോൺഫിഗറേഷൻ പ്രശ്നങ്ങൾ കണ്ടെത്തി; പരിഹരിക്കാൻ ചുവടെയുള്ള നിർദ്ദേശങ്ങൾ അവലോകനം ചെയ്യുക.",
   "doctor.warning_title": "ഒപ്റ്റിമൈസേഷൻ നിർദ്ദേശങ്ങൾക്കൊപ്പം പരിസ്ഥിതി തയ്യാറാണ്",
-  "doctor.healthy_desc":
-    "UniRTM വികസന പരിതസ്ഥിതി പൂജ്യം തടയൽ പ്രശ്‌നങ്ങളോ കേടുപാടുകളോ ഇല്ലാതെ പൂർണ്ണമായും പ്രവർത്തനക്ഷമമാണ്.",
+  "doctor.healthy_desc": "UniRTM വികസന പരിതസ്ഥിതി പൂജ്യം തടയൽ പ്രശ്‌നങ്ങളോ കേടുപാടുകളോ ഇല്ലാതെ പൂർണ്ണമായും പ്രവർത്തനക്ഷമമാണ്.",
   "doctor.running_desc": "സമഗ്രമായ UniRTM പരിസ്ഥിതി ആരോഗ്യ രോഗനിർണയം നടത്തുന്നു...",
   "doctor.run_doctor": "ഡോക്ടറെ ഓടിക്കുക",
   "doctor.running": "രോഗനിർണയം നടത്തുന്നു...",
@@ -1091,8 +1067,7 @@ export const mlIn: TranslationDict = {
   "explorer.modified_at": "പരിഷ്കരിച്ചു",
   "explorer.items_suffix": "ഇനങ്ങൾ",
   "explorer.workspace_root": "വർക്ക്‌സ്‌പേസ് റൂട്ട്",
-  "drawer.drag_resizer_tooltip":
-    "വലുതാക്കാൻ ടോഗിൾ ചെയ്യാൻ ഇരട്ട-ക്ലിക്കുചെയ്യുക, വലുപ്പം മാറ്റാൻ മുകളിലേക്കും താഴേക്കും വലിച്ചിടുക",
+  "drawer.drag_resizer_tooltip": "വലുതാക്കാൻ ടോഗിൾ ചെയ്യാൻ ഇരട്ട-ക്ലിക്കുചെയ്യുക, വലുപ്പം മാറ്റാൻ മുകളിലേക്കും താഴേക്കും വലിച്ചിടുക",
   "drawer.auto_scroll_off": "യാന്ത്രിക സ്ക്രോൾ (ഓഫ്)",
   "drawer.auto_scroll_on": "യാന്ത്രിക സ്ക്രോൾ (ഓൺ)",
   "drawer.close_panel_tooltip": "പാനൽ അടയ്ക്കുക ({shortcut})",
@@ -1161,8 +1136,7 @@ export const mlIn: TranslationDict = {
   "app.subtitle": "क्रॉस-प्लेटफ़ॉर्म डेस्कटॉप एप्लिकेशन टेम्पलेट (Go + Wails + Vue 3 + TypeScript)",
   "app.greeting": "UniGoDesktop-ൽ നിന്നുള്ള ആശംസകൾ!",
   "app.template_badge": "डेस्कटॉप टेम्पलेट Go + Wails + Vue 3 + TypeScript",
-  "app.template_desc":
-    "अंतर्राष्ट्रीयकरण, थीम और नेटवर्क त्वरण के साथ आधुनिक, मजबूत और विस्तार योग्य डेस्कटॉप एप्लिकेशन टेम्पलेट।",
+  "app.template_desc": "अंतर्राष्ट्रीयकरण, थीम और नेटवर्क त्वरण के साथ आधुनिक, मजबूत और विस्तार योग्य डेस्कटॉप एप्लिकेशन टेम्पलेट।",
   "common.autoDetect": "സ്വയമേവ കണ്ടെത്തൽ",
   "common.langAuto": "സ്വയമേവ",
   "common.lang": "ഭാഷ",
@@ -1221,8 +1195,7 @@ export const mlIn: TranslationDict = {
   "terminal.save_failed": "ടെർമിനൽ ക്രമീകരണം അപ്ഡേറ്റ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു",
   "terminal.detected_count": "{count}  terminal environments detected",
   "terminal.path": "എക്സിക്യൂട്ടബിൾ പാത്ത്",
-  "terminal.desc":
-    "UniRTM ഇൻ്റഗ്രേറ്റഡ് ടെർമിനലിനും ടാസ്‌ക് എക്‌സിക്യൂഷനുമുള്ള ഡിഫോൾട്ട് ഷെൽ എൻവയോൺമെൻ്റ് കോൺഫിഗർ ചെയ്യുക",
+  "terminal.desc": "UniRTM ഇൻ്റഗ്രേറ്റഡ് ടെർമിനലിനും ടാസ്‌ക് എക്‌സിക്യൂഷനുമുള്ള ഡിഫോൾട്ട് ഷെൽ എൻവയോൺമെൻ്റ് കോൺഫിഗർ ചെയ്യുക",
   "terminal.open_settings": "ടെർമിനൽ ക്രമീകരണങ്ങൾ",
   "terminal.new_terminal": "പുതിയ ടെർമിനൽ",
   "terminal.split_vertical": "ടെർമിനൽ ലംബമായി വിഭജിക്കുക",
@@ -1230,12 +1203,9 @@ export const mlIn: TranslationDict = {
   "terminal.kill_terminal": "കിൽ ടെർമിനൽ",
   "terminal.tabs_title": "ടെർമിനൽ ടാബുകൾ",
   "terminal.split_badge": "വിഭജിക്കുക",
-  "drawer.empty_logs":
-    "സിസ്റ്റം ഔട്ട്‌പുട്ട് ലോഗുകളൊന്നുമില്ല. പ്രവർത്തനസമയവും വിപുലീകരണ പരിപാടികളും ഇവിടെ ദൃശ്യമാകും.",
-  "drawer.empty_tasks":
-    "ടാസ്‌ക് എക്‌സിക്യൂഷൻ ലോഗുകളൊന്നുമില്ല. ഇവിടെ ടെർമിനൽ ഔട്ട്പുട്ടുകൾ പരിശോധിക്കാൻ ഒരു ടാസ്ക് പ്രവർത്തിപ്പിക്കുക.",
-  "drawer.empty_doctor":
-    "ഡയഗ്നോസ്റ്റിക് റിപ്പോർട്ടുകളൊന്നുമില്ല. ഇവിടെ ഫലങ്ങൾ പരിശോധിക്കാൻ ഒരു ഡോക്ടർ പരിശോധന നടത്തുക.",
+  "drawer.empty_logs": "സിസ്റ്റം ഔട്ട്‌പുട്ട് ലോഗുകളൊന്നുമില്ല. പ്രവർത്തനസമയവും വിപുലീകരണ പരിപാടികളും ഇവിടെ ദൃശ്യമാകും.",
+  "drawer.empty_tasks": "ടാസ്‌ക് എക്‌സിക്യൂഷൻ ലോഗുകളൊന്നുമില്ല. ഇവിടെ ടെർമിനൽ ഔട്ട്പുട്ടുകൾ പരിശോധിക്കാൻ ഒരു ടാസ്ക് പ്രവർത്തിപ്പിക്കുക.",
+  "drawer.empty_doctor": "ഡയഗ്നോസ്റ്റിക് റിപ്പോർട്ടുകളൊന്നുമില്ല. ഇവിടെ ഫലങ്ങൾ പരിശോധിക്കാൻ ഒരു ഡോക്ടർ പരിശോധന നടത്തുക.",
   "drawer.clear_logs": "Clear console logs",
   "drawer.copy_all": "Copy All Logs",
   "drawer.copy_all_success": "All logs in current panel copied to clipboard",
@@ -1286,8 +1256,7 @@ export const mlIn: TranslationDict = {
   "runtimes.search_remote_placeholder": "അപ്‌സ്ട്രീം റിലീസുകൾ ഫിൽട്ടർ ചെയ്യുക (ഉദാ. 20, lts, 1.24)...",
   "runtimes.no_installed": "No versions installed locally for this environment",
   "runtimes.modal_title": "എൻവയോൺമെൻ്റ് റിലീസ് ഇൻസ്റ്റാൾ ചെയ്യുക",
-  "runtimes.modal_desc":
-    "ഔദ്യോഗിക, മിറർ റിപ്പോസിറ്ററികളിൽ നിന്ന് പ്രീ-കംപൈൽ ചെയ്ത ബൈനറികൾ തിരഞ്ഞെടുത്ത് ഇൻസ്റ്റാൾ ചെയ്യുക.",
+  "runtimes.modal_desc": "ഔദ്യോഗിക, മിറർ റിപ്പോസിറ്ററികളിൽ നിന്ന് പ്രീ-കംപൈൽ ചെയ്ത ബൈനറികൾ തിരഞ്ഞെടുത്ത് ഇൻസ്റ്റാൾ ചെയ്യുക.",
   "runtimes.remote_list_tip": "ഇൻസ്റ്റാളേഷനായി ഔദ്യോഗിക റിലീസുകൾ ലഭ്യമാണ്",
   "runtimes.count_runtimes_suffix": "Environments",
   "runtimes.count_installed_suffix": "ഇൻസ്റ്റാൾ ചെയ്ത റിലീസുകൾ",
@@ -1331,8 +1300,7 @@ export const mlIn: TranslationDict = {
   "sidebar.group_marketplace": "ഫീച്ചർ ചെയ്ത വിപുലീകരണങ്ങൾ",
   "sidebar.group_doctor": "സിസ്റ്റം ഡയഗ്നോസ്റ്റിക്സ്",
   "tasks.title": "ഏകീകൃത ടാസ്ക് റണ്ണർ",
-  "tasks.desc":
-    ".unirtm.toml-ൽ നിർവചിച്ചിരിക്കുന്ന ക്രോസ്-ലാംഗ്വേജ് ടാസ്‌ക്കുകൾ, ഒറ്റ ക്ലിക്കിൽ ക്രോസ്-പ്ലാറ്റ്‌ഫോം നിർവ്വഹിച്ചു.",
+  "tasks.desc": ".unirtm.toml-ൽ നിർവചിച്ചിരിക്കുന്ന ക്രോസ്-ലാംഗ്വേജ് ടാസ്‌ക്കുകൾ, ഒറ്റ ക്ലിക്കിൽ ക്രോസ്-പ്ലാറ്റ്‌ഫോം നിർവ്വഹിച്ചു.",
   "tasks.run": "ഓടുക",
   "tasks.running": "ഓടുന്നു",
   "tasks.create_btn": "പുതിയ ടാസ്ക്",
@@ -1407,8 +1375,7 @@ export const mlIn: TranslationDict = {
   "settings.color_theme": "കളർ തീം",
   "settings.color_theme_desc": "വർക്ക്ബെഞ്ച് കളർ തീം, വിഎസ് കോഡ് തീം സ്റ്റാൻഡേർഡിന് 100% അനുയോജ്യമാണ്.",
   "settings.icon_theme": "ഫയൽ ഐക്കൺ തീം",
-  "settings.icon_theme_desc":
-    "വർക്ക് ബെഞ്ചിനുള്ള ഫയലും ടൂൾ ഐക്കണും തീം, VS കോഡ് ഐക്കൺ സ്റ്റാൻഡേർഡുമായി 100% വിന്യസിച്ചിരിക്കുന്നു.",
+  "settings.icon_theme_desc": "വർക്ക് ബെഞ്ചിനുള്ള ഫയലും ടൂൾ ഐക്കണും തീം, VS കോഡ് ഐക്കൺ സ്റ്റാൻഡേർഡുമായി 100% വിന്യസിച്ചിരിക്കുന്നു.",
   "settings.product_icon_theme": "ഉൽപ്പന്ന ഐക്കൺ തീം",
   "settings.product_icon_theme_desc":
     "ബട്ടണുകൾ, പ്രവർത്തനങ്ങൾ, സ്റ്റാറ്റസ് സൂചകങ്ങൾ എന്നിവയ്‌ക്കായുള്ള ഉൽപ്പന്നവും വർക്ക്‌ബെഞ്ച് യുഐ ഐക്കൺ തീമും. കോഡിക്കോണുകളും മൂന്നാം കക്ഷി ഉൽപ്പന്ന ഐക്കൺ വിപുലീകരണങ്ങളും പിന്തുണയ്ക്കുന്നു.",
@@ -1481,14 +1448,12 @@ export const mlIn: TranslationDict = {
   "network.profile_cn_desc":
     "ദ്രുതഗതിയിലുള്ള ഡിപൻഡൻസി വീണ്ടെടുക്കലിനായി മുൻനിര ചൈനീസ് സർവ്വകലാശാലകളിൽ നിന്നും ക്ലൗഡ് ദാതാക്കളിൽ നിന്നും ക്യൂറേറ്റ് ചെയ്ത പബ്ലിക് മിറർ മാട്രിക്സ്",
   "network.profile_official": "ഔദ്യോഗിക നേരിട്ടുള്ള",
-  "network.profile_official_desc":
-    "പ്രോക്സികളോ മൂന്നാം കക്ഷി മിററുകളോ ഇല്ലാത്ത പൂർണ്ണ ഔദ്യോഗിക അപ്സ്ട്രീം രജിസ്ട്രികളും ബൈനറി CDN-കളും",
+  "network.profile_official_desc": "പ്രോക്സികളോ മൂന്നാം കക്ഷി മിററുകളോ ഇല്ലാത്ത പൂർണ്ണ ഔദ്യോഗിക അപ്സ്ട്രീം രജിസ്ട്രികളും ബൈനറി CDN-കളും",
   "network.profile_tuna": "സിംഗ്വാ ട്യൂണ സമർപ്പണം",
   "network.profile_tuna_desc":
     "സിംഗുവ യൂണിവേഴ്സിറ്റി ഓപ്പൺ സോഴ്സ് മിറർ (ട്യൂണ) വഴി ഉയർന്ന വേഗതയുള്ള വിദ്യാഭ്യാസ ബാക്ക്ബോൺ മിററുകൾക്ക് മുൻഗണന നൽകുന്നു",
   "network.profile_aliyun": "ആലിബാബ ക്ലൗഡ് സമർപ്പിച്ചു",
-  "network.profile_aliyun_desc":
-    "ആലിബാബ ക്ലൗഡ് സിഡിഎൻ ഇൻഫ്രാസ്ട്രക്ചർ വഴി മുൻഗണന നൽകുന്ന ഉയർന്ന ലഭ്യത പാക്കേജ് രജിസ്ട്രി മിററുകൾ",
+  "network.profile_aliyun_desc": "ആലിബാബ ക്ലൗഡ് സിഡിഎൻ ഇൻഫ്രാസ്ട്രക്ചർ വഴി മുൻഗണന നൽകുന്ന ഉയർന്ന ലഭ്യത പാക്കേജ് രജിസ്ട്രി മിററുകൾ",
   "network.active_tag": "സജീവമാണ്",
   "network.tag_builtin": "അന്തർനിർമ്മിത",
   "network.tag_custom": "കസ്റ്റം",
@@ -1500,8 +1465,7 @@ export const mlIn: TranslationDict = {
   "network.badge_overridden": "കസ്റ്റം",
   "network.badge_inherited": "പ്രീസെറ്റ്",
   "network.badge_fallback_cn": "പ്രീസെറ്റ്",
-  "network.badge_fallback_cn_tip":
-    "ഈ സമർപ്പിത കണ്ണാടിയിൽ ഹോസ്റ്റ് ചെയ്തിട്ടില്ല; യാന്ത്രികമായി ചൈന മിറർ മാട്രിക്സിലേക്ക് മടങ്ങി",
+  "network.badge_fallback_cn_tip": "ഈ സമർപ്പിത കണ്ണാടിയിൽ ഹോസ്റ്റ് ചെയ്തിട്ടില്ല; യാന്ത്രികമായി ചൈന മിറർ മാട്രിക്സിലേക്ക് മടങ്ങി",
   "network.restore_inherited": "പ്രീസെറ്റിലേക്ക് പുനഃസജ്ജമാക്കുക",
   "network.speed_test": "സ്പീഡ് ടെസ്റ്റ്",
   "network.batch_test": "എല്ലാ കണ്ണാടികളും പരിശോധിക്കുക",
@@ -1556,12 +1520,10 @@ export const mlIn: TranslationDict = {
   "settings.concurrency_title": "കൺകറൻസി & ഓട്ടോമേഷൻ",
   "settings.concurrency_sub": "പാരലൽ എക്സിക്യൂഷൻ, ഓട്ടോ-ഇൻസ്റ്റാൾ, ടാസ്‌ക് ഔട്ട്‌പുട്ട് മോഡുകൾ",
   "settings.jobs": "കൺകറൻ്റ് ജോലി പരിധി",
-  "settings.jobs_desc":
-    "പരമാവധി ഒരേസമയം ഡൗൺലോഡുകളും ടാസ്‌ക് എക്‌സിക്യൂഷനുകളും. സിസ്റ്റം സിപിയു കോർ എണ്ണത്തിൽ 0 ഡിഫോൾട്ടുകൾ.",
+  "settings.jobs_desc": "പരമാവധി ഒരേസമയം ഡൗൺലോഡുകളും ടാസ്‌ക് എക്‌സിക്യൂഷനുകളും. സിസ്റ്റം സിപിയു കോർ എണ്ണത്തിൽ 0 ഡിഫോൾട്ടുകൾ.",
   "settings.jobs_auto": "0 (ഓട്ടോ)",
   "settings.auto_install": "യാന്ത്രിക ഇൻസ്റ്റാളേഷൻ ഉപകരണങ്ങൾ",
-  "settings.auto_install_desc":
-    "ടാസ്‌ക്കുകൾ നിർവ്വഹിക്കുമ്പോൾ പശ്ചാത്തലത്തിൽ നഷ്‌ടമായ ടൂളുകൾ സ്വയമേവ ഡൗൺലോഡ് ചെയ്‌ത് ഇൻസ്റ്റാൾ ചെയ്യുക.",
+  "settings.auto_install_desc": "ടാസ്‌ക്കുകൾ നിർവ്വഹിക്കുമ്പോൾ പശ്ചാത്തലത്തിൽ നഷ്‌ടമായ ടൂളുകൾ സ്വയമേവ ഡൗൺലോഡ് ചെയ്‌ത് ഇൻസ്റ്റാൾ ചെയ്യുക.",
   "settings.task_timeout": "ടാസ്ക് ടൈംഔട്ട്",
   "settings.task_timeout_desc":
     "ടാസ്‌ക്കുകളുടെ ആഗോള നിർവ്വഹണ കാലഹരണപ്പെട്ടു (ഉദാ. 10മി, 30മി, 600സെ). ടാസ്‌ക്-ലെവൽ ക്രമീകരണങ്ങൾ പിന്തുടരാൻ ശൂന്യമായി വിടുക.",
@@ -1580,14 +1542,12 @@ export const mlIn: TranslationDict = {
   "settings.cat_hooks": "ലൈഫ് സൈക്കിൾ & ജിറ്റ് ഹുക്കുകൾ",
   "settings.cat_hooks_sub": "Git ലൈഫ് സൈക്കിൾ ഇവൻ്റ് ഹുക്കുകളും ഓട്ടോമേഷൻ സ്ക്രിപ്റ്റുകളും",
   "settings.hooks_install_bridges": "Git പാലങ്ങൾ കുത്തിവയ്ക്കുക",
-  "settings.hooks_install_bridges_tip":
-    "UniRTM റൂട്ട് ബ്രിഡ്ജുകൾ .git/hooks ഡയറക്‌ടറിയിലേക്ക് യാന്ത്രികമായി കുത്തിവയ്ക്കുക",
+  "settings.hooks_install_bridges_tip": "UniRTM റൂട്ട് ബ്രിഡ്ജുകൾ .git/hooks ഡയറക്‌ടറിയിലേക്ക് യാന്ത്രികമായി കുത്തിവയ്ക്കുക",
   "settings.hooks_installing_bridges": "Git ബ്രിഡ്ജുകൾ കുത്തിവയ്ക്കുന്നു...",
   "settings.hooks_add_btn": "ഹുക്ക് ചേർക്കുക",
   "settings.hooks_loading": "ലൈഫ് സൈക്കിൾ ഹുക്കുകൾ ലോഡ് ചെയ്യുന്നു...",
   "settings.hooks_empty_title": "ലൈഫ് സൈക്കിൾ ഹുക്കുകളൊന്നും ഇതുവരെ കോൺഫിഗർ ചെയ്തിട്ടില്ല",
-  "settings.hooks_empty_desc":
-    "ഫോർമാറ്ററുകൾ, ലിൻ്ററുകൾ, ടെസ്റ്റുകൾ എന്നിവ സ്വയമേവ പ്രവർത്തിപ്പിക്കുന്നതിന് Git ഹുക്കുകൾ കോൺഫിഗർ ചെയ്യുക.",
+  "settings.hooks_empty_desc": "ഫോർമാറ്ററുകൾ, ലിൻ്ററുകൾ, ടെസ്റ്റുകൾ എന്നിവ സ്വയമേവ പ്രവർത്തിപ്പിക്കുന്നതിന് Git ഹുക്കുകൾ കോൺഫിഗർ ചെയ്യുക.",
   "settings.hooks_recommended_label": "ശുപാർശ ചെയ്യുന്നത്:",
   "settings.hooks_badge_bridged": "Git പാലം",
   "settings.hooks_badge_unbridged": "ബ്രിഡ്ജ് ചെയ്തിട്ടില്ല",
@@ -1609,12 +1569,10 @@ export const mlIn: TranslationDict = {
     "ജിറ്റ് ഹുക്കുകൾ (പ്രീ-കമ്മിറ്റ്, കമ്മിറ്റ്-എംഎസ്ജി പോലുള്ളവ) ലോക്കൽ റിപ്പോസിറ്ററിയുടെ .git ഡയറക്‌ടറിയിലേക്കും പ്രോജക്റ്റ് കൺവെൻഷനുകളിലേക്കും നേരിട്ട് ബന്ധിപ്പിക്കുന്നു, മാത്രമല്ല ഉപയോക്തൃ സ്കോപ്പിൽ കോൺഫിഗർ ചെയ്യാൻ കഴിയില്ല.",
   "settings.switch_to_workspace": "വർക്ക്‌സ്‌പേസ് ക്രമീകരണത്തിലേക്ക് മാറുക",
   "settings.hooks_run_modal_title": "ടെസ്റ്റ് എക്സിക്യൂട്ട് ലൈഫ് സൈക്കിൾ ഹുക്ക്",
-  "settings.hooks_run_modal_sub":
-    "നിലവിലെ വർക്ക്‌സ്‌പെയ്‌സിൽ UniRTM മൾട്ടി-എഞ്ചിൻ വഴി ഡിസ്‌പാച്ച് ചെയ്‌ത് എക്‌സിക്യൂട്ട് ചെയ്യുക",
+  "settings.hooks_run_modal_sub": "നിലവിലെ വർക്ക്‌സ്‌പെയ്‌സിൽ UniRTM മൾട്ടി-എഞ്ചിൻ വഴി ഡിസ്‌പാച്ച് ചെയ്‌ത് എക്‌സിക്യൂട്ട് ചെയ്യുക",
   "settings.hooks_running": "ഹുക്ക് സ്ക്രിപ്റ്റ് നടപ്പിലാക്കുന്നു, ദയവായി കാത്തിരിക്കൂ...",
   "settings.cat_aliases": "ടൂൾ പതിപ്പ് അപരനാമങ്ങൾ",
-  "settings.cat_aliases_sub":
-    "ടൂളുകൾക്കായുള്ള സെമാൻ്റിക് പതിപ്പ് അലിയാസ് മാപ്പിംഗ്സ് (ഉദാ. node.lts -> 20, python.stable -> 3.12)",
+  "settings.cat_aliases_sub": "ടൂളുകൾക്കായുള്ള സെമാൻ്റിക് പതിപ്പ് അലിയാസ് മാപ്പിംഗ്സ് (ഉദാ. node.lts -> 20, python.stable -> 3.12)",
   "settings.aliases_add_btn": "അപരനാമം ചേർക്കുക",
   "settings.aliases_loading": "ടൂൾ പതിപ്പ് അപരനാമങ്ങൾ ലോഡുചെയ്യുന്നു...",
   "settings.aliases_add_for_tool": "ഈ ഉപകരണത്തിന് അപരനാമം ചേർക്കുക",
@@ -1677,8 +1635,7 @@ export const mlIn: TranslationDict = {
   "settings.official_direct": "നേരിട്ടുള്ള (ഔദ്യോഗികം)",
   "settings.test_connection": "ടെസ്റ്റ് കണക്ഷൻ",
   "settings.plugin_isolation_title": "നെയിംസ്പേസ് ഐസൊലേഷൻ",
-  "settings.plugin_isolation_desc":
-    "എല്ലാ വിപുലീകരണ കോൺഫിഗറേഷനുകളും പ്ലഗിനുകൾക്ക് കീഴിൽ കർശനമായി വേർതിരിച്ചിരിക്കുന്നു.<id>.",
+  "settings.plugin_isolation_desc": "എല്ലാ വിപുലീകരണ കോൺഫിഗറേഷനുകളും പ്ലഗിനുകൾക്ക് കീഴിൽ കർശനമായി വേർതിരിച്ചിരിക്കുന്നു.<id>.",
   "settings.no_plugins": "ഇതുവരെ പ്ലഗിൻ കോൺഫിഗറേഷനുകളൊന്നുമില്ല.",
   "settings.sec_core_title": "റിസർവ് ചെയ്ത പട്ടികകൾ",
   "settings.sec_core_desc":
@@ -1857,11 +1814,9 @@ export const mlIn: TranslationDict = {
   "environments.desc":
     "വർക്ക്‌സ്‌പെയ്‌സ് (.unirtm.toml), ഉപയോക്തൃ പ്രൊഫൈലുകൾ (~/.config/unirtm/unirtm.toml) എന്നിവയിലുടനീളം സ്കോപ്പ്ഡ് എൻവയോൺമെൻ്റ് വേരിയബിളുകൾ നിയന്ത്രിക്കുക. സെൻസിറ്റീവ് മൂല്യങ്ങൾ ഡിഫോൾട്ടായി മറച്ചിരിക്കുന്നു.",
   "environments.scope_workspace": "വർക്ക്‌സ്‌പേസ്",
-  "environments.scope_workspace_desc":
-    "[env] വിഭാഗത്തിന് കീഴിലുള്ള പ്രാദേശിക പ്രോജക്റ്റിൽ (.unirtm.toml) കോൺഫിഗർ ചെയ്‌തു",
+  "environments.scope_workspace_desc": "[env] വിഭാഗത്തിന് കീഴിലുള്ള പ്രാദേശിക പ്രോജക്റ്റിൽ (.unirtm.toml) കോൺഫിഗർ ചെയ്‌തു",
   "environments.scope_user": "User Global Env Vars",
-  "environments.scope_user_desc":
-    "[env] വിഭാഗത്തിന് കീഴിൽ ഉപയോക്തൃ ആഗോള പ്രൊഫൈലിൽ (~/.config/unirtm/unirtm.toml) ക്രമീകരിച്ചു",
+  "environments.scope_user_desc": "[env] വിഭാഗത്തിന് കീഴിൽ ഉപയോക്തൃ ആഗോള പ്രൊഫൈലിൽ (~/.config/unirtm/unirtm.toml) ക്രമീകരിച്ചു",
   "environments.create_btn": "പുതിയ വേരിയബിൾ",
   "environments.create_first": "ആദ്യ വേരിയബിൾ സൃഷ്ടിക്കുക",
   "environments.edit_btn": "എഡിറ്റ് ചെയ്യുക",
@@ -2383,8 +2338,7 @@ export const mlIn: TranslationDict = {
   "guard.actions.fix_changed": "വർക്ക്‌സ്‌പേസ് ശരിയാക്കുക",
   "guard.actions.fix_all": "പദ്ധതി പരിഹരിക്കുക",
   "guard.actions.fix_scope_title": "ഓട്ടോ-ഫിക്സ് സ്കോപ്പ് തിരഞ്ഞെടുക്കുക",
-  "guard.actions.fix_staged_desc":
-    "ഘട്ടം ഘട്ടമായുള്ള ഫയലുകൾക്കുള്ള ഫോർമാറ്റിംഗ് ശരിയാക്കുക ($ unirtm ചെക്ക് --സ്റ്റേജ്ഡ് --ഫിക്സ്)",
+  "guard.actions.fix_staged_desc": "ഘട്ടം ഘട്ടമായുള്ള ഫയലുകൾക്കുള്ള ഫോർമാറ്റിംഗ് ശരിയാക്കുക ($ unirtm ചെക്ക് --സ്റ്റേജ്ഡ് --ഫിക്സ്)",
   "guard.actions.fix_changed_desc": "പ്രവർത്തിക്കുന്ന എല്ലാ ട്രീ മാറ്റങ്ങളും പരിഹരിക്കുക ($ unirtm ചെക്ക് --ഫിക്സ്)",
   "guard.actions.fix_all_desc": "മുഴുവൻ പ്രോജക്റ്റിലും ഫോർമാറ്റിംഗ് ശരിയാക്കുക ($ unirtm ചെക്ക് --എല്ലാം --ഫിക്സ്)",
   "guard.actions.fix": "പരിഹരിക്കുക",
@@ -2460,8 +2414,7 @@ export const mlIn: TranslationDict = {
   "guard.radar.clean_status": "എല്ലാ 38 ഗുണനിലവാര നിയമങ്ങളും ആരോഗ്യകരമാണ് · തത്സമയ പരിശോധന നിഷ്‌ക്രിയമാണ്",
   "guard.radar.issues_status": "{count}  quality alerts detected · Ready to inspect or fix",
   "guard.banner.title": "ക്വാളിറ്റി ഗാർഡ് ഒന്നാം ക്ലാസ് ഹബ്ബായി ഉയർത്തി",
-  "guard.banner.desc":
-    "സമർപ്പിത ഹബിൽ ഫയൽ എക്സ്റ്റൻഷൻ പൈപ്പ്ലൈനുകൾ, ടൂൾ സ്ലോട്ടുകൾ, വിഷ്വൽ CRUD ക്രമീകരണങ്ങൾ എന്നിവ കൈകാര്യം ചെയ്യുക.",
+  "guard.banner.desc": "സമർപ്പിത ഹബിൽ ഫയൽ എക്സ്റ്റൻഷൻ പൈപ്പ്ലൈനുകൾ, ടൂൾ സ്ലോട്ടുകൾ, വിഷ്വൽ CRUD ക്രമീകരണങ്ങൾ എന്നിവ കൈകാര്യം ചെയ്യുക.",
   "guard.banner.open_hub": "ക്വാളിറ്റി ഗാർഡ് തുറക്കുക",
   "guard.modal.edit_title": "ടൂൾ സ്ലോട്ടും എക്സ്റ്റൻഷൻ മാപ്പിംഗും എഡിറ്റ് ചെയ്യുക",
   "guard.modal.create_title": "ടൂൾ സ്ലോട്ടും എക്സ്റ്റൻഷൻ മാപ്പിംഗും ചേർക്കുക",
@@ -2483,8 +2436,7 @@ export const mlIn: TranslationDict = {
   "guard.modal.enable_slot": "ഈ സ്ലോട്ട് പ്രവർത്തനക്ഷമമാക്കുക",
   "guard.modal.enable_desc": "പ്രവർത്തനരഹിതമാകുമ്പോൾ, പരിശോധനയ്ക്കിടെ ക്വാളിറ്റി ഗാർഡ് ഈ സ്ലോട്ടിനെ മറികടക്കുന്നു.",
   "guard.toml.title": ".unirtm.toml ഫാൾബാക്ക് എഡിറ്റർ",
-  "guard.toml.subtitle":
-    "പ്രോജക്റ്റിൻ്റെ സോഴ്സ് ഓഫ് ട്രൂത്ത് കോൺഫിഗറേഷൻ നേരിട്ട് പരിശോധിക്കുക അല്ലെങ്കിൽ എഡിറ്റ് ചെയ്യുക.",
+  "guard.toml.subtitle": "പ്രോജക്റ്റിൻ്റെ സോഴ്സ് ഓഫ് ട്രൂത്ത് കോൺഫിഗറേഷൻ നേരിട്ട് പരിശോധിക്കുക അല്ലെങ്കിൽ എഡിറ്റ് ചെയ്യുക.",
   "guard.toml.unsaved": "സംരക്ഷിക്കാത്ത മാറ്റങ്ങൾ",
   "guard.toml.hint": "എഡിറ്റുകൾ സംരക്ഷിക്കുന്നതിന് മുമ്പ് TOML വാക്യഘടനയുടെ സാധുതയ്ക്കായി പരിശോധിച്ചുറപ്പിച്ചു.",
   "guard.last_checked": "അവസാനം പരിശോധിച്ചത്",
@@ -2510,8 +2462,7 @@ export const mlIn: TranslationDict = {
   "guard.tabs.settings": "ക്രമീകരണങ്ങൾ",
   "guard.actions.settings": "ക്രമീകരണങ്ങൾ",
   "guard.logs.title": "രേഖകൾ",
-  "guard.logs.empty":
-    "ഇതുവരെ ലോഗുകളൊന്നുമില്ല. പരിശോധിക്കാൻ ചെക്ക് സ്റ്റേജ് അല്ലെങ്കിൽ ചെക്ക് ചേഞ്ച്ഡ് ക്ലിക്ക് ചെയ്യുക.",
+  "guard.logs.empty": "ഇതുവരെ ലോഗുകളൊന്നുമില്ല. പരിശോധിക്കാൻ ചെക്ക് സ്റ്റേജ് അല്ലെങ്കിൽ ചെക്ക് ചേഞ്ച്ഡ് ക്ലിക്ക് ചെയ്യുക.",
   "guard.logs.copy": "ലോഗുകൾ പകർത്തുക",
   "guard.logs.copied": "പരിശോധനാ ലോഗുകൾ ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി",
   "guard.logs.clear": "രേഖകൾ മായ്‌ക്കുക",
@@ -2618,8 +2569,7 @@ export const mlIn: TranslationDict = {
   "git_identity.select_discovered_gpg": "-- കണ്ടെത്തിയ GPG കീ തിരഞ്ഞെടുക്കുക --",
   "git_identity.ssh_agent_ready": "SSH ഏജൻ്റ് സജീവമാക്കി (യാന്ത്രികമായി പാസ്‌വേഡ് രഹിതം)",
   "git_identity.gpg_agent_ready": "GPG ഏജൻ്റ് തയ്യാറാണ്",
-  "git_identity.ssh_key_placeholder":
-    "SSH ഏജൻ്റ് സ്വയമേവ ഉപയോഗിക്കുന്നതിന് ഇത് ശൂന്യമായി വിടുക (പാസ്‌വേഡ് രഹിത പാസ്‌ത്രൂ)",
+  "git_identity.ssh_key_placeholder": "SSH ഏജൻ്റ് സ്വയമേവ ഉപയോഗിക്കുന്നതിന് ഇത് ശൂന്യമായി വിടുക (പാസ്‌വേഡ് രഹിത പാസ്‌ത്രൂ)",
   "git_identity.ssh_key_hint":
     "ശൂന്യമായി ഇടുമ്പോൾ, സ്വകാര്യ കീ പാസ്‌വേഡ് ആവർത്തിച്ച് നൽകുന്നത് ഒഴിവാക്കുന്നതിനായി സജീവമാക്കിയ എസ്എസ്എച്ച് ഏജൻ്റിലൂടെയും സിസ്റ്റം എസ്എസ്എച്ച് കോൺഫിഗറേഷനിലൂടെയും പാസ്‌വേഡ് രഹിത പ്രാമാണീകരണം Git സ്വയമേവ പൂർത്തിയാക്കും.",
   "git_identity.gpg_key_hint":

@@ -194,8 +194,7 @@ export const taIn: TranslationDict = {
   "explorer.time_seconds_ago": "{sec} s ago",
   "explorer.time_just_now": "இப்போது தான்",
   "explorer.history_restored": "Successfully restored to snapshot at  {time}",
-  "explorer.history_footer_tip":
-    "💡 உள்ளூர் வரலாறானது Git இல் இருந்து சுயாதீனமானது மற்றும் உறுதியற்ற வரைவுகளை மீட்டெடுக்கிறது.",
+  "explorer.history_footer_tip": "💡 உள்ளூர் வரலாறானது Git இல் இருந்து சுயாதீனமானது மற்றும் உறுதியற்ற வரைவுகளை மீட்டெடுக்கிறது.",
   "explorer.history_restore": "பதிப்பை மீட்டமை",
   "explorer.history_restore_tip": "இந்த ஸ்னாப்ஷாட்டில் பணியிட கோப்பு உள்ளடக்கத்தை மீட்டமைக்கவும்",
   "explorer.history_compare": "வேறுபாட்டை ஒப்பிடுக",
@@ -262,10 +261,8 @@ export const taIn: TranslationDict = {
   "about.copied_cmd": "நகலெடுக்கப்பட்ட கட்டளை",
   "about.copy_upgrade_cmd": "மேம்படுத்தல் கட்டளையை நகலெடுக்கவும்",
   "guard.modal.restore_defaults": "இயல்புநிலைகளை மீட்டமை",
-  "guard.modal.ext_hint":
-    "இயல்புநிலைகளைப் பயன்படுத்த காலியாக விடவும். கமாவால் பிரிக்கப்பட்ட நீட்டிப்புகள் (எ.கா. .go, .ts, .vue).",
-  "guard.modal.exclude_files_hint":
-    "காற்புள்ளியால் பிரிக்கப்பட்ட கோப்பு பெயர்கள் அல்லது குளோப் பேட்டர்ன்கள் விலக்கப்பட வேண்டும்.",
+  "guard.modal.ext_hint": "இயல்புநிலைகளைப் பயன்படுத்த காலியாக விடவும். கமாவால் பிரிக்கப்பட்ட நீட்டிப்புகள் (எ.கா. .go, .ts, .vue).",
+  "guard.modal.exclude_files_hint": "காற்புள்ளியால் பிரிக்கப்பட்ட கோப்பு பெயர்கள் அல்லது குளோப் பேட்டர்ன்கள் விலக்கப்பட வேண்டும்.",
   "guard.modal.exclude_dirs_hint": "இந்த விதியிலிருந்து விலக்குவதற்கு கமாவால் பிரிக்கப்பட்ட கோப்பகங்கள்.",
   "guard.modal.max_size_hint": "வரம்பை மீறும் பெரிய கோப்புகளை Git களஞ்சியத்தில் ஈடுபடுத்தாமல் தடுக்கவும்.",
   "guard.modal.severity_warn_opt": "எச்சரிக்கை",
@@ -331,8 +328,7 @@ export const taIn: TranslationDict = {
   "guard.rule.slot_security_gosec.desc":
     "கோ மூலக் கோப்புகளுக்கான AST-அடிப்படையிலான பாதுகாப்பு ஸ்கேனர், SQL ஊசிகளைக் கொடியிடுதல், பலவீனமான கிரிப்டோ மற்றும் கோப்பு டிராவர்சல் பாதிப்புகள்.",
   "guard.rule.slot_security_gosec.name": "AST பாதுகாப்பு ஸ்கேனருக்கு செல்க (gosec)",
-  "guard.rule.slot_secret_gitleaks.desc":
-    "வேலை செய்யும் மரம் முழுவதும் ஆழமான தணிக்கைகளைச் செய்ய Gitleaks ஐப் பயன்படுத்துகிறது.",
+  "guard.rule.slot_secret_gitleaks.desc": "வேலை செய்யும் மரம் முழுவதும் ஆழமான தணிக்கைகளைச் செய்ய Gitleaks ஐப் பயன்படுத்துகிறது.",
   "guard.rule.slot_secret_gitleaks.name": "Git வரலாறு இரகசிய தணிக்கை (Gitleaks)",
   "guard.rule.slot_go_linter.desc":
     "errcheck, govet, staticcheck மற்றும் பயன்படுத்தப்படாத மறைந்த குறைபாடுகளைக் கண்டறியும் விரிவான Go நிலையான பகுப்பாய்வு.",
@@ -479,8 +475,7 @@ export const taIn: TranslationDict = {
   "scm.toast.unstage_failed": "நிலைமாற்றம் தோல்வியடைந்தது",
   "scm.toast.stage_failed": "ஸ்டேஜிங் செயல்பாடு தோல்வியடைந்தது",
   "common.reset": "மீட்டமை",
-  "shortcuts.workbench.action.showCommands.desc":
-    "அம்சங்கள், பக்கங்களைத் தேட அல்லது கட்டளைகளை இயக்க கட்டளைத் தட்டுகளைத் திறக்கவும்",
+  "shortcuts.workbench.action.showCommands.desc": "அம்சங்கள், பக்கங்களைத் தேட அல்லது கட்டளைகளை இயக்க கட்டளைத் தட்டுகளைத் திறக்கவும்",
   "shortcuts.workbench.action.showCommands.title": "அனைத்து கட்டளைகளையும் காட்டு (கட்டளை தட்டு)",
   "shortcuts.json_saved_toast": "keybindings.json வெற்றிகரமாக சேமிக்கப்பட்டது",
   "shortcuts.json_root_array_err": "ரூட் என்பது விசை பிணைப்பு பொருள்களின் வரிசையாக இருக்க வேண்டும்",
@@ -575,8 +570,7 @@ export const taIn: TranslationDict = {
   "shortcuts.workbench.action.terminal.toggleTerminal.desc":
     "செயலில் உள்ள ஒருங்கிணைந்த முனையத்தில் கவனம் செலுத்தவும் அல்லது மாற்றவும்",
   "shortcuts.workbench.action.terminal.toggleTerminal.title": "ஒருங்கிணைந்த முனையத்தை நிலைமாற்று",
-  "shortcuts.workbench.action.togglePanel.desc":
-    "டெர்மினல், டாஸ்க்குகள் மற்றும் அவுட்புட்டுக்கு கீழே உள்ள டிராயரை மாற்றவும்",
+  "shortcuts.workbench.action.togglePanel.desc": "டெர்மினல், டாஸ்க்குகள் மற்றும் அவுட்புட்டுக்கு கீழே உள்ள டிராயரை மாற்றவும்",
   "shortcuts.workbench.action.togglePanel.title": "பாட்டம் பேனலை நிலைமாற்று",
   "shortcuts.workbench.action.toggleSidebarVisibility.desc": "முதன்மை மடிக்கக்கூடிய பக்க பட்டி வழிசெலுத்தலை நிலைமாற்று",
   "shortcuts.workbench.action.toggleSidebarVisibility.title": "முதன்மை பக்க பட்டியை நிலைமாற்று",
@@ -596,8 +590,7 @@ export const taIn: TranslationDict = {
   "shortcuts.preset_sublime_name": "உன்னதமான உரை",
   "shortcuts.preset_vim_desc": "விம் பாணி வழிசெலுத்தல்: ஸ்பேஸ் ஸ்பேஸ், Ctrl+P, Ctrl+W V, Ctrl+W T, G Q",
   "shortcuts.preset_vim_name": "விம் உடை",
-  "shortcuts.preset_jetbrains_desc":
-    "JetBrains விசை பிணைப்புகள்: Ctrl+Shift+A, Ctrl+Shift+N, Alt+F12, Alt+1, Ctrl+Alt+S",
+  "shortcuts.preset_jetbrains_desc": "JetBrains விசை பிணைப்புகள்: Ctrl+Shift+A, Ctrl+Shift+N, Alt+F12, Alt+1, Ctrl+Alt+S",
   "shortcuts.preset_jetbrains_name": "JetBrains / IntelliJ ஐடியா",
   "shortcuts.preset_vscode_desc": "கிளாசிக் VS குறியீடு விசை பிணைப்புகள்: Ctrl+Shift+P, Ctrl+P, Ctrl+`, Ctrl+B",
   "shortcuts.preset_vscode_name": "VS குறியீடு (இயல்புநிலை)",
@@ -611,13 +604,11 @@ export const taIn: TranslationDict = {
   "cmdpalette.cmd_scope_title": "நோக்கத்தை மாற்று (பணியிடம் / பயனர் பொது)",
   "cmdpalette.cmd_theme_desc": "ஹை-கான்ட்ராஸ்ட் டார்க் மோட் மற்றும் கிளீன் லைட் தீம் இடையே மாறவும்",
   "cmdpalette.cmd_theme_title": "ஒளி / இருண்ட தோற்றப் பயன்முறையை மாற்றவும்",
-  "cmdpalette.cmd_shortcuts_desc":
-    "VS குறியீட்டுடன் சீரமைக்கப்பட்ட விசைப்பலகை குறுக்குவழிகளின் முழுப் பட்டியலைக் காண்க",
+  "cmdpalette.cmd_shortcuts_desc": "VS குறியீட்டுடன் சீரமைக்கப்பட்ட விசைப்பலகை குறுக்குவழிகளின் முழுப் பட்டியலைக் காண்க",
   "cmdpalette.cmd_shortcuts_title": "விசைப்பலகை குறுக்குவழிகள் குறிப்பு (VS குறியீடு சீரமைக்கப்பட்டது)",
   "cmdpalette.cmd_about_desc": "பதிப்பு உருவாக்கத் தகவல், உரிமத் தகவல் மற்றும் சேஞ்ச்லாக் ஆகியவற்றைக் காண்க",
   "cmdpalette.cmd_about_title": "யூனிஆர்டிஎம் பற்றி (சுமார்)",
-  "cmdpalette.cmd_settings_desc":
-    "தீம்கள், நெட்வொர்க் ப்ராக்ஸிகள், தானாக புதுப்பித்தல் மற்றும் பாதுகாப்பு விசைகளை உள்ளமைக்கவும்",
+  "cmdpalette.cmd_settings_desc": "தீம்கள், நெட்வொர்க் ப்ராக்ஸிகள், தானாக புதுப்பித்தல் மற்றும் பாதுகாப்பு விசைகளை உள்ளமைக்கவும்",
   "cmdpalette.cmd_settings_title": "விருப்பத்தேர்வுகள் மற்றும் அமைப்புகள் (அமைப்புகள்)",
   "cmdpalette.cmd_environments_desc": "பணியிடம் மற்றும் பயனர் உலகளாவிய சூழல் மாறிகளை கட்டமைத்து நிர்வகிக்கவும்",
   "cmdpalette.cmd_environments_title": "சுற்றுச்சூழல் மாறிகள் (சுற்றுச்சூழல்கள்)",
@@ -625,16 +616,13 @@ export const taIn: TranslationDict = {
   "cmdpalette.cmd_tasks_title": "திட்ட ஆட்டோமேஷன் பணிகள் (பணிகள்)",
   "cmdpalette.cmd_tools_desc": "Node.js, Python, Go, Rust மற்றும் இயக்க நேர பதிப்புகளை விரைவாக நிர்வகிக்கவும்",
   "cmdpalette.cmd_tools_title": "கருவித்தொகுப்புகள் & இயக்க நேரங்கள் (கருவிகள்)",
-  "cmdpalette.cmd_guard_desc":
-    "பாதுகாப்பு ஸ்கேனிங், கசிவு குறுக்கீடு மற்றும் வடிவமைப்பு இணக்கம் ஆகியவற்றை முன்-கமிட் செய்யவும்",
+  "cmdpalette.cmd_guard_desc": "பாதுகாப்பு ஸ்கேனிங், கசிவு குறுக்கீடு மற்றும் வடிவமைப்பு இணக்கம் ஆகியவற்றை முன்-கமிட் செய்யவும்",
   "cmdpalette.cmd_guard_title": "தரமான காவலர் சேணம் (காவலர்)",
   "cmdpalette.cmd_dashboard_desc": "யூனிஆர்டிஎம் திட்ட நிலை மேலோட்டம், இயக்க நேர அளவீடுகள் மற்றும் விரைவான செயல்கள்",
   "cmdpalette.cmd_dashboard_title": "திட்ட மேலோட்டம் டாஷ்போர்டு (டாஷ்போர்டு)",
-  "cmdpalette.cmd_marketplace_desc":
-    "தீம்கள், செருகுநிரல்கள் மற்றும் சுற்றுச்சூழல் அமைப்பு நீட்டிப்புகளைக் கண்டறிந்து நிறுவவும்",
+  "cmdpalette.cmd_marketplace_desc": "தீம்கள், செருகுநிரல்கள் மற்றும் சுற்றுச்சூழல் அமைப்பு நீட்டிப்புகளைக் கண்டறிந்து நிறுவவும்",
   "cmdpalette.cmd_marketplace_title": "விரிவாக்க சந்தை (சந்தை)",
-  "cmdpalette.cmd_doctor_desc":
-    "முக்கிய இயக்க நேரங்கள், ஷிம்கள் ரூட்டிங், வட்டு தடங்கள் மற்றும் API ஒதுக்கீடுகளை ஆய்வு செய்யவும்",
+  "cmdpalette.cmd_doctor_desc": "முக்கிய இயக்க நேரங்கள், ஷிம்கள் ரூட்டிங், வட்டு தடங்கள் மற்றும் API ஒதுக்கீடுகளை ஆய்வு செய்யவும்",
   "cmdpalette.cmd_doctor_title": "சிஸ்டம் ஹெல்த் நோயறிதல் (டாக்டர்)",
   "cmdpalette.cmd_scm_desc": "மாற்றங்கள், நிலை கோப்புகள், கிளைகளை மாற்றுதல் மற்றும் git கமிட் வரைபடங்களைக் காண்க",
   "cmdpalette.cmd_scm_title": "மூலக் கட்டுப்பாடு (SCM / Git)",
@@ -649,8 +637,7 @@ export const taIn: TranslationDict = {
   "cmdpalette.exec_tip": "செயல்படுத்து",
   "cmdpalette.nav_tip": "வழிசெலுத்தவும்",
   "cmdpalette.empty": "பொருந்தக்கூடிய அம்சங்கள் அல்லது கட்டளைகள் எதுவும் இல்லை",
-  "cmdpalette.placeholder":
-    "அம்சங்களைத் தேடுங்கள், பார்வைகளுக்குச் செல்லவும் அல்லது விரைவான கட்டளைகளை இயக்கவும் ({shortcut})...",
+  "cmdpalette.placeholder": "அம்சங்களைத் தேடுங்கள், பார்வைகளுக்குச் செல்லவும் அல்லது விரைவான கட்டளைகளை இயக்கவும் ({shortcut})...",
   "settings.mirror_baidu": "பைடு மிரர்",
   "settings.mirror_sustech": "SUSTech",
   "settings.mirror_bfsu": "BFSU",
@@ -757,18 +744,15 @@ export const taIn: TranslationDict = {
   "settings.profile_creating": "உருவாக்குகிறது...",
   "settings.profile_name_placeholder": "எ.கா. கார்ப்பரேட் நேரடி வரி",
   "settings.profile_name_label": "காட்சி பெயர்",
-  "settings.profile_id_hint":
-    "CLI மாறுவதற்குப் பயன்படுத்தப்பட்டது; எண்ணெழுத்து எழுத்துக்கள், ஹைபன்கள் மற்றும் அடிக்கோடிட்டுகள் மட்டுமே",
+  "settings.profile_id_hint": "CLI மாறுவதற்குப் பயன்படுத்தப்பட்டது; எண்ணெழுத்து எழுத்துக்கள், ஹைபன்கள் மற்றும் அடிக்கோடிட்டுகள் மட்டுமே",
   "settings.profile_id_placeholder": "எ.கா. நிறுவனம்-உள் அல்லது வேகமான கண்ணாடி",
   "settings.profile_id_label": "சுயவிவர ஐடி",
-  "settings.profile_modal_sub":
-    "தற்போதைய நெட்வொர்க் மற்றும் சுற்றுச்சூழல் கண்ணாடி அமைப்புகளை ஒரு சுயாதீன சுயவிவரமாக சேமிக்கவும்",
+  "settings.profile_modal_sub": "தற்போதைய நெட்வொர்க் மற்றும் சுற்றுச்சூழல் கண்ணாடி அமைப்புகளை ஒரு சுயாதீன சுயவிவரமாக சேமிக்கவும்",
   "settings.scroll_right": "வலதுபுறமாக உருட்டவும்",
   "settings.scroll_left": "இடதுபுறமாக உருட்டவும்",
   "settings.mirrors_ping_all_btn": "அனைத்து வேகங்களையும் சோதிக்கவும்",
   "settings.mirrors_pinging": "சோதனை வேகம்...",
-  "settings.mirrors_ping_all_tip":
-    "மேட்ரிக்ஸில் உள்ள அனைத்து சுற்றுச்சூழல் கண்ணாடிகளுக்கும் ஒரே நேரத்தில் சோதனை தாமதம்",
+  "settings.mirrors_ping_all_tip": "மேட்ரிக்ஸில் உள்ள அனைத்து சுற்றுச்சூழல் கண்ணாடிகளுக்கும் ஒரே நேரத்தில் சோதனை தாமதம்",
   "settings.proxy_socks5_placeholder": "socks5://127.0.0.1:10808 (விரும்பினால்)",
   "settings.proxy_http_placeholder": "http://127.0.0.1:7890 (முடக்க காலியாக விடவும்)",
   "settings.proxy_latency": "Latency  {rtt} ms",
@@ -840,8 +824,7 @@ export const taIn: TranslationDict = {
   "marketplace.installed_product_icon_desc": "உள்ளூர் VS குறியீடு தயாரிப்பு ஐகான் தீம் நீட்டிப்பு நிறுவப்பட்டது",
   "marketplace.installed_icon_desc": "உள்ளூர் VS கோட் கோப்பு ஐகான் தீம் நீட்டிப்பு நிறுவப்பட்டது",
   "marketplace.installed_color_desc": "உள்ளூர் VS குறியீடு வண்ண தீம் நீட்டிப்பு நிறுவப்பட்டது",
-  "marketplace.codicons_theme_desc":
-    "விஷுவல் ஸ்டுடியோ குறியீடு அதிகாரப்பூர்வ உள்ளமைக்கப்பட்ட இயல்புநிலை தயாரிப்பு ஐகான் தீம்",
+  "marketplace.codicons_theme_desc": "விஷுவல் ஸ்டுடியோ குறியீடு அதிகாரப்பூர்வ உள்ளமைக்கப்பட்ட இயல்புநிலை தயாரிப்பு ஐகான் தீம்",
   "marketplace.codicons_theme_name": "கோடிகான்கள் தயாரிப்பு சின்னங்கள்",
   "marketplace.seti_theme_desc": "விஷுவல் ஸ்டுடியோ கோட் அதிகாரப்பூர்வ உள்ளமைக்கப்பட்ட இயல்புநிலை கோப்பு ஐகான் தீம்",
   "marketplace.seti_theme_name": "Seti UI கோப்பு சின்னங்கள்",
@@ -853,11 +836,9 @@ export const taIn: TranslationDict = {
   "marketplace.empty_color_themes": "பொருந்தும் வண்ண தீம்கள் எதுவும் இல்லை",
   "marketplace.search_product_icons_ph":
     "Open VSX இல் தயாரிப்பு ஐகான் தீம்களைத் தேடுங்கள் (எ.கா. சரளமான சின்னங்கள், கோடிகான்கள்)...",
-  "marketplace.search_icons_ph":
-    "Open VSX இல் கோப்பு ஐகான் தீம்களைத் தேடுங்கள் (எ.கா. மெட்டீரியல் ஐகான், VSCode ஐகான்கள்)...",
+  "marketplace.search_icons_ph": "Open VSX இல் கோப்பு ஐகான் தீம்களைத் தேடுங்கள் (எ.கா. மெட்டீரியல் ஐகான், VSCode ஐகான்கள்)...",
   "marketplace.search_themes_ph": "Open VSX இல் வண்ணத் தீம்களைத் தேடுங்கள் (எ.கா. டிராகுலா, ஒன் டார்க், கேட்புசின்)...",
-  "marketplace.search_installed_ph":
-    "நிறுவப்பட்ட வண்ண தீம்கள், கோப்பு ஐகான்கள் அல்லது தயாரிப்பு ஐகான்களைத் தேடுங்கள்...",
+  "marketplace.search_installed_ph": "நிறுவப்பட்ட வண்ண தீம்கள், கோப்பு ஐகான்கள் அல்லது தயாரிப்பு ஐகான்களைத் தேடுங்கள்...",
   "marketplace.category_dracula": "டிராகுலா (நிறங்கள்)",
   "marketplace.category_material": "பொருள் (கோப்புகள்)",
   "marketplace.category_fluent": "சரளமான சின்னங்கள் (UI)",
@@ -920,8 +901,7 @@ export const taIn: TranslationDict = {
   "runtimes.empty_user_title": "பயனர் சுயவிவரத்தில் எந்த கருவிகளும் உள்ளமைக்கப்படவில்லை",
   "runtimes.check_updates": "புதுப்பிப்புகளைச் சரிபார்க்கவும்",
   "runtimes.checking_updates": "புதுப்பிப்புகளைச் சரிபார்க்கிறது...",
-  "runtimes.check_updates_title":
-    "அனைத்து கருவிகளுக்கும் சமீபத்திய ரிமோட் வெளியீடுகள் மற்றும் புதுப்பிப்புகளைச் சரிபார்க்கவும்",
+  "runtimes.check_updates_title": "அனைத்து கருவிகளுக்கும் சமீபத்திய ரிமோட் வெளியீடுகள் மற்றும் புதுப்பிப்புகளைச் சரிபார்க்கவும்",
   "runtimes.batch_update_failed": "Batch upgrade failed:  {error}",
   "runtimes.skipped_pinned": ", skipped  {count}  protected item(s)",
   "runtimes.batch_update_success": "Batch upgrade complete: Successfully upgraded  {count}  tool(s)",
@@ -959,8 +939,7 @@ export const taIn: TranslationDict = {
   "runtimes.all_up_to_date": "அனைத்து கருவிகளும் ஏற்கனவே புதுப்பித்த நிலையில் உள்ளன.",
   "runtimes.upgrades_found": "Found  {count}  tools that can be upgraded to latest version.",
   "runtimes.upgradable_tools": "மேம்படுத்தக்கூடிய கருவிகள்",
-  "runtimes.latest_warning":
-    "உருவாக்க மறுஉற்பத்திக்கு உத்தரவாதம் அளிக்க சமீபத்திய பதிப்பிற்குப் பதிலாக சரியான பதிப்பைப் பின் செய்யவும்",
+  "runtimes.latest_warning": "உருவாக்க மறுஉற்பத்திக்கு உத்தரவாதம் அளிக்க சமீபத்திய பதிப்பிற்குப் பதிலாக சரியான பதிப்பைப் பின் செய்யவும்",
   "runtimes.ver_missing_workspace": "பணியிடத்தில் கட்டமைக்கப்பட்டது, ஆனால் உள்நாட்டில் பதிவிறக்கம் செய்யப்படவில்லை",
   "runtimes.ver_missing_user": "பயனர் சுயவிவரத்தில் கட்டமைக்கப்பட்டது, ஆனால் உள்நாட்டில் பதிவிறக்கம் செய்யப்படவில்லை",
   "runtimes.ver_cached": "உள்ளூர் குளத்தில் தேக்ககப்படுத்தப்பட்டது, பதிவிறக்கம் செய்யாமல் உடனடியாக மாறவும்",
@@ -1026,8 +1005,7 @@ export const taIn: TranslationDict = {
   "doctor.core_version": "முக்கிய பதிப்பு",
   "doctor.warning_desc": "உள்ளமைவு சிக்கல்கள் கண்டறியப்பட்டன; தீர்க்க கீழே உள்ள பரிந்துரைகளை மதிப்பாய்வு செய்யவும்.",
   "doctor.warning_title": "தேர்வுமுறை பரிந்துரைகளுடன் சூழல் தயார்",
-  "doctor.healthy_desc":
-    "யூனிஆர்டிஎம் மேம்பாட்டு சூழல் பூஜ்ஜிய தடுப்பு சிக்கல்கள் அல்லது பாதிப்புகளுடன் முழுமையாக செயல்படுகிறது.",
+  "doctor.healthy_desc": "யூனிஆர்டிஎம் மேம்பாட்டு சூழல் பூஜ்ஜிய தடுப்பு சிக்கல்கள் அல்லது பாதிப்புகளுடன் முழுமையாக செயல்படுகிறது.",
   "doctor.running_desc": "விரிவான யூனிஆர்டிஎம் சுற்றுச்சூழல் சுகாதார நோயறிதலை இயக்குகிறது...",
   "doctor.run_doctor": "இயக்கு டாக்டர்",
   "doctor.running": "நோய் கண்டறிகிறது...",
@@ -1126,8 +1104,7 @@ export const taIn: TranslationDict = {
   "editor.line_col": "Ln  {line} , Col  {col}",
   "explorer.view_in_terminal": "டெர்மினலில் பார்க்கவும் / இயக்கவும்",
   "explorer.large_file_msg": "கோப்பு மிகவும் பெரியதாக உள்ளது (10 எம்பிக்கு மேல்) எடிட்டரில் காட்ட முடியாது.",
-  "explorer.binary_notice_msg":
-    "பைனரி அல்லது ஆதரிக்கப்படாத உரை குறியாக்கத்தைப் பயன்படுத்துவதால், கோப்பு எடிட்டரில் காட்டப்படாது.",
+  "explorer.binary_notice_msg": "பைனரி அல்லது ஆதரிக்கப்படாத உரை குறியாக்கத்தைப் பயன்படுத்துவதால், கோப்பு எடிட்டரில் காட்டப்படாது.",
   "explorer.binary_notice_title": "பைனரி கோப்பு",
   "explorer.split_in_group": "குழுவாக பிரிக்கவும்",
   "explorer.join_editor_group": "ஆசிரியர் குழுவில் சேரவும்",
@@ -1201,8 +1178,7 @@ export const taIn: TranslationDict = {
   "credential.gpg_passphrase_label": "GPG கடவுச்சொல்",
   "credential.ssh_placeholder": "SSH கடவுச்சொற்றொடரை உள்ளிடவும்...",
   "credential.gpg_placeholder": "GPG கடவுச்சொற்றொடரை உள்ளிடவும்...",
-  "credential.remember_session":
-    "இந்த பணியிட அமர்விற்கான கடவுச்சொற்றொடரை நினைவில் கொள்ளுங்கள் (அமர்வு தற்காலிக சேமிப்பு)",
+  "credential.remember_session": "இந்த பணியிட அமர்விற்கான கடவுச்சொற்றொடரை நினைவில் கொள்ளுங்கள் (அமர்வு தற்காலிக சேமிப்பு)",
   "credential.remember_hint":
     "ஆவியாகும் நினைவகத்தில் மட்டும் பாதுகாப்பாக சேமிக்கப்படும்; வெளியேறும்போது அல்லது மீண்டும் ஏற்றும்போது காலாவதியாகிறது",
   "credential.caps_lock": "கேப்ஸ் லாக் ஆன்",
@@ -1218,8 +1194,7 @@ export const taIn: TranslationDict = {
   "terminal.save_failed": "டெர்மினல் அமைப்பைப் புதுப்பிக்க முடியவில்லை",
   "terminal.detected_count": "{count}  terminal environments detected",
   "terminal.path": "இயங்கக்கூடிய பாதை",
-  "terminal.desc":
-    "யூனிஆர்டிஎம் ஒருங்கிணைந்த முனையம் மற்றும் பணிச் செயல்பாட்டிற்கான இயல்புநிலை ஷெல் சூழலை உள்ளமைக்கவும்",
+  "terminal.desc": "யூனிஆர்டிஎம் ஒருங்கிணைந்த முனையம் மற்றும் பணிச் செயல்பாட்டிற்கான இயல்புநிலை ஷெல் சூழலை உள்ளமைக்கவும்",
   "terminal.open_settings": "டெர்மினல் அமைப்புகள்",
   "terminal.new_terminal": "புதிய முனையம்",
   "terminal.split_vertical": "முனையத்தை செங்குத்தாக பிரிக்கவும்",
@@ -1228,8 +1203,7 @@ export const taIn: TranslationDict = {
   "terminal.tabs_title": "டெர்மினல் தாவல்கள்",
   "terminal.split_badge": "பிளவு",
   "drawer.empty_logs": "கணினி வெளியீடு பதிவுகள் இல்லை. இயக்க நேரம் மற்றும் நீட்டிப்பு நிகழ்வுகள் இங்கே தோன்றும்.",
-  "drawer.empty_tasks":
-    "பணி செயல்படுத்தல் பதிவுகள் இல்லை. இங்கே டெர்மினல் வெளியீடுகளை ஆய்வு செய்ய ஒரு பணியை இயக்கவும்.",
+  "drawer.empty_tasks": "பணி செயல்படுத்தல் பதிவுகள் இல்லை. இங்கே டெர்மினல் வெளியீடுகளை ஆய்வு செய்ய ஒரு பணியை இயக்கவும்.",
   "drawer.empty_doctor": "கண்டறியும் அறிக்கைகள் இல்லை. இங்கே முடிவுகளை பரிசோதிக்க மருத்துவர் சோதனையை இயக்கவும்.",
   "drawer.clear_logs": "Clear console logs",
   "drawer.copy_all": "Copy All Logs",
@@ -1281,8 +1255,7 @@ export const taIn: TranslationDict = {
   "runtimes.search_remote_placeholder": "அப்ஸ்ட்ரீம் வெளியீடுகளை வடிகட்டவும் (எ.கா. 20, lts, 1.24)...",
   "runtimes.no_installed": "No versions installed locally for this environment",
   "runtimes.modal_title": "சுற்றுச்சூழல் வெளியீட்டை நிறுவவும்",
-  "runtimes.modal_desc":
-    "அதிகாரப்பூர்வ மற்றும் கண்ணாடி களஞ்சியங்களிலிருந்து முன் தொகுக்கப்பட்ட பைனரிகளைத் தேர்ந்தெடுத்து நிறுவவும்.",
+  "runtimes.modal_desc": "அதிகாரப்பூர்வ மற்றும் கண்ணாடி களஞ்சியங்களிலிருந்து முன் தொகுக்கப்பட்ட பைனரிகளைத் தேர்ந்தெடுத்து நிறுவவும்.",
   "runtimes.remote_list_tip": "நிறுவலுக்கு அதிகாரப்பூர்வ வெளியீடுகள் உள்ளன",
   "runtimes.count_runtimes_suffix": "Environments",
   "runtimes.count_installed_suffix": "நிறுவப்பட்ட வெளியீடுகள்",
@@ -1326,8 +1299,7 @@ export const taIn: TranslationDict = {
   "sidebar.group_marketplace": "சிறப்பு நீட்டிப்புகள்",
   "sidebar.group_doctor": "சிஸ்டம் டயக்னோஸ்டிக்ஸ்",
   "tasks.title": "ஒருங்கிணைந்த பணி ரன்னர்",
-  "tasks.desc":
-    ".unirtm.toml இல் வரையறுக்கப்பட்ட குறுக்கு மொழி பணிகள், ஒரே கிளிக்கில் குறுக்கு-தளத்தில் செயல்படுத்தப்படும்.",
+  "tasks.desc": ".unirtm.toml இல் வரையறுக்கப்பட்ட குறுக்கு மொழி பணிகள், ஒரே கிளிக்கில் குறுக்கு-தளத்தில் செயல்படுத்தப்படும்.",
   "tasks.run": "ஓடவும்",
   "tasks.running": "ஓடுகிறது",
   "tasks.create_btn": "புதிய பணி",
@@ -1402,8 +1374,7 @@ export const taIn: TranslationDict = {
   "settings.color_theme": "வண்ண தீம்",
   "settings.color_theme_desc": "வொர்க் பெஞ்ச் வண்ண தீம், VS கோட் தீம் தரநிலையுடன் 100% இணக்கமானது.",
   "settings.icon_theme": "கோப்பு ஐகான் தீம்",
-  "settings.icon_theme_desc":
-    "வொர்க்பெஞ்சிற்கான கோப்பு மற்றும் கருவி ஐகான் தீம், 100% VS குறியீடு ஐகான் தரநிலையுடன் சீரமைக்கப்பட்டது.",
+  "settings.icon_theme_desc": "வொர்க்பெஞ்சிற்கான கோப்பு மற்றும் கருவி ஐகான் தீம், 100% VS குறியீடு ஐகான் தரநிலையுடன் சீரமைக்கப்பட்டது.",
   "settings.product_icon_theme": "தயாரிப்பு ஐகான் தீம்",
   "settings.product_icon_theme_desc":
     "பொத்தான்கள், செயல்கள் மற்றும் நிலை குறிகாட்டிகளுக்கான தயாரிப்பு மற்றும் பணியிட UI ஐகான் தீம். கோடிகான்கள் மற்றும் மூன்றாம் தரப்பு தயாரிப்பு ஐகான் நீட்டிப்புகளை ஆதரிக்கிறது.",
@@ -1418,8 +1389,7 @@ export const taIn: TranslationDict = {
   "settings.marketplace_title": "ஆன்லைன் தீம் சந்தை (திறந்த VSX)",
   "settings.marketplace_desc":
     "Real-time search and one-click installation of themes and icon sets directly from Open VSX.",
-  "settings.marketplace_search_placeholder":
-    "தீம்கள் அல்லது ஐகான் செட்களைத் தேடுங்கள் (எ.கா. டிராகுலா, மெட்டீரியல், கேட்புசின்)...",
+  "settings.marketplace_search_placeholder": "தீம்கள் அல்லது ஐகான் செட்களைத் தேடுங்கள் (எ.கா. டிராகுலா, மெட்டீரியல், கேட்புசின்)...",
   "settings.install": "நிறுவவும்",
   "settings.one_click_install": "நிறுவவும்",
   "settings.installed": "நிறுவப்பட்டது",
@@ -1433,8 +1403,7 @@ export const taIn: TranslationDict = {
   "settings.update_auto": "தொடக்கத்தில் புதுப்பிப்புகளைத் தானாகச் சரிபார்க்கவும்",
   "settings.update_auto_desc": "துவக்கத்தின் போது பின்னணியில் புதிய GitHub வெளியீடுகளை அமைதியாகச் சரிபார்க்கவும்",
   "settings.update_manual": "கைமுறை சரிபார்ப்பு மட்டுமே",
-  "settings.update_manual_desc":
-    "பற்றி உரையாடலில் கைமுறையாகக் கிளிக் செய்யும் போது மட்டுமே புதுப்பிப்புகளைச் சரிபார்க்கவும்",
+  "settings.update_manual_desc": "பற்றி உரையாடலில் கைமுறையாகக் கிளிக் செய்யும் போது மட்டுமே புதுப்பிப்புகளைச் சரிபார்க்கவும்",
   "settings.tray_section": "கணினி தட்டு மற்றும் சாளர நடத்தை",
   "settings.enable_tray": "கணினி தட்டை இயக்கு",
   "settings.enable_tray_desc": "கணினி தட்டு / மெனு பட்டியில் ஐகானை வைத்திருக்கவும் (இயல்பாக முடக்கப்பட்டது)",
@@ -1553,18 +1522,15 @@ export const taIn: TranslationDict = {
   "settings.concurrency_title": "ஒத்திசைவு & ஆட்டோமேஷன்",
   "settings.concurrency_sub": "இணையான செயலாக்கம், தானாக நிறுவுதல் மற்றும் பணி வெளியீட்டு முறைகள்",
   "settings.jobs": "ஒரே நேரத்தில் வேலைகள் வரம்பு",
-  "settings.jobs_desc":
-    "அதிகபட்ச ஒரே நேரத்தில் பதிவிறக்கங்கள் மற்றும் பணி செயல்படுத்தல்கள். சிஸ்டம் CPU கோர் எண்ணிக்கைக்கு 0 இயல்புநிலை.",
+  "settings.jobs_desc": "அதிகபட்ச ஒரே நேரத்தில் பதிவிறக்கங்கள் மற்றும் பணி செயல்படுத்தல்கள். சிஸ்டம் CPU கோர் எண்ணிக்கைக்கு 0 இயல்புநிலை.",
   "settings.jobs_auto": "0 (தானியங்கு)",
   "settings.auto_install": "தானியங்கு நிறுவல் கருவிகள்",
-  "settings.auto_install_desc":
-    "பணிகளைச் செய்யும்போது பின்னணியில் காணாமல் போன கருவிகளைத் தானாகப் பதிவிறக்கி நிறுவவும்.",
+  "settings.auto_install_desc": "பணிகளைச் செய்யும்போது பின்னணியில் காணாமல் போன கருவிகளைத் தானாகப் பதிவிறக்கி நிறுவவும்.",
   "settings.task_timeout": "பணி நேரம் முடிந்தது",
   "settings.task_timeout_desc":
     "பணிகளுக்கான உலகளாவிய செயலாக்க நேரம் முடிந்தது (எ.கா. 10மீ, 30மீ, 600வி). பணி நிலை அமைப்புகளைப் பின்பற்ற, காலியாக விடவும்.",
   "settings.task_output": "பணி வெளியீட்டு முறை",
-  "settings.task_output_desc":
-    "ஒரே நேரத்தில் பணி இயக்கங்களுக்கான கன்சோல் வெளியீட்டு வடிவமைப்பு மற்றும் ஒருங்கிணைப்பு முறை.",
+  "settings.task_output_desc": "ஒரே நேரத்தில் பணி இயக்கங்களுக்கான கன்சோல் வெளியீட்டு வடிவமைப்பு மற்றும் ஒருங்கிணைப்பு முறை.",
   "settings.task_output_interleaved": "இன்டர்லீவ்ட் (நிகழ்நேர நேரடி ஸ்ட்ரீமிங்)",
   "settings.task_output_prefix": "முன்னொட்டு (ஒவ்வொரு வரியிலும் பணியின் பெயரை முன்வைக்கவும்)",
   "settings.task_output_quiet": "அமைதியானது (தோல்வியில் மட்டுமே வெளியீடு)",
@@ -1606,8 +1572,7 @@ export const taIn: TranslationDict = {
     "Git ஹூக்குகள் (pre-commit, commit-msg போன்றவை) நேரடியாக உள்ளூர் களஞ்சியத்தின் .git கோப்பகம் மற்றும் திட்ட மரபுகளுடன் பிணைக்கப்படுகின்றன, மேலும் பயனர் நோக்கத்தில் உள்ளமைக்க முடியாது.",
   "settings.switch_to_workspace": "பணியிட கட்டமைப்பிற்கு மாறு",
   "settings.hooks_run_modal_title": "டெஸ்ட் எக்ஸிகியூட் லைஃப்சைக்கிள் ஹூக்",
-  "settings.hooks_run_modal_sub":
-    "தற்போதைய பணியிடத்தில் UniRTM மல்டி-இன்ஜின் வழியாக அனுப்பவும் மற்றும் செயல்படுத்தவும்",
+  "settings.hooks_run_modal_sub": "தற்போதைய பணியிடத்தில் UniRTM மல்டி-இன்ஜின் வழியாக அனுப்பவும் மற்றும் செயல்படுத்தவும்",
   "settings.hooks_running": "ஹூக் ஸ்கிரிப்டை இயக்குகிறது, காத்திருக்கவும்...",
   "settings.cat_aliases": "கருவி பதிப்பு மாற்றுப்பெயர்கள்",
   "settings.cat_aliases_sub":
@@ -1674,8 +1639,7 @@ export const taIn: TranslationDict = {
   "settings.official_direct": "நேரடி (அதிகாரப்பூர்வ)",
   "settings.test_connection": "சோதனை இணைப்பு",
   "settings.plugin_isolation_title": "பெயர்வெளி தனிமைப்படுத்தல்",
-  "settings.plugin_isolation_desc":
-    "அனைத்து நீட்டிப்பு உள்ளமைவுகளும் செருகுநிரல்களின் கீழ் கண்டிப்பாக தனிமைப்படுத்தப்பட்டுள்ளன.<id>.",
+  "settings.plugin_isolation_desc": "அனைத்து நீட்டிப்பு உள்ளமைவுகளும் செருகுநிரல்களின் கீழ் கண்டிப்பாக தனிமைப்படுத்தப்பட்டுள்ளன.<id>.",
   "settings.no_plugins": "இன்னும் சொருகி உள்ளமைவுகள் இல்லை.",
   "settings.sec_core_title": "ஒதுக்கப்பட்ட அட்டவணைகள்",
   "settings.sec_core_desc":
@@ -1810,8 +1774,7 @@ export const taIn: TranslationDict = {
   "icon_picker.hdd_desc": '2.5" போர்ட்டபிள் மெக்கானிக்கல் ஹார்ட் டிரைவ்',
   "icon_picker.key_desc": "FIDO2 பாதுகாப்பு விசை வன்பொருள்",
   "marketplace.title": "சந்தை",
-  "marketplace.subtitle":
-    "VS கோட் இணக்கமான தீம்கள், ஐகான் செட்கள் மற்றும் யூனிஆர்டிஎம் டெவலப்பர் டூல் தொகுப்புகளை ஆராய்ந்து நிறுவவும்.",
+  "marketplace.subtitle": "VS கோட் இணக்கமான தீம்கள், ஐகான் செட்கள் மற்றும் யூனிஆர்டிஎம் டெவலப்பர் டூல் தொகுப்புகளை ஆராய்ந்து நிறுவவும்.",
   "marketplace.tab_themes": "தீம்கள் (திறந்த VSX)",
   "marketplace.tab_plugins": "செருகுநிரல்கள் (UniRTM)",
   "marketplace.search": "தேடு",
@@ -1906,8 +1869,7 @@ export const taIn: TranslationDict = {
   "environments.profile_default": "இயல்புநிலை அடிப்படை",
   "environments.create_profile": "புதிய சுயவிவரம்",
   "environments.create_profile_title": "சுற்றுச்சூழல் சுயவிவரத்தை உருவாக்கவும்",
-  "environments.create_profile_desc":
-    "மேம்பாடு, CI, சோதனை போன்றவற்றிற்கான சூழல்-குறிப்பிட்ட மாறி மேலெழுதுதல்களை வரையறுக்கவும்.",
+  "environments.create_profile_desc": "மேம்பாடு, CI, சோதனை போன்றவற்றிற்கான சூழல்-குறிப்பிட்ட மாறி மேலெழுதுதல்களை வரையறுக்கவும்.",
   "environments.profile_name_label": "சுயவிவரப் பெயர்",
   "environments.profile_name_placeholder": "எ.கா. வளர்ச்சி, சிஐ, ஸ்டேஜிங்",
   "environments.profile_overrides_chip": "மீறுகிறது",
@@ -2110,8 +2072,7 @@ export const taIn: TranslationDict = {
   "scm.modal.branch_name": "கிளை பெயர்",
   "scm.modal.branch_name_placeholder": "எ.கா. அம்சம்/அருமையான அம்சம்",
   "scm.modal.checkout_after_create": "உருவாக்கிய பிறகு கிளையைச் சரிபார்க்கவும்",
-  "scm.modal.reset_mode_hint":
-    "மீட்டமைப்பு பயன்முறையைத் தேர்ந்தெடுக்கவும். இலக்கு உறுதிக்கு தற்போதைய தலையை நகர்த்தவும்:",
+  "scm.modal.reset_mode_hint": "மீட்டமைப்பு பயன்முறையைத் தேர்ந்தெடுக்கவும். இலக்கு உறுதிக்கு தற்போதைய தலையை நகர்த்தவும்:",
   "scm.modal.reset_soft": "மென்மையான மீட்டமைப்பு",
   "scm.modal.reset_soft_desc":
     "வேலை செய்யும் மரம் மற்றும் நிலைப்படுத்தப்பட்ட குறியீட்டில் அனைத்து மாற்றங்களையும் வைத்திருங்கள், கமிட் வரலாற்றை மட்டும் செயல்தவிர்க்கவும்.",
@@ -2120,8 +2081,7 @@ export const taIn: TranslationDict = {
   "scm.modal.reset_hard": "கடின மீட்டமைப்பு",
   "scm.modal.reset_hard_desc":
     "இந்த உறுதிப்பாட்டிலிருந்து வேலை செய்யும் மரம் மற்றும் குறியீட்டில் உள்ள அனைத்து மாற்றங்களையும் நிராகரிக்கவும்!",
-  "scm.modal.reset_hard_warning":
-    "எச்சரிக்கை: ஹார்ட் ரீசெட் செய்யப்படாத அனைத்து மாற்றங்களையும் மீளமுடியாமல் நிராகரிக்கும்!",
+  "scm.modal.reset_hard_warning": "எச்சரிக்கை: ஹார்ட் ரீசெட் செய்யப்படாத அனைத்து மாற்றங்களையும் மீளமுடியாமல் நிராகரிக்கும்!",
   "scm.modal.revert_confirm": "இந்த உறுதிமொழியை நிச்சயமாக மாற்ற விரும்புகிறீர்களா?",
   "scm.modal.revert_desc": "இந்த உறுதிப்பாட்டின் மாற்றங்களை மாற்றியமைக்கும் புதிய உறுதிமொழியை Git உருவாக்கும்.",
   "scm.modal.cherry_pick_confirm": "தற்போதைய கிளைக்கு செர்ரி-தேர்வு செய்ய விரும்புகிறீர்களா?",
@@ -2292,8 +2252,7 @@ export const taIn: TranslationDict = {
   "ports.remove_port": "துறைமுகத்தை அகற்று",
   "ports.more_actions": "மேலும் செயல்கள்...",
   "ports.no_forwarded_ports": "அனுப்பப்பட்ட துறைமுகங்கள் இல்லை",
-  "ports.empty_hint":
-    "உள்ளூர் சேவைகள் தானாகவே கண்டறியப்பட்டு இங்கே காட்டப்படும் அல்லது நீங்கள் கைமுறையாக போர்ட்களைச் சேர்க்கலாம்.",
+  "ports.empty_hint": "உள்ளூர் சேவைகள் தானாகவே கண்டறியப்பட்டு இங்கே காட்டப்படும் அல்லது நீங்கள் கைமுறையாக போர்ட்களைச் சேர்க்கலாம்.",
   "ports.process_unavailable": "செயல்முறை தகவல் கிடைக்கவில்லை",
   "ports.expected_service": "எதிர்பார்க்கப்படும் பணியிட சேவை",
   "ports.probe_detected": "ஆய்வு கண்டறியப்பட்ட சேவை",
@@ -2343,8 +2302,7 @@ export const taIn: TranslationDict = {
   "explorer.add_folder_to_workspace": "பணியிடத்தில் கோப்புறையைச் சேர்...",
   "explorer.remove_folder_from_workspace": "பணியிடத்திலிருந்து கோப்புறையை நீக்கு",
   "explorer.add_folder_title": "பணியிடத்தில் கோப்புறையைச் சேர்",
-  "explorer.add_folder_desc":
-    "பணியிடத்தில் ரூட் கோப்புறையாக ஏற்ற, உள்ளூர் கோப்புறை தொடர்புடைய அல்லது முழுமையான பாதையை உள்ளிடவும்",
+  "explorer.add_folder_desc": "பணியிடத்தில் ரூட் கோப்புறையாக ஏற்ற, உள்ளூர் கோப்புறை தொடர்புடைய அல்லது முழுமையான பாதையை உள்ளிடவும்",
   "explorer.folder_path_label": "கோப்புறை பாதை",
   "explorer.folder_path_placeholder": "எ.கா. முன்பக்கம் அல்லது /பாதை/க்கு/கோப்புறை",
   "explorer.quick_suggestions": "கிடைக்கக்கூடிய துணைக் கோப்புறைகளை விரைவாகத் தேர்ந்தெடுக்கவும்:",
@@ -2381,8 +2339,7 @@ export const taIn: TranslationDict = {
   "guard.actions.fix_all": "திட்டத்தை சரிசெய்யவும்",
   "guard.actions.fix_scope_title": "ஆட்டோ-ஃபிக்ஸ் ஸ்கோப்பைத் தேர்ந்தெடுக்கவும்",
   "guard.actions.fix_staged_desc": "ஸ்டேஜ் செய்யப்பட்ட கோப்புகளுக்கான வடிவமைப்பை சரிசெய்",
-  "guard.actions.fix_changed_desc":
-    "அனைத்து வேலை செய்யும் மர மாற்றங்களையும் சரிசெய்யவும் ($ unirtm சரிபார்ப்பு --சரிசெய்தல்)",
+  "guard.actions.fix_changed_desc": "அனைத்து வேலை செய்யும் மர மாற்றங்களையும் சரிசெய்யவும் ($ unirtm சரிபார்ப்பு --சரிசெய்தல்)",
   "guard.actions.fix_all_desc": "முழுத் திட்டம் முழுவதும் வடிவமைப்பைச் சரிசெய்",
   "guard.actions.fix": "சரி",
   "guard.actions.rescan": "மீண்டும் ஸ்கேன் செய்யவும்",
@@ -2457,8 +2414,7 @@ export const taIn: TranslationDict = {
   "guard.radar.clean_status": "அனைத்து 38 தர விதிகளும் ஆரோக்கியமானவை · நிகழ்நேர ஆய்வு செயலற்றது",
   "guard.radar.issues_status": "{count}  quality alerts detected · Ready to inspect or fix",
   "guard.banner.title": "தரக் காவலர் 1ஆம் வகுப்பு மையமாக மேம்படுத்தப்பட்டுள்ளது",
-  "guard.banner.desc":
-    "பிரத்யேக மையத்தில் கோப்பு நீட்டிப்பு பைப்லைன்கள், டூல் ஸ்லாட்டுகள் மற்றும் காட்சி CRUD அமைப்புகளை நிர்வகிக்கவும்.",
+  "guard.banner.desc": "பிரத்யேக மையத்தில் கோப்பு நீட்டிப்பு பைப்லைன்கள், டூல் ஸ்லாட்டுகள் மற்றும் காட்சி CRUD அமைப்புகளை நிர்வகிக்கவும்.",
   "guard.banner.open_hub": "தரக் காவலரைத் திறக்கவும்",
   "guard.modal.edit_title": "கருவி ஸ்லாட் & நீட்டிப்பு மேப்பிங்கைத் திருத்தவும்",
   "guard.modal.create_title": "டூல் ஸ்லாட் & எக்ஸ்டென்ஷன் மேப்பிங்கைச் சேர்க்கவும்",

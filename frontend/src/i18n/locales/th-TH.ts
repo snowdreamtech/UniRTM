@@ -68,8 +68,7 @@ export const thTh: TranslationDict = {
   "ports.sensitive_infra": "Sensitive infrastructure service detected:  {category}  (Port",
   "ports.make_public_warn2":
     "• หากบริการมีข้อมูลที่ละเอียดอ่อนที่ไม่ได้รับการรับรองความถูกต้อง ให้รีเซ็ตเป็นส่วนตัวเมื่อการแก้ไขข้อบกพร่องเสร็จสมบูรณ์",
-  "ports.make_public_warn1":
-    "• เมื่อตั้งค่าเป็นสาธารณะ อุปกรณ์บน LAN เดียวกันหรือใครก็ตามที่มีลิงก์สามารถส่งคำขอไปยังบริการเว็บนี้ได้",
+  "ports.make_public_warn1": "• เมื่อตั้งค่าเป็นสาธารณะ อุปกรณ์บน LAN เดียวกันหรือใครก็ตามที่มีลิงก์สามารถส่งคำขอไปยังบริการเว็บนี้ได้",
   "ports.make_public_confirm": "You are setting port  {port}  ({label}) to Public:",
   "ports.change_port_prompt": "Specify new local port for port  {port}  (1 - 65535):",
   "ports.close_preview": "ปิดการแสดงตัวอย่าง",
@@ -205,8 +204,7 @@ export const thTh: TranslationDict = {
   "explorer.history_empty": "ยังไม่มีภาพรวมประวัติศาสตร์ท้องถิ่น",
   "explorer.history_title": "ภาพรวมประวัติศาสตร์ท้องถิ่น",
   "explorer.delete_file_warning": "ไฟล์นี้จะถูกลบอย่างถาวร การดำเนินการนี้ไม่สามารถยกเลิกได้",
-  "explorer.delete_dir_warning":
-    "ไฟล์และไดเรกทอรีย่อยทั้งหมดภายในโฟลเดอร์นี้จะถูกลบอย่างถาวรด้วย การดำเนินการนี้ไม่สามารถยกเลิกได้",
+  "explorer.delete_dir_warning": "ไฟล์และไดเรกทอรีย่อยทั้งหมดภายในโฟลเดอร์นี้จะถูกลบอย่างถาวรด้วย การดำเนินการนี้ไม่สามารถยกเลิกได้",
   "explorer.delete_confirm_suffix": "?",
   "explorer.delete_confirm_prefix": "Are you sure you want to permanently delete",
   "explorer.delete_title": "ยืนยันการลบ",
@@ -307,16 +305,13 @@ export const thTh: TranslationDict = {
   "guard.tab_all_rules": "ทั้งหมด ({count})",
   "guard.pipeline_coverage_desc":
     "ครอบคลุมสุขอนามัยของโค้ด การจัดรูปแบบ การเรียงลำดับไวยากรณ์เชิงลึก และไปป์ไลน์ป้องกันการรั่วไหลที่เป็นความลับด้วยตัววัดแบบเรียลไทม์",
-  "guard.builtin_rules_note":
-    "ไม่สามารถลบกฎที่กำหนดไว้ล่วงหน้าหลักของระบบได้ แต่คุณสามารถกำหนดค่าพารามิเตอร์ แยกเส้นทาง หรือข้ามกฎได้",
-  "guard.builtin_rules_desc":
-    "กฎในตัวทั้งหมดขับเคลื่อนโดยเอ็นจิ้นเนทิฟน้ำหนักเบาที่ไม่มีการพึ่งพาภายนอกและการประมวลผลระดับมิลลิวินาที",
+  "guard.builtin_rules_note": "ไม่สามารถลบกฎที่กำหนดไว้ล่วงหน้าหลักของระบบได้ แต่คุณสามารถกำหนดค่าพารามิเตอร์ แยกเส้นทาง หรือข้ามกฎได้",
+  "guard.builtin_rules_desc": "กฎในตัวทั้งหมดขับเคลื่อนโดยเอ็นจิ้นเนทิฟน้ำหนักเบาที่ไม่มีการพึ่งพาภายนอกและการประมวลผลระดับมิลลิวินาที",
   "guard.builtin_rules_title": "กฎหลักในตัว (UniRTM Native Engine)",
   "guard.rule.slot_supplychain_trivy.desc":
     "ห่วงโซ่อุปทานซอฟต์แวร์แบบฟูลสแตกและเครื่องสแกนความปลอดภัย SBOM การตรวจสอบการขึ้นต่อกันและการปฏิบัติตามใบอนุญาต",
   "guard.rule.slot_supplychain_trivy.name": "เครื่องสแกนความปลอดภัยซัพพลายเชนและ SBOM (เรื่องเล็ก)",
-  "guard.rule.slot_audit_osv.desc":
-    "ตรวจสอบการพึ่งพาฐานข้อมูล Google Open Source Vulnerabilities (OSV) สำหรับ CVE ที่รู้จัก",
+  "guard.rule.slot_audit_osv.desc": "ตรวจสอบการพึ่งพาฐานข้อมูล Google Open Source Vulnerabilities (OSV) สำหรับ CVE ที่รู้จัก",
   "guard.rule.slot_audit_osv.name": "เครื่องสแกนช่องโหว่หลายระบบนิเวศ (osv-scanner)",
   "guard.rule.slot_vuln_govulncheck.desc":
     "ค้นหาฐานข้อมูล Go Vulnerability Database อย่างเป็นทางการเพื่อระบุช่องโหว่ในการพึ่งพาที่เข้าถึงได้อย่างแม่นยำ",
@@ -575,8 +570,7 @@ export const thTh: TranslationDict = {
   "shortcuts.workbench.action.toggleSidebarVisibility.title": "สลับแถบด้านข้างหลัก",
   "shortcuts.workbench.action.closeModalOrDrawer.desc": "ปิดแผงการค้นหา โมดอลที่ใช้งานอยู่ หรือลิ้นชักด้านล่าง",
   "shortcuts.workbench.action.closeModalOrDrawer.title": "ปิดลิ้นชัก Modal / Flyout / ด้านล่างปัจจุบัน",
-  "shortcuts.workbench.action.openGlobalKeybindings.desc":
-    "ดูและปรับแต่งแป้นพิมพ์ลัด (สอดคล้องกับ VS Code keybindings.json)",
+  "shortcuts.workbench.action.openGlobalKeybindings.desc": "ดูและปรับแต่งแป้นพิมพ์ลัด (สอดคล้องกับ VS Code keybindings.json)",
   "shortcuts.workbench.action.openGlobalKeybindings.title": "เปิดแป้นพิมพ์ลัด",
   "shortcuts.workbench.action.openSettings.desc": "เปิดค่ากำหนดและโมดอลการตั้งค่าระบบ",
   "shortcuts.workbench.action.openSettings.title": "เปิดการตั้งค่า",
@@ -839,8 +833,7 @@ export const thTh: TranslationDict = {
   "marketplace.category_material": "วัสดุ (ไฟล์)",
   "marketplace.category_fluent": "ไอคอนคล่องแคล่ว (UI)",
   "marketplace.plugins.submit_issue_btn": "ส่งข้อเสนอแนะ / ปัญหา",
-  "marketplace.plugins.feedback_desc":
-    "ไม่ว่าจะเป็นตัวแทน AI เครื่องมือการปรับใช้ หรือกลุ่มเครื่องมือเฉพาะภาษา ส่งความคิดของคุณ!",
+  "marketplace.plugins.feedback_desc": "ไม่ว่าจะเป็นตัวแทน AI เครื่องมือการปรับใช้ หรือกลุ่มเครื่องมือเฉพาะภาษา ส่งความคิดของคุณ!",
   "marketplace.plugins.feedback_title": "คุณมีความคาดหวังอะไรกับส่วนขยาย UniRTM?",
   "marketplace.plugins.step4_desc":
     "รองรับการตรวจสอบลายเซ็นความปลอดภัย การตรวจสอบความเข้ากันได้ของเวอร์ชัน การค้นพบแบบกราฟิก และการจัดการแบบ hot-plugging",
@@ -851,13 +844,11 @@ export const thTh: TranslationDict = {
   "marketplace.plugins.step2_desc":
     "ใช้ daemon วงจรชีวิตกระบวนการลูกอิสระ การตรวจจับการเต้นของหัวใจ และช่องทางการสื่อสาร RPC แบบน้ำหนักเบา",
   "marketplace.plugins.step2_name": "โฮสต์กระบวนการปลั๊กอินและต้นแบบ IPC",
-  "marketplace.plugins.step1_desc":
-    "กำหนดขอบเขตการสื่อสารของปลั๊กอิน สคีมาข้อมูลเมตาอย่างชัดแจ้ง และโมเดลแซนด์บ็อกซ์ความปลอดภัย",
+  "marketplace.plugins.step1_desc": "กำหนดขอบเขตการสื่อสารของปลั๊กอิน สคีมาข้อมูลเมตาอย่างชัดแจ้ง และโมเดลแซนด์บ็อกซ์ความปลอดภัย",
   "marketplace.plugins.step1_name": "การออกแบบสถาปัตยกรรมและข้อกำหนด RFC",
   "marketplace.plugins.stage_pending": "รอดำเนินการ",
   "marketplace.plugins.stage_current": "เวทีปัจจุบัน",
-  "marketplace.plugins.roadmap_desc":
-    "ขณะนี้อยู่ในการออกแบบที่ใช้งานอยู่ เรายินดีรับข้อเสนอแนะทางสถาปัตยกรรมและข้อกำหนดสถานการณ์ของคุณ",
+  "marketplace.plugins.roadmap_desc": "ขณะนี้อยู่ในการออกแบบที่ใช้งานอยู่ เรายินดีรับข้อเสนอแนะทางสถาปัตยกรรมและข้อกำหนดสถานการณ์ของคุณ",
   "marketplace.plugins.roadmap_title": "แผนงานวิวัฒนาการระบบปลั๊กอิน",
   "marketplace.plugins.pillar3_desc":
     "การกำหนดค่าปลั๊กอินและข้อมูลที่มีอยู่ทั้งหมดมีการกำหนดขอบเขตไว้อย่างเคร่งครัดภายใต้ปลั๊กอิน[plugin-id].* ทำให้การตั้งค่ามีความโปร่งใส และกำจัดการเขียนดิสก์ที่ไม่ได้รับการตรวจสอบโดยไม่มีเศษเหลือเป็นศูนย์ในการถอนการติดตั้ง",
@@ -1068,8 +1059,7 @@ export const thTh: TranslationDict = {
   "tasks.empty_search_desc": "ลองย่อคำหลักให้สั้นลงหรือค้นหาคำสั่งหรือการอ้างอิงอื่นๆ",
   "tasks.empty_workspace_desc":
     "เพิ่ม [tasks.task-name] ในพื้นที่ทำงาน unirtm.toml เพื่อกำหนดบิลด์ การทดสอบ และการสแกนความปลอดภัย",
-  "tasks.empty_user_desc":
-    "กำหนดค่า [tasks.task-name] ในโปรไฟล์ผู้ใช้ (~/.config/unirtm/unirtm.toml) เพื่อกำหนดงานทั่วไป",
+  "tasks.empty_user_desc": "กำหนดค่า [tasks.task-name] ในโปรไฟล์ผู้ใช้ (~/.config/unirtm/unirtm.toml) เพื่อกำหนดงานทั่วไป",
   "tasks.empty_search": 'No tasks found matching " {query} "',
   "tasks.empty_workspace": "ไม่มีการกำหนด [งาน] ในการกำหนดค่าพื้นที่ทำงานปัจจุบัน",
   "tasks.empty_user": "ไม่มีงานที่กำหนดไว้ในโปรไฟล์ส่วนกลางของผู้ใช้",
@@ -1099,8 +1089,7 @@ export const thTh: TranslationDict = {
   "editor.line_col": "Ln  {line} , Col  {col}",
   "explorer.view_in_terminal": "ดู / รันใน Terminal",
   "explorer.large_file_msg": "ไฟล์มีขนาดใหญ่เกินไป (มากกว่า 10 MB) ที่จะแสดงในโปรแกรมแก้ไข",
-  "explorer.binary_notice_msg":
-    "ไฟล์นี้ไม่แสดงในโปรแกรมแก้ไขเนื่องจากเป็นไฟล์ไบนารี่หรือใช้การเข้ารหัสข้อความที่ไม่รองรับ",
+  "explorer.binary_notice_msg": "ไฟล์นี้ไม่แสดงในโปรแกรมแก้ไขเนื่องจากเป็นไฟล์ไบนารี่หรือใช้การเข้ารหัสข้อความที่ไม่รองรับ",
   "explorer.binary_notice_title": "ไฟล์ไบนารี่",
   "explorer.split_in_group": "แยกเป็นกลุ่ม",
   "explorer.join_editor_group": "เข้าร่วมกลุ่มบรรณาธิการ",
@@ -1130,8 +1119,7 @@ export const thTh: TranslationDict = {
   "app.subtitle": "เทมเพลตแอปพลิเคชันเดสก์ท็อปข้ามแพลตฟอร์ม (Go + Wails + Vue 3 + TypeScript)",
   "app.greeting": "ทักทายจาก UniGoDesktop!",
   "app.template_badge": "เทมเพลตเดสก์ท็อป Go + Wails + Vue 3 + TypeScript",
-  "app.template_desc":
-    "เทมเพลตแอปพลิเคชันเดสก์ท็อปที่ทันสมัย แข็งแกร่ง และขยายได้ พร้อมระบบหลายภาษา ธีม และการเร่งความเร็วเครือข่าย",
+  "app.template_desc": "เทมเพลตแอปพลิเคชันเดสก์ท็อปที่ทันสมัย แข็งแกร่ง และขยายได้ พร้อมระบบหลายภาษา ธีม และการเร่งความเร็วเครือข่าย",
   "common.autoDetect": "ตรวจจับอัตโนมัติ",
   "common.langAuto": "อัตโนมัติ",
   "common.lang": "ภาษา",
@@ -1437,14 +1425,12 @@ export const thTh: TranslationDict = {
   "network.profile_cn_desc":
     "เมทริกซ์มิเรอร์สาธารณะที่คัดสรรมาจากมหาวิทยาลัยชั้นนำของจีนและผู้ให้บริการระบบคลาวด์เพื่อการดึงข้อมูลการพึ่งพาที่รวดเร็ว",
   "network.profile_official": "ทางการโดยตรง",
-  "network.profile_official_desc":
-    "การลงทะเบียนอัพสตรีมอย่างเป็นทางการเต็มรูปแบบและ CDN ไบนารี่ที่ไม่มีพรอกซีหรือมิเรอร์ของบุคคลที่สาม",
+  "network.profile_official_desc": "การลงทะเบียนอัพสตรีมอย่างเป็นทางการเต็มรูปแบบและ CDN ไบนารี่ที่ไม่มีพรอกซีหรือมิเรอร์ของบุคคลที่สาม",
   "network.profile_tuna": "Tsinghua TUNA ทุ่มเท",
   "network.profile_tuna_desc":
     "กระจกแกนหลักด้านการศึกษาความเร็วสูงจัดลำดับความสำคัญผ่าน Tsinghua University Open Source Mirror (TUNA)",
   "network.profile_aliyun": "อาลีบาบาคลาวด์ทุ่มเท",
-  "network.profile_aliyun_desc":
-    "มิเรอร์แพ็คเกจความพร้อมใช้งานสูงจัดลำดับความสำคัญผ่านโครงสร้างพื้นฐาน Alibaba Cloud CDN",
+  "network.profile_aliyun_desc": "มิเรอร์แพ็คเกจความพร้อมใช้งานสูงจัดลำดับความสำคัญผ่านโครงสร้างพื้นฐาน Alibaba Cloud CDN",
   "network.active_tag": "ใช้งานอยู่",
   "network.tag_builtin": "บิวท์อิน",
   "network.tag_custom": "กำหนดเอง",
@@ -1538,8 +1524,7 @@ export const thTh: TranslationDict = {
   "settings.hooks_add_btn": "เพิ่มตะขอ",
   "settings.hooks_loading": "กำลังโหลด hook วงจรการใช้งาน...",
   "settings.hooks_empty_title": "ยังไม่มีการกำหนดค่า hook วงจรการใช้งาน",
-  "settings.hooks_empty_desc":
-    "กำหนดค่า Git hooks เพื่อรันฟอร์แมตเตอร์ ลินเตอร์ และการทดสอบโดยอัตโนมัติก่อนคอมมิตหรือพุช",
+  "settings.hooks_empty_desc": "กำหนดค่า Git hooks เพื่อรันฟอร์แมตเตอร์ ลินเตอร์ และการทดสอบโดยอัตโนมัติก่อนคอมมิตหรือพุช",
   "settings.hooks_recommended_label": "แนะนำ:",
   "settings.hooks_badge_bridged": "Git บริดจ์",
   "settings.hooks_badge_unbridged": "ไม่บริดจ์",
@@ -1564,15 +1549,13 @@ export const thTh: TranslationDict = {
   "settings.hooks_run_modal_sub": "จัดส่งและดำเนินการผ่าน UniRTM multi-engine ในพื้นที่ทำงานปัจจุบัน",
   "settings.hooks_running": "กำลังดำเนินการฮุคสคริปต์ โปรดรอสักครู่...",
   "settings.cat_aliases": "นามแฝงเวอร์ชันเครื่องมือ",
-  "settings.cat_aliases_sub":
-    "การแมปนามแฝงเวอร์ชันความหมายสำหรับเครื่องมือ (เช่น node.lts -> 20, python.stable -> 3.12)",
+  "settings.cat_aliases_sub": "การแมปนามแฝงเวอร์ชันความหมายสำหรับเครื่องมือ (เช่น node.lts -> 20, python.stable -> 3.12)",
   "settings.aliases_add_btn": "เพิ่มนามแฝง",
   "settings.aliases_loading": "กำลังโหลดชื่อแทนเวอร์ชันเครื่องมือ...",
   "settings.aliases_add_for_tool": "เพิ่มนามแฝงสำหรับเครื่องมือนี้",
   "settings.aliases_add_short": "เพิ่ม",
   "settings.aliases_empty_title": "ไม่มีนามแฝงเวอร์ชันเครื่องมือ",
-  "settings.aliases_empty_desc":
-    "กำหนดการแมปเวอร์ชันความหมายสำหรับเครื่องมือ เช่น การแมป lts เป็น 20 หรือเสถียรเป็น 3.12",
+  "settings.aliases_empty_desc": "กำหนดการแมปเวอร์ชันความหมายสำหรับเครื่องมือ เช่น การแมป lts เป็น 20 หรือเสถียรเป็น 3.12",
   "settings.aliases_empty_btn": "เพิ่มนามแฝงแรก",
   "settings.aliases_modal_add_title": "เพิ่มนามแฝงเวอร์ชัน",
   "settings.aliases_modal_edit_title": "แก้ไขนามแฝงเวอร์ชัน",
@@ -1600,8 +1583,7 @@ export const thTh: TranslationDict = {
   "settings.browser_custom": "ดำเนินการแบบกำหนดเองได้",
   "settings.browser_custom_placeholder": "/usr/bin/google-chrome-stable หรือเส้นทางที่กำหนดเอง",
   "settings.shell": "เชลล์งานเริ่มต้น",
-  "settings.shell_desc":
-    "ล่ามเริ่มต้นที่ใช้เมื่อดำเนินงานโครงการและสคริปต์ hook วงจรชีวิต เว้นว่างไว้สำหรับค่าเริ่มต้นของระบบ",
+  "settings.shell_desc": "ล่ามเริ่มต้นที่ใช้เมื่อดำเนินงานโครงการและสคริปต์ hook วงจรชีวิต เว้นว่างไว้สำหรับค่าเริ่มต้นของระบบ",
   "settings.shell_auto": "ค่าเริ่มต้นของระบบ",
   "settings.shell_custom": "ปฏิบัติการแบบกำหนดเองได้...",
   "settings.shell_custom_placeholder": "/bin/bash หรือเส้นทางปฏิบัติการแบบกำหนดเอง",
@@ -1613,8 +1595,7 @@ export const thTh: TranslationDict = {
     "ขีดจำกัดการหมดเวลาสำหรับการดาวน์โหลดแพ็คเกจเครื่องมือและการดึงข้อมูลรายการระยะไกล (เช่น 30 วินาที 60 วินาที หรือ 2 นาที)",
   "settings.http_timeout_placeholder": "30 วินาที (ค่าเริ่มต้น)",
   "settings.editor": "โปรแกรมแก้ไขข้อความเริ่มต้น",
-  "settings.editor_desc":
-    "โปรแกรมที่ต้องการใช้เมื่อเปิดตัวแก้ไขภายนอกเพื่อตรวจสอบหรือแก้ไขไฟล์ ขึ้นอยู่กับระบบ ขอบเขตผู้ใช้เท่านั้น",
+  "settings.editor_desc": "โปรแกรมที่ต้องการใช้เมื่อเปิดตัวแก้ไขภายนอกเพื่อตรวจสอบหรือแก้ไขไฟล์ ขึ้นอยู่กับระบบ ขอบเขตผู้ใช้เท่านั้น",
   "settings.editor_placeholder": "รหัสหรือ /usr/bin/nvim",
   "settings.min_version": "เวอร์ชันขั้นต่ำ (min_version)",
   "settings.min_version_desc":
@@ -1675,12 +1656,10 @@ export const thTh: TranslationDict = {
   "about.preparingApplyScript": "กำลังเตรียมการอัปเดตการใช้สคริปต์...",
   "about.verifyingChecksum": "กำลังตรวจสอบผลรวมการดาวน์โหลด...",
   "about.credits_title": "โอเพ่นซอร์สและเครดิตไอคอน",
-  "about.credits_desc":
-    "UniRTM รวบรวมระบบนิเวศโอเพ่นซอร์สสมัยใหม่ที่สอดคล้องกับใบอนุญาตเชิงพาณิชย์และโอเพ่นซอร์สมาตรฐาน:",
+  "about.credits_desc": "UniRTM รวบรวมระบบนิเวศโอเพ่นซอร์สสมัยใหม่ที่สอดคล้องกับใบอนุญาตเชิงพาณิชย์และโอเพ่นซอร์สมาตรฐาน:",
   "about.credits_codicons_desc":
     "ชุดโต๊ะทำงานและไอคอนผลิตภัณฑ์อย่างเป็นทางการของ Visual Studio Code ดูแลโดย Microsoft ภายใต้ใบอนุญาตที่เป็นมิตรกับเชิงพาณิชย์ CC-BY-4.0",
-  "about.credits_seti_desc":
-    "ไฟล์เริ่มต้นของ UniRTM และชุดไอคอนภาษา ดูแลโดย Jesse Weed และทีม VS Code ภายใต้ใบอนุญาต MIT",
+  "about.credits_seti_desc": "ไฟล์เริ่มต้นของ UniRTM และชุดไอคอนภาษา ดูแลโดย Jesse Weed และทีม VS Code ภายใต้ใบอนุญาต MIT",
   "about.credits_themes_desc":
     "การสนับสนุนดั้งเดิมสำหรับธีม VS Code ปรากฏในธีมสี (contributes.themes) ธีมไอคอนไฟล์ (contributes.iconThemes) และธีมไอคอนผลิตภัณฑ์ (contributes.productIconThemes)",
   "privilege.status_elevated": "ได้รับอนุญาต",
@@ -1694,8 +1673,7 @@ export const thTh: TranslationDict = {
   "privilege.reason_desc":
     "ระบบปฏิบัติการจะจำกัดฮาร์ดแวร์โดยตรง พื้นที่เก็บข้อมูลดิบ และการเข้าถึงการกำหนดค่าระบบระดับต่ำ การอนุญาตให้สิทธิ์การเข้าถึงในขอบเขตที่ปลอดภัย",
   "privilege.scope_title": "ขอบเขตการเข้าถึง",
-  "privilege.scope_desc":
-    "จำกัดเฉพาะการดำเนินการที่ร้องขออย่างเคร่งครัด ข้อมูลภายในและระบบจะไม่ถูกแตะต้องและได้รับการปกป้อง",
+  "privilege.scope_desc": "จำกัดเฉพาะการดำเนินการที่ร้องขออย่างเคร่งครัด ข้อมูลภายในและระบบจะไม่ถูกแตะต้องและได้รับการปกป้อง",
   "privilege.safety_title": "ความปลอดภัยและความโปร่งใส",
   "privilege.safety_desc":
     "การดำเนินการเป็นไปตามหลักการของสิทธิ์ขั้นต่ำ การตรวจสอบความปลอดภัยแบบไม่ทำลาย และการใช้งานโอเพ่นซอร์สโดยสมบูรณ์",
@@ -1826,8 +1804,7 @@ export const thTh: TranslationDict = {
   "environments.empty_title": "ไม่มีการกำหนดตัวแปรสภาพแวดล้อม",
   "environments.empty_desc": "กำหนดค่าตัวแปรสภาพแวดล้อมในส่วน [env] เพื่อแชร์ระหว่างรันไทม์ของทีมและสคริปต์ในเครื่อง",
   "environments.empty_workspace_desc": "กำหนดค่าตัวแปรสภาพแวดล้อมในโครงการ .unirtm.toml ใต้ส่วน [env]",
-  "environments.empty_user_desc":
-    "กำหนดค่าตัวแปรสภาพแวดล้อมเริ่มต้นส่วนกลางใน ~/.config/unirtm/unirtm.toml ภายใต้ส่วน [env]",
+  "environments.empty_user_desc": "กำหนดค่าตัวแปรสภาพแวดล้อมเริ่มต้นส่วนกลางใน ~/.config/unirtm/unirtm.toml ภายใต้ส่วน [env]",
   "environments.delete_confirm": "คุณแน่ใจหรือไม่ว่าต้องการลบตัวแปรสภาพแวดล้อม",
   "environments.save_btn": "บันทึกการเปลี่ยนแปลง",
   "environments.create_title": "ตัวแปรสภาพแวดล้อมใหม่",
@@ -2059,14 +2036,12 @@ export const thTh: TranslationDict = {
   "scm.modal.checkout_after_create": "สาขาชำระเงินหลังการสร้าง",
   "scm.modal.reset_mode_hint": "เลือกโหมดรีเซ็ต ย้าย HEAD ปัจจุบันไปยังเป้าหมายที่กระทำ:",
   "scm.modal.reset_soft": "ซอฟต์รีเซ็ต",
-  "scm.modal.reset_soft_desc":
-    "เก็บการเปลี่ยนแปลงทั้งหมดในแผนผังการทำงานและดัชนีแบบเป็นขั้น เลิกทำการคอมมิตประวัติเท่านั้น",
+  "scm.modal.reset_soft_desc": "เก็บการเปลี่ยนแปลงทั้งหมดในแผนผังการทำงานและดัชนีแบบเป็นขั้น เลิกทำการคอมมิตประวัติเท่านั้น",
   "scm.modal.reset_mixed": "รีเซ็ตแบบผสม",
   "scm.modal.reset_mixed_desc": "ทำการเปลี่ยนแปลงแผนผังการทำงานต่อไป แต่รีเซ็ตดัชนีแบบจัดฉาก",
   "scm.modal.reset_hard": "ฮาร์ดรีเซ็ต",
   "scm.modal.reset_hard_desc": "ละทิ้งการเปลี่ยนแปลงทั้งหมดในแผนผังการทำงานและดัชนีตั้งแต่การกระทำนี้!",
-  "scm.modal.reset_hard_warning":
-    "คำเตือน: การฮาร์ดรีเซ็ตจะยกเลิกการเปลี่ยนแปลงที่ไม่มีข้อผูกมัดทั้งหมดอย่างไม่สามารถกู้คืนได้!",
+  "scm.modal.reset_hard_warning": "คำเตือน: การฮาร์ดรีเซ็ตจะยกเลิกการเปลี่ยนแปลงที่ไม่มีข้อผูกมัดทั้งหมดอย่างไม่สามารถกู้คืนได้!",
   "scm.modal.revert_confirm": "คุณแน่ใจหรือไม่ว่าต้องการคืนค่าการคอมมิตนี้",
   "scm.modal.revert_desc": "Git จะสร้างการคอมมิตใหม่ที่กลับการเปลี่ยนแปลงของการคอมมิตนี้",
   "scm.modal.cherry_pick_confirm": "คุณแน่ใจหรือไม่ว่าต้องการเลือกการคอมมิตนี้กับสาขาปัจจุบัน",
@@ -2258,8 +2233,7 @@ export const thTh: TranslationDict = {
   "ports.confirm_public": "ทำให้เป็นสาธารณะ",
   "ports.keep_private_recommended": "เก็บไว้เป็นส่วนตัว (แนะนำ)",
   "ports.force_public": "บังคับให้เปิดเผยต่อสาธารณะ",
-  "ports.high_risk_ack":
-    "ฉันรับทราบการเปิดเผยข้อมูลและความเสี่ยงด้านความปลอดภัย และยืนยันการเปิดเผยบริการฐานข้อมูล/อินฟาเรดนี้กับภายนอก",
+  "ports.high_risk_ack": "ฉันรับทราบการเปิดเผยข้อมูลและความเสี่ยงด้านความปลอดภัย และยืนยันการเปิดเผยบริการฐานข้อมูล/อินฟาเรดนี้กับภายนอก",
   "terminal.search.placeholder": "สถานีค้นหา...",
   "terminal.search.no_results": "ไม่มีผลลัพธ์",
   "terminal.search.match_case": "กรณีการจับคู่ (Alt+C)",
@@ -2405,8 +2379,7 @@ export const thTh: TranslationDict = {
   "guard.modal.create_title": "เพิ่มช่องเครื่องมือและการแมปส่วนขยาย",
   "guard.modal.pick_tool": "เลือกจากเครื่องมือที่มีการจัดการ UniRTM (ป้อนอัตโนมัติ)",
   "guard.modal.choose_preset": "-- เลือกเครื่องมือที่แนะนำ --",
-  "guard.modal.pick_tool_hint":
-    "การเลือกเครื่องมือที่ตั้งไว้ล่วงหน้าจะเติมหมวดหมู่ เฟส ส่วนขยาย และคำสั่ง CLI โดยอัตโนมัติ",
+  "guard.modal.pick_tool_hint": "การเลือกเครื่องมือที่ตั้งไว้ล่วงหน้าจะเติมหมวดหมู่ เฟส ส่วนขยาย และคำสั่ง CLI โดยอัตโนมัติ",
   "guard.modal.slot_id": "รหัสสล็อต",
   "guard.modal.tool_name": "ชื่อเครื่องมือ",
   "guard.modal.category": "หมวดหมู่ (เสาหลัก)",

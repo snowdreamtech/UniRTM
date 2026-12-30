@@ -39,8 +39,7 @@
       <div class="banner-left">
         <span class="codicon codicon-shield banner-icon"></span>
         <span class="banner-text">
-          <span>{{ t("ports.banner_text_prefix") || "Currently " }}</span
-          ><strong>{{ publicPortsCount }}</strong
+          <span>{{ t("ports.banner_text_prefix") || "Currently " }}</span><strong>{{ publicPortsCount }}</strong
           ><span>{{
             t("ports.banner_text_suffix") ||
             " ports in Public state (Accessible directly from LAN and external networks)"

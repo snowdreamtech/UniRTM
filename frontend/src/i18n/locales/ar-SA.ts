@@ -228,8 +228,7 @@ export const arSa: TranslationDict = {
   "scm.guard_tip_ready": "حارس الجودة جاهز. انقر لفتح مركز حراسة الجودة.",
   "scm.guard_tip_fixable":
     "اكتشف برنامج مراقبة الجودة {count} مشكلة (مشكلات) قابلة للإصلاح. انقر لفتح مركز حراسة الجودة.",
-  "scm.guard_tip_blockers":
-    "اكتشف برنامج مراقبة الجودة {count} انتهاكًا (انتهاكات) للحظر. انقر لفتح مركز حراسة الجودة.",
+  "scm.guard_tip_blockers": "اكتشف برنامج مراقبة الجودة {count} انتهاكًا (انتهاكات) للحظر. انقر لفتح مركز حراسة الجودة.",
   "scm.guard_status_fixable": "{count} قابل للإصلاح",
   "scm.guard_status_blockers": "{count} حاصرات",
   "scm.guard_status_ready": "جاهز",
@@ -263,8 +262,7 @@ export const arSa: TranslationDict = {
   "about.copied_cmd": "الأمر المنسوخ",
   "about.copy_upgrade_cmd": "نسخ أمر الترقية",
   "guard.modal.restore_defaults": "استعادة الإعدادات الافتراضية",
-  "guard.modal.ext_hint":
-    "اتركه فارغًا لاستخدام الإعدادات الافتراضية. الامتدادات المفصولة بفواصل (مثل .go و.ts و.vue).",
+  "guard.modal.ext_hint": "اتركه فارغًا لاستخدام الإعدادات الافتراضية. الامتدادات المفصولة بفواصل (مثل .go و.ts و.vue).",
   "guard.modal.exclude_files_hint": "أسماء الملفات المفصولة بفواصل أو أنماط الكرة الأرضية المطلوب استبعادها.",
   "guard.modal.exclude_dirs_hint": "الدلائل المفصولة بفواصل لاستبعادها من هذه القاعدة.",
   "guard.modal.max_size_hint": "اعتراض الملفات الكبيرة التي تتجاوز الحد الأدنى من الالتزام بها في مستودع Git.",

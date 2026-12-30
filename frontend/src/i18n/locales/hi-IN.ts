@@ -156,8 +156,7 @@ export const hiIn: TranslationDict = {
   "statusbar.user_tools_count": "{count}  tool(s) in User Scope",
   "statusbar.scope_workspace_tooltip":
     "वर्तमान स्कोप: कार्यक्षेत्र (.unirtm.toml) • उपयोगकर्ता पर स्विच करने के लिए क्लिक करें (Alt+S)",
-  "statusbar.scope_user_tooltip":
-    "वर्तमान स्कोप: उपयोगकर्ता (~/.unirtm) • कार्यक्षेत्र पर स्विच करने के लिए क्लिक करें (Alt+S)",
+  "statusbar.scope_user_tooltip": "वर्तमान स्कोप: उपयोगकर्ता (~/.unirtm) • कार्यक्षेत्र पर स्विच करने के लिए क्लिक करें (Alt+S)",
   "statusbar.sync_tooltip": "Sync changes:  {behind}  behind,  {ahead}  ahead (Click to sync)",
   "statusbar.git_tooltip":
     "Git:  {repo}  {branch}  {upstream}  ( {behind} ↓  {ahead} ↑) • Click to open Source Control",
@@ -262,16 +261,14 @@ export const hiIn: TranslationDict = {
   "about.copied_cmd": "कॉपी किया गया कमांड",
   "about.copy_upgrade_cmd": "अपग्रेड कमांड कॉपी करें",
   "guard.modal.restore_defaults": "डिफ़ॉल्ट पुनर्स्थापित करें",
-  "guard.modal.ext_hint":
-    "डिफ़ॉल्ट का उपयोग करने के लिए खाली छोड़ें. अल्पविराम से अलग किए गए एक्सटेंशन (जैसे .go, .ts, .vue)।",
+  "guard.modal.ext_hint": "डिफ़ॉल्ट का उपयोग करने के लिए खाली छोड़ें. अल्पविराम से अलग किए गए एक्सटेंशन (जैसे .go, .ts, .vue)।",
   "guard.modal.exclude_files_hint": "बहिष्कृत करने के लिए अल्पविराम से अलग किए गए फ़ाइल नाम या ग्लोब पैटर्न।",
   "guard.modal.exclude_dirs_hint": "अल्पविराम से अलग की गई निर्देशिकाओं को इस नियम से बाहर रखा जाए।",
   "guard.modal.max_size_hint": "सीमा से अधिक बड़ी फ़ाइलों को Git रिपॉजिटरी में प्रतिबद्ध होने से रोकें।",
   "guard.modal.severity_warn_opt": "⚠️ चेतावनी (कार्यप्रवाह को तोड़े बिना उल्लंघन को उजागर करें)",
   "guard.modal.severity_blocker_opt": "🛑 अवरोधक (प्रतिबद्धता को रोकें और उल्लंघन पर निर्माण करें)",
   "guard.modal.follow_default": "डिफ़ॉल्ट का पालन करें ({sev})",
-  "guard.modal.skip_desc":
-    "नियम को .unirtm.toml में [गार्ड] स्किप सूची में जोड़ा जाएगा और जांच के दौरान छोड़ दिया जाएगा।",
+  "guard.modal.skip_desc": "नियम को .unirtm.toml में [गार्ड] स्किप सूची में जोड़ा जाएगा और जांच के दौरान छोड़ दिया जाएगा।",
   "guard.modal.active_desc": "प्री-कमिट और चेक निरीक्षण के दौरान नियम सामान्य रूप से चलता है।",
   "guard.modal.skip_opt": "छोड़ें",
   "guard.modal.active_opt": "सक्रिय",
@@ -478,8 +475,7 @@ export const hiIn: TranslationDict = {
   "scm.toast.unstage_failed": "अनस्टेजिंग विफल रही",
   "scm.toast.stage_failed": "स्टेजिंग ऑपरेशन विफल रहा",
   "common.reset": "रीसेट करें",
-  "shortcuts.workbench.action.showCommands.desc":
-    "सुविधाओं, पेजों को खोजने या कमांड निष्पादित करने के लिए कमांड पैलेट खोलें",
+  "shortcuts.workbench.action.showCommands.desc": "सुविधाओं, पेजों को खोजने या कमांड निष्पादित करने के लिए कमांड पैलेट खोलें",
   "shortcuts.workbench.action.showCommands.title": "सभी कमांड दिखाएँ (कमांड पैलेट)",
   "shortcuts.json_saved_toast": "keybindings.json सफलतापूर्वक सहेजा गया",
   "shortcuts.json_root_array_err": "रूट कीबाइंडिंग ऑब्जेक्ट्स की एक सरणी होनी चाहिए",
@@ -584,8 +580,7 @@ export const hiIn: TranslationDict = {
   "shortcuts.workbench.action.openGlobalKeybindings.title": "कीबोर्ड शॉर्टकट खोलें",
   "shortcuts.workbench.action.openSettings.desc": "प्राथमिकताएँ और सिस्टम सेटिंग्स मोडल खोलें",
   "shortcuts.workbench.action.openSettings.title": "सेटिंग्स खोलें",
-  "shortcuts.workbench.action.quickOpen.desc":
-    "फ़ाइलों, दृश्यों पर त्वरित रूप से नेविगेट करें, या क्रियाएँ निष्पादित करें",
+  "shortcuts.workbench.action.quickOpen.desc": "फ़ाइलों, दृश्यों पर त्वरित रूप से नेविगेट करें, या क्रियाएँ निष्पादित करें",
   "shortcuts.workbench.action.quickOpen.title": "त्वरित खोलें/नेविगेट करें",
   "shortcuts.vscode.desc": "सुविधाओं, पेजों को खोजने या कमांड निष्पादित करने के लिए कमांड पैलेट खोलें",
   "shortcuts.vscode.title": "सभी कमांड दिखाएँ (कमांड पैलेट)",
@@ -678,8 +673,7 @@ export const hiIn: TranslationDict = {
   "settings.profile_china_desc":
     "त्वरित प्री-बिल्ड निर्भरता डाउनलोड के लिए शीर्ष चीनी विश्वविद्यालयों और क्लाउड प्रदाताओं से सार्वजनिक मिरर मैट्रिक्स",
   "settings.profile_china_name": "चीन दर्पण त्वरण",
-  "settings.profile_official_desc":
-    "प्रॉक्सी या तृतीय-पक्ष दर्पण के बिना पूर्ण आधिकारिक स्रोत और आधिकारिक बाइनरी सीडीएन",
+  "settings.profile_official_desc": "प्रॉक्सी या तृतीय-पक्ष दर्पण के बिना पूर्ण आधिकारिक स्रोत और आधिकारिक बाइनरी सीडीएन",
   "settings.profile_official_name": "आधिकारिक प्रत्यक्ष",
   "settings.appearance_unirtm_dark": "यूनीआरटीएम आधिकारिक डार्क",
   "settings.appearance_unirtm_light": "यूनीआरटीएम आधिकारिक लाइट",
@@ -837,8 +831,7 @@ export const hiIn: TranslationDict = {
   "marketplace.empty_product_icons": "कोई मेल खाता उत्पाद आइकन थीम नहीं मिला",
   "marketplace.empty_file_icons": "कोई मेल खाती फ़ाइल आइकन थीम नहीं मिली",
   "marketplace.empty_color_themes": "कोई मेल खाती रंग थीम नहीं मिली",
-  "marketplace.search_product_icons_ph":
-    "ओपन वीएसएक्स पर उत्पाद आइकन थीम खोजें (उदाहरण के लिए फ़्लुएंट आइकन, कोडिकॉन)...",
+  "marketplace.search_product_icons_ph": "ओपन वीएसएक्स पर उत्पाद आइकन थीम खोजें (उदाहरण के लिए फ़्लुएंट आइकन, कोडिकॉन)...",
   "marketplace.search_icons_ph": "ओपन VSX पर फ़ाइल आइकन थीम खोजें (जैसे सामग्री आइकन, VSCode आइकन)...",
   "marketplace.search_themes_ph": "ओपन वीएसएक्स पर रंगीन थीम खोजें (उदाहरण के लिए ड्रैकुला, वन डार्क, कैटपुचिन)...",
   "marketplace.search_installed_ph": "स्थापित रंग थीम, फ़ाइल आइकन, या उत्पाद आइकन खोजें...",
@@ -858,16 +851,14 @@ export const hiIn: TranslationDict = {
   "marketplace.plugins.step2_desc":
     "स्वतंत्र चाइल्ड प्रोसेस जीवनचक्र डेमॉन, दिल की धड़कन का पता लगाने और हल्के आरपीसी संचार चैनलों को लागू करें।",
   "marketplace.plugins.step2_name": "प्लगइन प्रोसेस होस्ट और आईपीसी प्रोटोटाइप",
-  "marketplace.plugins.step1_desc":
-    "प्लगइन संचार सीमाओं, मेनिफेस्ट मेटाडेटा स्कीमा और सुरक्षा सैंडबॉक्स मॉडल को परिभाषित करें।",
+  "marketplace.plugins.step1_desc": "प्लगइन संचार सीमाओं, मेनिफेस्ट मेटाडेटा स्कीमा और सुरक्षा सैंडबॉक्स मॉडल को परिभाषित करें।",
   "marketplace.plugins.step1_name": "वास्तुकला डिजाइन और आरएफसी आवश्यकताएँ",
   "marketplace.plugins.stage_pending": "लंबित",
   "marketplace.plugins.stage_current": "वर्तमान चरण",
   "marketplace.plugins.roadmap_desc":
     "वर्तमान में सक्रिय डिज़ाइन में। हम आपकी वास्तुशिल्प प्रतिक्रिया और परिदृश्य आवश्यकताओं का स्वागत करते हैं।",
   "marketplace.plugins.roadmap_title": "प्लगइन सिस्टम इवोल्यूशन रोडमैप",
-  "marketplace.plugins.pillar3_desc":
-    "सभी प्लगइन कॉन्फ़िगरेशन और स्थायी डेटा को सख्ती से प्लगइन्स के दायरे में रखा जाता है।",
+  "marketplace.plugins.pillar3_desc": "सभी प्लगइन कॉन्फ़िगरेशन और स्थायी डेटा को सख्ती से प्लगइन्स के दायरे में रखा जाता है।",
   "marketplace.plugins.pillar3_title": "नेमस्पेस्ड स्टोरेज बाधाएँ",
   "marketplace.plugins.pillar2_desc":
     "मानक JSON-RPC / MCP इंटरफेस के माध्यम से कार्यक्षेत्र शेड्यूलिंग के साथ संचार करते हुए स्वच्छ क्षमता एक्सपोज़र मानकों (रनटाइम प्रदाता, लिंटर प्रदाता, टूल प्रदाता) को अपनाता है।",
@@ -943,8 +934,7 @@ export const hiIn: TranslationDict = {
   "runtimes.upgradable_tools": "अपग्रेड करने योग्य उपकरण",
   "runtimes.latest_warning": "निर्माण पुनरुत्पादन की गारंटी के लिए नवीनतम के बजाय सटीक संस्करण पिन करें",
   "runtimes.ver_missing_workspace": "कार्यक्षेत्र में कॉन्फ़िगर किया गया, लेकिन स्थानीय रूप से डाउनलोड नहीं किया गया",
-  "runtimes.ver_missing_user":
-    "उपयोगकर्ता प्रोफ़ाइल में कॉन्फ़िगर किया गया, लेकिन स्थानीय रूप से डाउनलोड नहीं किया गया",
+  "runtimes.ver_missing_user": "उपयोगकर्ता प्रोफ़ाइल में कॉन्फ़िगर किया गया, लेकिन स्थानीय रूप से डाउनलोड नहीं किया गया",
   "runtimes.ver_cached": "स्थानीय पूल में कैश किया गया, डाउनलोड किए बिना तुरंत स्विच करें",
   "runtimes.ver_active_installed": "वर्तमान में सक्रिय और स्थानीय रूप से स्थापित",
   "runtimes.installed_filter_tooltip": "केवल स्थानीय साझा पूल में पहले से मौजूद संस्करण देखें",
@@ -1138,8 +1128,7 @@ export const hiIn: TranslationDict = {
   "app.subtitle": "क्रॉस-प्लेटफ़ॉर्म डेस्कटॉप एप्लिकेशन टेम्पलेट (Go + Wails + Vue 3 + TypeScript)",
   "app.greeting": "UniGoDesktop की ओर से नमस्कार!",
   "app.template_badge": "डेस्कटॉप टेम्पलेट Go + Wails + Vue 3 + TypeScript",
-  "app.template_desc":
-    "अंतर्राष्ट्रीयकरण, थीम और नेटवर्क त्वरण के साथ आधुनिक, मजबूत और विस्तार योग्य डेस्कटॉप एप्लिकेशन टेम्पलेट।",
+  "app.template_desc": "अंतर्राष्ट्रीयकरण, थीम और नेटवर्क त्वरण के साथ आधुनिक, मजबूत और विस्तार योग्य डेस्कटॉप एप्लिकेशन टेम्पलेट।",
   "common.autoDetect": "ऑटो डिटेक्ट",
   "common.langAuto": "स्वचालित",
   "common.lang": "भाषा",
@@ -1162,8 +1151,7 @@ export const hiIn: TranslationDict = {
   "drawer.drag_reorder_tip": "Drag to reorder tabs, right-click to reset",
   "drawer.panel_views": "पैनल दृश्य",
   "activity_bar.reset_order": "एक्टिविटी बार ऑर्डर रीसेट करें",
-  "activity_bar.drag_reorder_tip":
-    "आइकनों को पुन: व्यवस्थित करने के लिए खींचें, दृश्य प्रबंधित करने या रीसेट करने के लिए राइट-क्लिक करें",
+  "activity_bar.drag_reorder_tip": "आइकनों को पुन: व्यवस्थित करने के लिए खींचें, दृश्य प्रबंधित करने या रीसेट करने के लिए राइट-क्लिक करें",
   "activity_bar.views": "गतिविधि बार दृश्य",
   "environments.copy_name": "वेरिएबल नाम कॉपी करें",
   "environments.copied_key_to_clipboard": "Copied variable name  {key}",
@@ -1183,8 +1171,7 @@ export const hiIn: TranslationDict = {
   "credential.ssh_placeholder": "SSH पासफ़्रेज़ दर्ज करें...",
   "credential.gpg_placeholder": "GPG पासफ़्रेज़ दर्ज करें...",
   "credential.remember_session": "इस कार्यस्थान सत्र के लिए पासफ़्रेज़ याद रखें (सत्र कैश)",
-  "credential.remember_hint":
-    "केवल अस्थिर मेमोरी में सुरक्षित रूप से संग्रहीत; बाहर निकलने या पुनः लोड करने पर समाप्त हो जाता है",
+  "credential.remember_hint": "केवल अस्थिर मेमोरी में सुरक्षित रूप से संग्रहीत; बाहर निकलने या पुनः लोड करने पर समाप्त हो जाता है",
   "credential.caps_lock": "कैप्स लॉक ऑन",
   "credential.unlock_btn": "अनलॉक करें और जारी रखें (प्रवेश करें)",
   "credential.validating_btn": "सत्यापन किया जा रहा है...",
@@ -1291,8 +1278,7 @@ export const hiIn: TranslationDict = {
   "runtimes.close": "बंद करें",
   "runtimes.fetching_releases": "उपलब्ध रिलीज़ लायी जा रही हैं...",
   "runtimes.no_matching_releases": "कोई मेल खाती अपस्ट्रीम रिलीज़ नहीं मिली.",
-  "runtimes.version_invalid_format":
-    "अमान्य संस्करण प्रारूप (सिमेंटिक वर्जनिंग का पालन करना होगा, उदाहरण के लिए 1.23.0)",
+  "runtimes.version_invalid_format": "अमान्य संस्करण प्रारूप (सिमेंटिक वर्जनिंग का पालन करना होगा, उदाहरण के लिए 1.23.0)",
   "runtimes.custom_version_unlisted": "असूचीबद्ध अपस्ट्रीम",
   "runtimes.custom_version_desc":
     "यह संस्करण आधिकारिक रिलीज़ सूची में नहीं है. यदि आप आश्वस्त हैं कि यह बिल्ड मौजूद है, तो आप कस्टम इंस्टॉलेशन का प्रयास कर सकते हैं।",
@@ -1449,8 +1435,7 @@ export const hiIn: TranslationDict = {
   "network.profile_cn_desc":
     "तेजी से निर्भरता पुनर्प्राप्ति के लिए शीर्ष चीनी विश्वविद्यालयों और क्लाउड प्रदाताओं से क्यूरेटेड सार्वजनिक मिरर मैट्रिक्स",
   "network.profile_official": "आधिकारिक प्रत्यक्ष",
-  "network.profile_official_desc":
-    "प्रॉक्सी या तृतीय-पक्ष दर्पण के बिना पूर्ण आधिकारिक अपस्ट्रीम रजिस्ट्रियां और बाइनरी सीडीएन",
+  "network.profile_official_desc": "प्रॉक्सी या तृतीय-पक्ष दर्पण के बिना पूर्ण आधिकारिक अपस्ट्रीम रजिस्ट्रियां और बाइनरी सीडीएन",
   "network.profile_tuna": "सिंघुआ ट्यूना समर्पित",
   "network.profile_tuna_desc":
     "सिंघुआ यूनिवर्सिटी ओपन सोर्स मिरर (TUNA) के माध्यम से हाई-स्पीड शैक्षिक रीढ़ दर्पण को प्राथमिकता दी गई",
@@ -1468,8 +1453,7 @@ export const hiIn: TranslationDict = {
   "network.badge_overridden": "कस्टम",
   "network.badge_inherited": "पूर्व निर्धारित",
   "network.badge_fallback_cn": "पूर्व निर्धारित",
-  "network.badge_fallback_cn_tip":
-    "इस समर्पित दर्पण पर होस्ट नहीं किया गया; स्वचालित रूप से चाइना मिरर मैट्रिक्स पर वापस आ गया",
+  "network.badge_fallback_cn_tip": "इस समर्पित दर्पण पर होस्ट नहीं किया गया; स्वचालित रूप से चाइना मिरर मैट्रिक्स पर वापस आ गया",
   "network.restore_inherited": "प्रीसेट पर रीसेट करें",
   "network.speed_test": "गति परीक्षण",
   "network.batch_test": "सभी दर्पणों का परीक्षण करें",
@@ -1527,8 +1511,7 @@ export const hiIn: TranslationDict = {
   "settings.jobs_desc": "अधिकतम समवर्ती डाउनलोड और कार्य निष्पादन। सिस्टम सीपीयू कोर गिनती के लिए 0 डिफॉल्ट।",
   "settings.jobs_auto": "0 (स्वतः)",
   "settings.auto_install": "स्वतः इंस्टॉल उपकरण",
-  "settings.auto_install_desc":
-    "कार्यों को निष्पादित करते समय पृष्ठभूमि में गायब टूल को स्वचालित रूप से डाउनलोड और इंस्टॉल करें।",
+  "settings.auto_install_desc": "कार्यों को निष्पादित करते समय पृष्ठभूमि में गायब टूल को स्वचालित रूप से डाउनलोड और इंस्टॉल करें।",
   "settings.task_timeout": "कार्य समयबाह्य",
   "settings.task_timeout_desc":
     "कार्यों के लिए वैश्विक निष्पादन समयबाह्य (जैसे 10 मिनट, 30 मिनट, 600 सेकंड)। कार्य-स्तरीय सेटिंग्स का पालन करने के लिए खाली छोड़ दें।",
@@ -1552,8 +1535,7 @@ export const hiIn: TranslationDict = {
   "settings.hooks_add_btn": "हुक जोड़ें",
   "settings.hooks_loading": "जीवनचक्र हुक लोड हो रहे हैं...",
   "settings.hooks_empty_title": "अभी तक कोई जीवनचक्र हुक कॉन्फ़िगर नहीं किया गया है",
-  "settings.hooks_empty_desc":
-    "कमिट या पुश से पहले फ़ॉर्मेटर, लिंटर और परीक्षण को स्वचालित रूप से चलाने के लिए Git हुक कॉन्फ़िगर करें।",
+  "settings.hooks_empty_desc": "कमिट या पुश से पहले फ़ॉर्मेटर, लिंटर और परीक्षण को स्वचालित रूप से चलाने के लिए Git हुक कॉन्फ़िगर करें।",
   "settings.hooks_recommended_label": "अनुशंसित:",
   "settings.hooks_badge_bridged": "गिट ब्रिज्ड",
   "settings.hooks_badge_unbridged": "ब्रिज नहीं किया गया",
@@ -1622,8 +1604,7 @@ export const hiIn: TranslationDict = {
   "settings.always_keep_download_desc":
     "क्या टूल इंस्टॉल करने के बाद डाउनलोड किए गए संग्रह (.tar.gz / .zip) को बनाए रखना है। पुनः स्थापित करने की गति को सक्षम करने से बैंडविड्थ की बचत होती है; अक्षम करने से स्थानीय डिस्क स्थान बचता है।",
   "settings.http_timeout": "HTTP टाइमआउट",
-  "settings.http_timeout_desc":
-    "टूल पैकेज डाउनलोड करने और रिमोट मेनिफेस्ट (जैसे 30s, 60s, या 2m) प्राप्त करने के लिए टाइमआउट सीमा।",
+  "settings.http_timeout_desc": "टूल पैकेज डाउनलोड करने और रिमोट मेनिफेस्ट (जैसे 30s, 60s, या 2m) प्राप्त करने के लिए टाइमआउट सीमा।",
   "settings.http_timeout_placeholder": "30s (डिफ़ॉल्ट)",
   "settings.editor": "डिफ़ॉल्ट पाठ संपादक",
   "settings.editor_desc":
@@ -1688,8 +1669,7 @@ export const hiIn: TranslationDict = {
   "about.preparingApplyScript": "अपडेट लागू स्क्रिप्ट तैयार की जा रही है...",
   "about.verifyingChecksum": "डाउनलोड चेकसम का सत्यापन किया जा रहा है...",
   "about.credits_title": "ओपन सोर्स और आइकन क्रेडिट",
-  "about.credits_desc":
-    "UniRTM मानक वाणिज्यिक और ओपन-सोर्स लाइसेंस के अनुपालन में आधुनिक ओपन-सोर्स पारिस्थितिकी तंत्र को अपनाता है:",
+  "about.credits_desc": "UniRTM मानक वाणिज्यिक और ओपन-सोर्स लाइसेंस के अनुपालन में आधुनिक ओपन-सोर्स पारिस्थितिकी तंत्र को अपनाता है:",
   "about.credits_codicons_desc":
     "विज़ुअल स्टूडियो कोड आधिकारिक कार्यक्षेत्र और उत्पाद आइकन सेट, CC-BY-4.0 वाणिज्यिक-अनुकूल लाइसेंस के तहत Microsoft द्वारा बनाए रखा गया है।",
   "about.credits_seti_desc":
@@ -1707,8 +1687,7 @@ export const hiIn: TranslationDict = {
   "privilege.reason_desc":
     "ऑपरेटिंग सिस्टम प्रत्यक्ष हार्डवेयर, रॉ स्टोरेज और निम्न-स्तरीय सिस्टम कॉन्फ़िगरेशन एक्सेस को प्रतिबंधित करते हैं। प्राधिकरण सुरक्षित दायरे तक पहुंच प्रदान करता है।",
   "privilege.scope_title": "पहुंच का दायरा",
-  "privilege.scope_desc":
-    "अनुरोधित कार्रवाई तक सख्ती से प्रतिबंधित। आंतरिक और सिस्टम डेटा को अछूता और संरक्षित रखा जाता है।",
+  "privilege.scope_desc": "अनुरोधित कार्रवाई तक सख्ती से प्रतिबंधित। आंतरिक और सिस्टम डेटा को अछूता और संरक्षित रखा जाता है।",
   "privilege.safety_title": "सुरक्षा एवं पारदर्शिता",
   "privilege.safety_desc":
     "कार्रवाइयां कम से कम विशेषाधिकार, गैर-विनाशकारी सुरक्षा जांच और पूरी तरह से खुले स्रोत कार्यान्वयन के सिद्धांत का पालन करती हैं।",
@@ -1818,8 +1797,7 @@ export const hiIn: TranslationDict = {
   "environments.desc":
     "कार्यक्षेत्र (.unirtm.toml) और उपयोगकर्ता प्रोफ़ाइल (~/.config/unirtm/unirtm.toml) में स्कोप्ड पर्यावरण चर प्रबंधित करें। संवेदनशील मान डिफ़ॉल्ट रूप से छिपाए जाते हैं.",
   "environments.scope_workspace": "कार्यक्षेत्र",
-  "environments.scope_workspace_desc":
-    "[env] अनुभाग के अंतर्गत स्थानीय प्रोजेक्ट (.unirtm.toml) में कॉन्फ़िगर किया गया",
+  "environments.scope_workspace_desc": "[env] अनुभाग के अंतर्गत स्थानीय प्रोजेक्ट (.unirtm.toml) में कॉन्फ़िगर किया गया",
   "environments.scope_user": "User Global Env Vars",
   "environments.scope_user_desc":
     "[env] अनुभाग के अंतर्गत उपयोगकर्ता वैश्विक प्रोफ़ाइल (~/.config/unirtm/unirtm.toml) में कॉन्फ़िगर किया गया",
@@ -1839,8 +1817,7 @@ export const hiIn: TranslationDict = {
   "environments.value_placeholder": "परिवर्तनीय मान दर्ज करें",
   "environments.scope_label": "लक्ष्य का दायरा",
   "environments.empty_title": "कोई पर्यावरण चर परिभाषित नहीं",
-  "environments.empty_desc":
-    "टीम रनटाइम और स्थानीय स्क्रिप्ट में साझा करने के लिए [env] अनुभाग में पर्यावरण चर कॉन्फ़िगर करें।",
+  "environments.empty_desc": "टीम रनटाइम और स्थानीय स्क्रिप्ट में साझा करने के लिए [env] अनुभाग में पर्यावरण चर कॉन्फ़िगर करें।",
   "environments.empty_workspace_desc": "[env] अनुभाग के अंतर्गत प्रोजेक्ट .unirtm.toml में पर्यावरण चर कॉन्फ़िगर करें।",
   "environments.empty_user_desc":
     "[env] अनुभाग के अंतर्गत ~/.config/unirtm/unirtm.toml में वैश्विक डिफ़ॉल्ट पर्यावरण चर कॉन्फ़िगर करें।",
@@ -1851,8 +1828,7 @@ export const hiIn: TranslationDict = {
   "environments.presets": "प्रीसेट:",
   "environments.to_uppercase": "अपरकेस में कनवर्ट करें",
   "environments.key_hint": "(बड़े अक्षर, संख्याएँ और अंडरस्कोर)",
-  "environments.sensitive_hint":
-    "संवेदनशील रहस्य का पता चला. डिफ़ॉल्ट रूप से छिपा हुआ, सादा पाठ देखने के लिए आंख आइकन पर क्लिक करें।",
+  "environments.sensitive_hint": "संवेदनशील रहस्य का पता चला. डिफ़ॉल्ट रूप से छिपा हुआ, सादा पाठ देखने के लिए आंख आइकन पर क्लिक करें।",
   "environments.sensitive_field_hint": "(संवेदनशील रहस्य डिफ़ॉल्ट रूप से छिपा हुआ है)",
   "environments.count_suffix": "चर",
   "environments.sensitive_count_suffix": "संवेदनशील",
@@ -2076,8 +2052,7 @@ export const hiIn: TranslationDict = {
   "scm.modal.checkout_after_create": "निर्माण के बाद चेकआउट शाखा",
   "scm.modal.reset_mode_hint": "रीसेट मोड का चयन करें. वर्तमान HEAD को लक्ष्य प्रतिबद्धता पर ले जाएँ:",
   "scm.modal.reset_soft": "सॉफ्ट रीसेट",
-  "scm.modal.reset_soft_desc":
-    "वर्किंग ट्री और स्टेज्ड इंडेक्स में सभी बदलाव रखें, केवल प्रतिबद्ध इतिहास को पूर्ववत करें।",
+  "scm.modal.reset_soft_desc": "वर्किंग ट्री और स्टेज्ड इंडेक्स में सभी बदलाव रखें, केवल प्रतिबद्ध इतिहास को पूर्ववत करें।",
   "scm.modal.reset_mixed": "मिश्रित रीसेट",
   "scm.modal.reset_mixed_desc": "कार्यशील ट्री परिवर्तन जारी रखें, लेकिन चरणबद्ध सूचकांक को रीसेट करें।",
   "scm.modal.reset_hard": "हार्ड रीसेट",
@@ -2253,8 +2228,7 @@ export const hiIn: TranslationDict = {
   "ports.remove_port": "पोर्ट हटाएँ",
   "ports.more_actions": "अधिक कार्रवाइयां...",
   "ports.no_forwarded_ports": "कोई अग्रेषित पोर्ट नहीं",
-  "ports.empty_hint":
-    "स्थानीय सेवाएं स्वचालित रूप से यहां खोजी और प्रदर्शित की जाएंगी, या आप मैन्युअल रूप से पोर्ट जोड़ सकते हैं।",
+  "ports.empty_hint": "स्थानीय सेवाएं स्वचालित रूप से यहां खोजी और प्रदर्शित की जाएंगी, या आप मैन्युअल रूप से पोर्ट जोड़ सकते हैं।",
   "ports.process_unavailable": "प्रक्रिया की जानकारी उपलब्ध नहीं है",
   "ports.expected_service": "अपेक्षित कार्यस्थल सेवा",
   "ports.probe_detected": "जांच से पता चला सेवा",
@@ -2304,8 +2278,7 @@ export const hiIn: TranslationDict = {
   "explorer.add_folder_to_workspace": "कार्यक्षेत्र में फ़ोल्डर जोड़ें...",
   "explorer.remove_folder_from_workspace": "कार्यक्षेत्र से फ़ोल्डर निकालें",
   "explorer.add_folder_title": "कार्यक्षेत्र में फ़ोल्डर जोड़ें",
-  "explorer.add_folder_desc":
-    "कार्यक्षेत्र में रूट फ़ोल्डर के रूप में माउंट करने के लिए स्थानीय फ़ोल्डर सापेक्ष या निरपेक्ष पथ दर्ज करें",
+  "explorer.add_folder_desc": "कार्यक्षेत्र में रूट फ़ोल्डर के रूप में माउंट करने के लिए स्थानीय फ़ोल्डर सापेक्ष या निरपेक्ष पथ दर्ज करें",
   "explorer.folder_path_label": "फ़ोल्डर पथ",
   "explorer.folder_path_placeholder": "जैसे फ्रंटएंड या /पथ/से/फ़ोल्डर",
   "explorer.quick_suggestions": "उपलब्ध सबफ़ोल्डर्स का त्वरित चयन करें:",
@@ -2352,8 +2325,7 @@ export const hiIn: TranslationDict = {
   "guard.diagnostics.view_checklist": "निष्पादन चेकलिस्ट देखें",
   "guard.fixable": "ठीक करने योग्य",
   "guard.toast.fixed": "✨ स्वतः-निश्चित स्वरूपण और स्वच्छता संबंधी समस्याएं",
-  "guard.toast.blocked":
-    "क्वालिटी गार्ड को अवरोध संबंधी समस्याओं का पता चला है, कृपया प्रतिबद्ध होने से पहले उसे ठीक कर लें",
+  "guard.toast.blocked": "क्वालिटी गार्ड को अवरोध संबंधी समस्याओं का पता चला है, कृपया प्रतिबद्ध होने से पहले उसे ठीक कर लें",
   "guard.config.title": "कॉन्फ़िगरेशन धारणा एवं प्रबंधन",
   "guard.config.active": "सक्रिय",
   "guard.config.edit_main": "संपादित करें",
@@ -2424,8 +2396,7 @@ export const hiIn: TranslationDict = {
   "guard.modal.create_title": "टूल स्लॉट और एक्सटेंशन मैपिंग जोड़ें",
   "guard.modal.pick_tool": "UniRTM प्रबंधित टूल से चुनें (स्वतः-भरण)",
   "guard.modal.choose_preset": "-- एक अनुशंसित टूल चुनें --",
-  "guard.modal.pick_tool_hint":
-    "प्रीसेट टूल का चयन स्वचालित रूप से श्रेणी, चरण, एक्सटेंशन और सीएलआई कमांड को पॉप्युलेट करता है।",
+  "guard.modal.pick_tool_hint": "प्रीसेट टूल का चयन स्वचालित रूप से श्रेणी, चरण, एक्सटेंशन और सीएलआई कमांड को पॉप्युलेट करता है।",
   "guard.modal.slot_id": "स्लॉट आईडी",
   "guard.modal.tool_name": "उपकरण का नाम",
   "guard.modal.category": "श्रेणी (स्तंभ)",
@@ -2471,8 +2442,7 @@ export const hiIn: TranslationDict = {
   "guard.logs.copied": "निरीक्षण लॉग को क्लिपबोर्ड पर कॉपी किया गया",
   "guard.logs.clear": "लॉग साफ़ करें",
   "guard.logs.cleared": "कंसोल आउटपुट साफ़ किया गया",
-  "guard.settings.hint":
-    "उन्नत कॉन्फ़िगरेशन: एक्सटेंशन पाइपलाइन, बाहरी सीएलआई उपकरण और .unirtm.toml मैपिंग प्रबंधित करें।",
+  "guard.settings.hint": "उन्नत कॉन्फ़िगरेशन: एक्सटेंशन पाइपलाइन, बाहरी सीएलआई उपकरण और .unirtm.toml मैपिंग प्रबंधित करें।",
   "guard.tabs.builtin": "अंतर्निहित नियम",
   "guard.slots.extensions": "एक्सटेंशन:",
   "guard.slots.check": "जांचें:",
@@ -2569,13 +2539,11 @@ export const hiIn: TranslationDict = {
   "git_identity.local_isolation_hint": "वर्तमान गोदाम में आंशिक रूप से प्रभावी",
   "git_identity.manage_profiles": "पहचान कॉन्फ़िगर करें...",
   "git_identity.click_to_switch": "गिट पहचान: डिफ़ॉल्ट (स्विच करने के लिए क्लिक करें)",
-  "git_identity.use_ssh_agent_default":
-    "--डिफ़ॉल्ट रूप से SSH एजेंट का उपयोग करें (स्वचालित रूप से पासवर्ड मुक्त करें) --",
+  "git_identity.use_ssh_agent_default": "--डिफ़ॉल्ट रूप से SSH एजेंट का उपयोग करें (स्वचालित रूप से पासवर्ड मुक्त करें) --",
   "git_identity.select_discovered_gpg": "-- खोजी गई GPG कुंजी चुनें --",
   "git_identity.ssh_agent_ready": "SSH एजेंट सक्रिय है (स्वचालित रूप से पासवर्ड-मुक्त)",
   "git_identity.gpg_agent_ready": "जीपीजी एजेंट तैयार है",
-  "git_identity.ssh_key_placeholder":
-    "SSH एजेंट (पासवर्ड-मुक्त पासथ्रू) का स्वचालित रूप से उपयोग करने के लिए इसे खाली छोड़ दें",
+  "git_identity.ssh_key_placeholder": "SSH एजेंट (पासवर्ड-मुक्त पासथ्रू) का स्वचालित रूप से उपयोग करने के लिए इसे खाली छोड़ दें",
   "git_identity.ssh_key_hint":
     "खाली छोड़े जाने पर, निजी कुंजी पासवर्ड को बार-बार दर्ज करने से बचने के लिए Git सक्रिय SSH एजेंट और सिस्टम SSH कॉन्फ़िगरेशन के माध्यम से स्वचालित रूप से पासवर्ड-मुक्त प्रमाणीकरण पूरा कर लेगा।",
   "git_identity.gpg_key_hint":

@@ -202,25 +202,25 @@ curl_with_retry() {
         --show-error \
         -o "$OUTPUT" \
         "$PROXIED_URL" || {
-        # On failure, retry without proxy
-        if [ "$PROXIED_URL" != "$URL" ]; then
-          warn "Proxy download failed, retrying without proxy..."
-          curl \
-            --retry "$CURL_RETRY_COUNT" \
-            --retry-delay "$CURL_RETRY_DELAY" \
-            --retry-connrefused \
-            --connect-timeout "$CURL_CONNECT_TIMEOUT" \
-            --max-time "$CURL_MAX_TIME" \
-            --fail \
-            --location \
-            --silent \
-            --show-error \
-            -o "$OUTPUT" \
-            "$URL"
-        else
-          return 1
-        fi
-      }
+          # On failure, retry without proxy
+          if [ "$PROXIED_URL" != "$URL" ]; then
+            warn "Proxy download failed, retrying without proxy..."
+            curl \
+              --retry "$CURL_RETRY_COUNT" \
+              --retry-delay "$CURL_RETRY_DELAY" \
+              --retry-connrefused \
+              --connect-timeout "$CURL_CONNECT_TIMEOUT" \
+              --max-time "$CURL_MAX_TIME" \
+              --fail \
+              --location \
+              --silent \
+              --show-error \
+              -o "$OUTPUT" \
+              "$URL"
+          else
+            return 1
+          fi
+        }
     else
       curl \
         --retry "$CURL_RETRY_COUNT" \
@@ -233,23 +233,23 @@ curl_with_retry() {
         --silent \
         --show-error \
         "$PROXIED_URL" || {
-        if [ "$PROXIED_URL" != "$URL" ]; then
-          warn "Proxy request failed, retrying without proxy..."
-          curl \
-            --retry "$CURL_RETRY_COUNT" \
-            --retry-delay "$CURL_RETRY_DELAY" \
-            --retry-connrefused \
-            --connect-timeout "$CURL_CONNECT_TIMEOUT" \
-            --max-time "$CURL_MAX_TIME" \
-            --fail \
-            --location \
-            --silent \
-            --show-error \
-            "$URL"
-        else
-          return 1
-        fi
-      }
+          if [ "$PROXIED_URL" != "$URL" ]; then
+            warn "Proxy request failed, retrying without proxy..."
+            curl \
+              --retry "$CURL_RETRY_COUNT" \
+              --retry-delay "$CURL_RETRY_DELAY" \
+              --retry-connrefused \
+              --connect-timeout "$CURL_CONNECT_TIMEOUT" \
+              --max-time "$CURL_MAX_TIME" \
+              --fail \
+              --location \
+              --silent \
+              --show-error \
+              "$URL"
+          else
+            return 1
+          fi
+        }
     fi
   else
     # Fallback to wget
@@ -260,18 +260,18 @@ curl_with_retry() {
         --timeout="$CURL_CONNECT_TIMEOUT" \
         -q -O "$OUTPUT" \
         "$PROXIED_URL" || {
-        if [ "$PROXIED_URL" != "$URL" ]; then
-          warn "Proxy download failed, retrying without proxy..."
-          wget \
-            --tries="$CURL_RETRY_COUNT" \
-            --waitretry="$CURL_RETRY_DELAY" \
-            --timeout="$CURL_CONNECT_TIMEOUT" \
-            -q -O "$OUTPUT" \
-            "$URL"
-        else
-          return 1
-        fi
-      }
+          if [ "$PROXIED_URL" != "$URL" ]; then
+            warn "Proxy download failed, retrying without proxy..."
+            wget \
+              --tries="$CURL_RETRY_COUNT" \
+              --waitretry="$CURL_RETRY_DELAY" \
+              --timeout="$CURL_CONNECT_TIMEOUT" \
+              -q -O "$OUTPUT" \
+              "$URL"
+          else
+            return 1
+          fi
+        }
     else
       wget \
         --tries="$CURL_RETRY_COUNT" \
@@ -279,18 +279,18 @@ curl_with_retry() {
         --timeout="$CURL_CONNECT_TIMEOUT" \
         -q -O - \
         "$PROXIED_URL" || {
-        if [ "$PROXIED_URL" != "$URL" ]; then
-          warn "Proxy request failed, retrying without proxy..."
-          wget \
-            --tries="$CURL_RETRY_COUNT" \
-            --waitretry="$CURL_RETRY_DELAY" \
-            --timeout="$CURL_CONNECT_TIMEOUT" \
-            -q -O - \
-            "$URL"
-        else
-          return 1
-        fi
-      }
+          if [ "$PROXIED_URL" != "$URL" ]; then
+            warn "Proxy request failed, retrying without proxy..."
+            wget \
+              --tries="$CURL_RETRY_COUNT" \
+              --waitretry="$CURL_RETRY_DELAY" \
+              --timeout="$CURL_CONNECT_TIMEOUT" \
+              -q -O - \
+              "$URL"
+          else
+            return 1
+          fi
+        }
     fi
   fi
 }

@@ -66,8 +66,7 @@ export const bnBd: TranslationDict = {
   "diff.workspace_badge": "কর্মক্ষেত্রের পরিবর্তন",
   "diff.staged_badge": "মঞ্চস্থ",
   "ports.sensitive_infra": "Sensitive infrastructure service detected:  {category}  (Port",
-  "ports.make_public_warn2":
-    "• যদি পরিষেবাতে অপ্রমাণিত সংবেদনশীল ডেটা থাকে, ডিবাগিং সম্পূর্ণ হলে ব্যক্তিগত রিসেট করুন।",
+  "ports.make_public_warn2": "• যদি পরিষেবাতে অপ্রমাণিত সংবেদনশীল ডেটা থাকে, ডিবাগিং সম্পূর্ণ হলে ব্যক্তিগত রিসেট করুন।",
   "ports.make_public_warn1":
     "• একবার সর্বজনীনভাবে সেট করা হলে, একই LAN-এ থাকা ডিভাইস বা লিঙ্ক সহ যে কেউ এই ওয়েব পরিষেবাতে অনুরোধ করতে পারে৷",
   "ports.make_public_confirm": "You are setting port  {port}  ({label}) to Public:",
@@ -155,10 +154,8 @@ export const bnBd: TranslationDict = {
   "statusbar.shortcuts_mac": "কীবোর্ড শর্টকাট (⌘K ⌘S)",
   "statusbar.workspace_tools_count": "{count}  tool(s) in Workspace",
   "statusbar.user_tools_count": "{count}  tool(s) in User Scope",
-  "statusbar.scope_workspace_tooltip":
-    "বর্তমান স্কোপ: কর্মক্ষেত্র (.unirtm.toml) • ব্যবহারকারীতে স্যুইচ করতে ক্লিক করুন (Alt+S)",
-  "statusbar.scope_user_tooltip":
-    "বর্তমান স্কোপ: ব্যবহারকারী (~/.unirtm) • কর্মক্ষেত্রে স্যুইচ করতে ক্লিক করুন (Alt+S)",
+  "statusbar.scope_workspace_tooltip": "বর্তমান স্কোপ: কর্মক্ষেত্র (.unirtm.toml) • ব্যবহারকারীতে স্যুইচ করতে ক্লিক করুন (Alt+S)",
+  "statusbar.scope_user_tooltip": "বর্তমান স্কোপ: ব্যবহারকারী (~/.unirtm) • কর্মক্ষেত্রে স্যুইচ করতে ক্লিক করুন (Alt+S)",
   "statusbar.sync_tooltip": "Sync changes:  {behind}  behind,  {ahead}  ahead (Click to sync)",
   "statusbar.git_tooltip":
     "Git:  {repo}  {branch}  {upstream}  ( {behind} ↓  {ahead} ↑) • Click to open Source Control",
@@ -266,8 +263,7 @@ export const bnBd: TranslationDict = {
   "guard.modal.ext_hint": "ডিফল্ট ব্যবহার করতে খালি ছেড়ে দিন। কমা দ্বারা পৃথক করা এক্সটেনশন (যেমন .go, .ts, .vue)।",
   "guard.modal.exclude_files_hint": "কমা দ্বারা পৃথক করা ফাইলের নাম বা গ্লোব প্যাটার্ন বাদ দিতে।",
   "guard.modal.exclude_dirs_hint": "এই নিয়ম থেকে বাদ দিতে কমা-বিভক্ত ডিরেক্টরি।",
-  "guard.modal.max_size_hint":
-    "গিট রিপোজিটরিতে প্রতিশ্রুতিবদ্ধ হওয়া থেকে থ্রেশহোল্ড অতিক্রম করা বড় ফাইলগুলিকে বাধা দেয়।",
+  "guard.modal.max_size_hint": "গিট রিপোজিটরিতে প্রতিশ্রুতিবদ্ধ হওয়া থেকে থ্রেশহোল্ড অতিক্রম করা বড় ফাইলগুলিকে বাধা দেয়।",
   "guard.modal.severity_warn_opt": "⚠️ সতর্কতা (ওয়ার্কফ্লো না ভেঙে লঙ্ঘন হাইলাইট করুন)",
   "guard.modal.severity_blocker_opt": "🛑 ব্লকার (প্রতিশ্রুতি রোধ করুন এবং লঙ্ঘন করুন)",
   "guard.modal.follow_default": "ডিফল্ট অনুসরণ করুন ({sev})",
@@ -478,8 +474,7 @@ export const bnBd: TranslationDict = {
   "scm.toast.unstage_failed": "আনস্টেজিং ব্যর্থ হয়েছে৷",
   "scm.toast.stage_failed": "স্টেজিং অপারেশন ব্যর্থ হয়েছে",
   "common.reset": "রিসেট করুন",
-  "shortcuts.workbench.action.showCommands.desc":
-    "বৈশিষ্ট্য, পৃষ্ঠাগুলি অনুসন্ধান করতে বা কমান্ড চালানোর জন্য কমান্ড প্যালেট খুলুন",
+  "shortcuts.workbench.action.showCommands.desc": "বৈশিষ্ট্য, পৃষ্ঠাগুলি অনুসন্ধান করতে বা কমান্ড চালানোর জন্য কমান্ড প্যালেট খুলুন",
   "shortcuts.workbench.action.showCommands.title": "সমস্ত কমান্ড দেখান (কমান্ড প্যালেট)",
   "shortcuts.json_saved_toast": "keybindings.json সফলভাবে সংরক্ষিত হয়েছে৷",
   "shortcuts.json_root_array_err": "রুট অবশ্যই কীবাইন্ডিং অবজেক্টের একটি অ্যারে হতে হবে",
@@ -612,8 +607,7 @@ export const bnBd: TranslationDict = {
   "cmdpalette.cmd_about_title": "UniRTM সম্পর্কে (সম্পর্কে)",
   "cmdpalette.cmd_settings_desc": "থিম, নেটওয়ার্ক প্রক্সি, স্বয়ংক্রিয় আপডেট এবং নিরাপত্তা কী কনফিগার করুন",
   "cmdpalette.cmd_settings_title": "পছন্দ এবং সেটিংস (সেটিংস)",
-  "cmdpalette.cmd_environments_desc":
-    "ওয়ার্কস্পেস এবং ব্যবহারকারীর গ্লোবাল এনভায়রনমেন্ট ভেরিয়েবল কনফিগার এবং পরিচালনা করুন",
+  "cmdpalette.cmd_environments_desc": "ওয়ার্কস্পেস এবং ব্যবহারকারীর গ্লোবাল এনভায়রনমেন্ট ভেরিয়েবল কনফিগার এবং পরিচালনা করুন",
   "cmdpalette.cmd_environments_title": "এনভায়রনমেন্ট ভেরিয়েবল (পরিবেশ)",
   "cmdpalette.cmd_tasks_desc": "এক-ক্লিক বিল্ড, টেস্ট, লিন্ট এবং ওয়ার্কফ্লো পাইপলাইন কাজ",
   "cmdpalette.cmd_tasks_title": "প্রজেক্ট অটোমেশন টাস্ক (টাস্ক)",
@@ -627,8 +621,7 @@ export const bnBd: TranslationDict = {
   "cmdpalette.cmd_marketplace_title": "এক্সটেনশন মার্কেটপ্লেস (মার্কেটপ্লেস)",
   "cmdpalette.cmd_doctor_desc": "প্রোব কোর রানটাইম, শিমস রাউটিং, ডিস্ক ফুটপ্রিন্ট এবং API কোটা",
   "cmdpalette.cmd_doctor_title": "সিস্টেম স্বাস্থ্য রোগ নির্ণয় (ডাক্তার)",
-  "cmdpalette.cmd_scm_desc":
-    "পরিবর্তনগুলি দেখুন, স্টেজ ফাইলগুলি দেখুন, শাখাগুলি পরিবর্তন করুন এবং গিট কমিট গ্রাফগুলি দেখুন",
+  "cmdpalette.cmd_scm_desc": "পরিবর্তনগুলি দেখুন, স্টেজ ফাইলগুলি দেখুন, শাখাগুলি পরিবর্তন করুন এবং গিট কমিট গ্রাফগুলি দেখুন",
   "cmdpalette.cmd_scm_title": "উত্স নিয়ন্ত্রণ (এসসিএম / গিট)",
   "cmdpalette.cmd_explorer_desc": "ওয়ার্কস্পেস ডিরেক্টরি ব্রাউজ করুন এবং সম্পাদক ফাইল দেখুন",
   "cmdpalette.cmd_explorer_title": "ফাইল এক্সপ্লোরার (এক্সপ্লোরার)",
@@ -679,8 +672,7 @@ export const bnBd: TranslationDict = {
   "settings.profile_china_desc":
     "দ্রুত প্রাক-নির্মাণ নির্ভরতা ডাউনলোডের জন্য শীর্ষ চীনা বিশ্ববিদ্যালয় এবং ক্লাউড প্রদানকারীদের থেকে পাবলিক মিরর ম্যাট্রিক্স",
   "settings.profile_china_name": "চায়না মিরর ত্বরণ",
-  "settings.profile_official_desc":
-    "প্রক্সি বা থার্ড-পার্টি মিরর ছাড়াই সম্পূর্ণ অফিসিয়াল সোর্স এবং অফিসিয়াল বাইনারি সিডিএন",
+  "settings.profile_official_desc": "প্রক্সি বা থার্ড-পার্টি মিরর ছাড়াই সম্পূর্ণ অফিসিয়াল সোর্স এবং অফিসিয়াল বাইনারি সিডিএন",
   "settings.profile_official_name": "অফিসিয়াল ডাইরেক্ট",
   "settings.appearance_unirtm_dark": "UniRTM অফিসিয়াল ডার্ক",
   "settings.appearance_unirtm_light": "UniRTM অফিসিয়াল লাইট",
@@ -751,8 +743,7 @@ export const bnBd: TranslationDict = {
   "settings.profile_id_hint": "CLI স্যুইচিং জন্য ব্যবহৃত; শুধুমাত্র আলফানিউমেরিক অক্ষর, হাইফেন এবং আন্ডারস্কোর",
   "settings.profile_id_placeholder": "যেমন কোম্পানি-অভ্যন্তরীণ বা দ্রুত-মিরর",
   "settings.profile_id_label": "প্রোফাইল আইডি",
-  "settings.profile_modal_sub":
-    "একটি স্বাধীন প্রোফাইল হিসাবে বর্তমান নেটওয়ার্ক এবং ইকোসিস্টেম মিরর সেটিংস সংরক্ষণ করুন",
+  "settings.profile_modal_sub": "একটি স্বাধীন প্রোফাইল হিসাবে বর্তমান নেটওয়ার্ক এবং ইকোসিস্টেম মিরর সেটিংস সংরক্ষণ করুন",
   "settings.scroll_right": "ডানদিকে স্ক্রোল করুন",
   "settings.scroll_left": "বাম দিকে স্ক্রোল করুন",
   "settings.mirrors_ping_all_btn": "সমস্ত গতি পরীক্ষা করুন",
@@ -764,8 +755,7 @@ export const bnBd: TranslationDict = {
   "settings.proxy_import_btn": "আমদানি",
   "settings.proxy_detect_btn": "হোস্ট প্রক্সি স্বয়ংক্রিয়ভাবে সনাক্ত করুন",
   "settings.proxy_detecting": "সনাক্ত করা হচ্ছে...",
-  "settings.proxy_detect_tip":
-    "হোস্টে চলমান প্রক্সি ক্লায়েন্ট স্বয়ংক্রিয়ভাবে সনাক্ত করুন (সিং-বক্স, ক্ল্যাশ, ইত্যাদি)",
+  "settings.proxy_detect_tip": "হোস্টে চলমান প্রক্সি ক্লায়েন্ট স্বয়ংক্রিয়ভাবে সনাক্ত করুন (সিং-বক্স, ক্ল্যাশ, ইত্যাদি)",
   "settings.proxy_test_btn": "কানেক্টিভিটি পরীক্ষা করুন",
   "settings.proxy_testing": "পরীক্ষা করা হচ্ছে...",
   "settings.proxy_test_tip": "প্রক্সি সংযোগ চেক করতে বাস্তব নেটওয়ার্ক অনুরোধ পাঠান",
@@ -867,8 +857,7 @@ export const bnBd: TranslationDict = {
   "marketplace.plugins.roadmap_desc":
     "বর্তমানে সক্রিয় ডিজাইনে। আমরা আপনার স্থাপত্য প্রতিক্রিয়া এবং দৃশ্যকল্প প্রয়োজনীয়তা স্বাগত জানাই.",
   "marketplace.plugins.roadmap_title": "প্লাগইন সিস্টেম বিবর্তন রোডম্যাপ",
-  "marketplace.plugins.pillar3_desc":
-    "সমস্ত প্লাগইন কনফিগারেশন এবং স্থায়ী ডেটা প্লাগইনগুলির অধীনে কঠোরভাবে স্কোপ করা হয়।",
+  "marketplace.plugins.pillar3_desc": "সমস্ত প্লাগইন কনফিগারেশন এবং স্থায়ী ডেটা প্লাগইনগুলির অধীনে কঠোরভাবে স্কোপ করা হয়।",
   "marketplace.plugins.pillar3_title": "নামস্থানযুক্ত সঞ্চয়স্থানের সীমাবদ্ধতা",
   "marketplace.plugins.pillar2_desc":
     "স্ট্যান্ডার্ড JSON-RPC/MCP ইন্টারফেসের মাধ্যমে ওয়ার্কস্পেস শিডিউলিংয়ের সাথে যোগাযোগ করে পরিষ্কার ক্ষমতা এক্সপোজার মান (রানটাইম প্রদানকারী, লিন্টার প্রদানকারী, টুল প্রদানকারী) গ্রহণ করে।",
@@ -1008,8 +997,7 @@ export const bnBd: TranslationDict = {
   "doctor.core_version": "মূল সংস্করণ",
   "doctor.warning_desc": "কনফিগারেশন সমস্যা সনাক্ত করা হয়েছে; সমাধানের জন্য নিচের পরামর্শ পর্যালোচনা করুন।",
   "doctor.warning_title": "অপ্টিমাইজেশান সাজেশন সহ পরিবেশ প্রস্তুত",
-  "doctor.healthy_desc":
-    "ইউনিআরটিএম ডেভেলপমেন্ট এনভায়রনমেন্ট শূন্য ব্লকিং সমস্যা বা দুর্বলতা সহ সম্পূর্ণরূপে কার্যকর।",
+  "doctor.healthy_desc": "ইউনিআরটিএম ডেভেলপমেন্ট এনভায়রনমেন্ট শূন্য ব্লকিং সমস্যা বা দুর্বলতা সহ সম্পূর্ণরূপে কার্যকর।",
   "doctor.running_desc": "ব্যাপক UniRTM পরিবেশ স্বাস্থ্য রোগ নির্ণয় চলছে...",
   "doctor.run_doctor": "দৌড়াও ডাক্তার",
   "doctor.running": "নির্ণয় করা হচ্ছে...",
@@ -1139,8 +1127,7 @@ export const bnBd: TranslationDict = {
   "app.subtitle": "क्रॉस-प्लेटफ़ॉर्म डेस्कटॉप एप्लिकेशन टेम्पलेट (Go + Wails + Vue 3 + TypeScript)",
   "app.greeting": "UniGoDesktop থেকে শুভেচ্ছা!",
   "app.template_badge": "डेस्कटॉप टेम्पलेट Go + Wails + Vue 3 + TypeScript",
-  "app.template_desc":
-    "अंतर्राष्ट्रीयकरण, थीम और नेटवर्क त्वरण के साथ आधुनिक, मजबूत और विस्तार योग्य डेस्कटॉप एप्लिकेशन टेम्पलेट।",
+  "app.template_desc": "अंतर्राष्ट्रीयकरण, थीम और नेटवर्क त्वरण के साथ आधुनिक, मजबूत और विस्तार योग्य डेस्कटॉप एप्लिकेशन टेम्पलेट।",
   "common.autoDetect": "স্বয়ংক্রিয় সনাক্তকরণ",
   "common.langAuto": "স্বয়ংক্রিয়",
   "common.lang": "ভাষা",
@@ -1183,13 +1170,11 @@ export const bnBd: TranslationDict = {
   "credential.ssh_placeholder": "SSH পাসফ্রেজ লিখুন...",
   "credential.gpg_placeholder": "GPG পাসফ্রেজ লিখুন...",
   "credential.remember_session": "এই ওয়ার্কস্পেস সেশনের জন্য পাসফ্রেজ মনে রাখবেন (সেশন ক্যাশে)",
-  "credential.remember_hint":
-    "শুধুমাত্র উদ্বায়ী মেমরিতে নিরাপদে সংরক্ষণ করা হয়; প্রস্থান বা পুনরায় লোড এর মেয়াদ শেষ হয়",
+  "credential.remember_hint": "শুধুমাত্র উদ্বায়ী মেমরিতে নিরাপদে সংরক্ষণ করা হয়; প্রস্থান বা পুনরায় লোড এর মেয়াদ শেষ হয়",
   "credential.caps_lock": "ক্যাপস লক অন",
   "credential.unlock_btn": "আনলক এবং চালিয়ে যান (এন্টার)",
   "credential.validating_btn": "যাচাই করা হচ্ছে...",
-  "drawer.empty_terminal":
-    "ইন্টিগ্রেটেড টার্মিনাল প্রস্তুত। উপরে একটি শেল নির্বাচন করুন বা শর্টকাটের মাধ্যমে কাজ চালান।",
+  "drawer.empty_terminal": "ইন্টিগ্রেটেড টার্মিনাল প্রস্তুত। উপরে একটি শেল নির্বাচন করুন বা শর্টকাটের মাধ্যমে কাজ চালান।",
   "terminal.title": "ইন্টিগ্রেটেড টার্মিনাল",
   "terminal.default_badge": "সিস্টেম ডিফল্ট",
   "terminal.switch_shell": "টার্মিনাল শেল স্যুইচ করুন",
@@ -1378,8 +1363,7 @@ export const bnBd: TranslationDict = {
   "settings.color_theme": "রঙের থিম",
   "settings.color_theme_desc": "ওয়ার্কবেঞ্চ কালার থিম, VS কোড থিম স্ট্যান্ডার্ডের সাথে 100% সামঞ্জস্যপূর্ণ।",
   "settings.icon_theme": "ফাইল আইকন থিম",
-  "settings.icon_theme_desc":
-    "ওয়ার্কবেঞ্চের জন্য ফাইল এবং টুল আইকন থিম, 100% ভিএস কোড আইকন স্ট্যান্ডার্ডের সাথে সারিবদ্ধ।",
+  "settings.icon_theme_desc": "ওয়ার্কবেঞ্চের জন্য ফাইল এবং টুল আইকন থিম, 100% ভিএস কোড আইকন স্ট্যান্ডার্ডের সাথে সারিবদ্ধ।",
   "settings.product_icon_theme": "পণ্য আইকন থিম",
   "settings.product_icon_theme_desc":
     "বোতাম, ক্রিয়া এবং স্থিতি সূচকগুলির জন্য পণ্য এবং ওয়ার্কবেঞ্চ UI আইকন থিম। কোডিকন এবং তৃতীয় পক্ষের পণ্য আইকন এক্সটেনশন সমর্থন করে।",
@@ -1450,8 +1434,7 @@ export const bnBd: TranslationDict = {
   "network.profile_cn_desc":
     "দ্রুত নির্ভরতা পুনরুদ্ধারের জন্য শীর্ষ চীনা বিশ্ববিদ্যালয় এবং ক্লাউড প্রদানকারীদের থেকে কিউরেটেড পাবলিক মিরর ম্যাট্রিক্স",
   "network.profile_official": "অফিসিয়াল ডাইরেক্ট",
-  "network.profile_official_desc":
-    "প্রক্সি বা থার্ড-পার্টি মিরর ছাড়াই সম্পূর্ণ অফিসিয়াল আপস্ট্রিম রেজিস্ট্রি এবং বাইনারি CDN",
+  "network.profile_official_desc": "প্রক্সি বা থার্ড-পার্টি মিরর ছাড়াই সম্পূর্ণ অফিসিয়াল আপস্ট্রিম রেজিস্ট্রি এবং বাইনারি CDN",
   "network.profile_tuna": "Tsinghua TUNA উত্সর্গীকৃত",
   "network.profile_tuna_desc":
     "সিংহুয়া ইউনিভার্সিটি ওপেন সোর্স মিরর (TUNA) এর মাধ্যমে উচ্চ-গতির শিক্ষাগত ব্যাকবোন মিররগুলিকে অগ্রাধিকার দেওয়া হয়েছে",
@@ -1469,8 +1452,7 @@ export const bnBd: TranslationDict = {
   "network.badge_overridden": "কাস্টম",
   "network.badge_inherited": "প্রিসেট",
   "network.badge_fallback_cn": "প্রিসেট",
-  "network.badge_fallback_cn_tip":
-    "এই নিবেদিত আয়না উপর হোস্ট করা হয় না; স্বয়ংক্রিয়ভাবে চায়না মিরর ম্যাট্রিক্সে ফিরে আসে",
+  "network.badge_fallback_cn_tip": "এই নিবেদিত আয়না উপর হোস্ট করা হয় না; স্বয়ংক্রিয়ভাবে চায়না মিরর ম্যাট্রিক্সে ফিরে আসে",
   "network.restore_inherited": "প্রিসেট রিসেট করুন",
   "network.speed_test": "গতি পরীক্ষা",
   "network.batch_test": "সমস্ত আয়না পরীক্ষা করুন",
@@ -1494,8 +1476,7 @@ export const bnBd: TranslationDict = {
   "settings.scope_workspace_desc": "বর্তমান সংগ্রহস্থলে প্রযোজ্য, দলের সাথে ভাগ করা হয়েছে।",
   "settings.scope_global_only": "শুধুমাত্র ব্যবহারকারী",
   "settings.scope_global_only_banner": "কর্মক্ষেত্রে ব্রাউজার কনফিগার করা যাবে না",
-  "settings.scope_global_only_desc":
-    "ব্রাউজার পছন্দ ব্যক্তিগত পরিবেশ কনফিগারেশন এবং ভান্ডার দূষণ এড়াতে কর্মক্ষেত্রে নিষিদ্ধ।",
+  "settings.scope_global_only_desc": "ব্রাউজার পছন্দ ব্যক্তিগত পরিবেশ কনফিগারেশন এবং ভান্ডার দূষণ এড়াতে কর্মক্ষেত্রে নিষিদ্ধ।",
   "settings.switch_to_user": "ব্যবহারকারীতে সম্পাদনা করুন",
   "settings.disabled_in_workspace": "কর্মক্ষেত্রে নিষ্ক্রিয়",
   "settings.open_toml": "TOML খুলুন",
@@ -1707,8 +1688,7 @@ export const bnBd: TranslationDict = {
   "privilege.reason_desc":
     "অপারেটিং সিস্টেম সরাসরি হার্ডওয়্যার, কাঁচা সঞ্চয়স্থান, এবং নিম্ন-স্তরের সিস্টেম কনফিগারেশন অ্যাক্সেস সীমাবদ্ধ করে। অনুমোদন নিরাপদ সুযোগ সুবিধা প্রদান করে।",
   "privilege.scope_title": "অ্যাক্সেসের সুযোগ",
-  "privilege.scope_desc":
-    "অনুরোধ করা অপারেশন কঠোরভাবে সীমাবদ্ধ. অভ্যন্তরীণ এবং সিস্টেম ডেটা অস্পর্শ এবং সুরক্ষিত রাখা হয়।",
+  "privilege.scope_desc": "অনুরোধ করা অপারেশন কঠোরভাবে সীমাবদ্ধ. অভ্যন্তরীণ এবং সিস্টেম ডেটা অস্পর্শ এবং সুরক্ষিত রাখা হয়।",
   "privilege.safety_title": "নিরাপত্তা ও স্বচ্ছতা",
   "privilege.safety_desc":
     "কর্মগুলি ন্যূনতম বিশেষাধিকার, অ-ধ্বংসাত্মক নিরাপত্তা পরীক্ষা এবং সম্পূর্ণরূপে ওপেন-সোর্স বাস্তবায়নের নীতি অনুসরণ করে।",
@@ -1870,8 +1850,7 @@ export const bnBd: TranslationDict = {
   "environments.profile_default": "ডিফল্ট বেস",
   "environments.create_profile": "নতুন প্রোফাইল",
   "environments.create_profile_title": "এনভায়রনমেন্ট প্রোফাইল তৈরি করুন",
-  "environments.create_profile_desc":
-    "উন্নয়ন, CI, টেস্টিং ইত্যাদির জন্য পরিবেশ-নির্দিষ্ট পরিবর্তনশীল ওভাররাইড সংজ্ঞায়িত করুন।",
+  "environments.create_profile_desc": "উন্নয়ন, CI, টেস্টিং ইত্যাদির জন্য পরিবেশ-নির্দিষ্ট পরিবর্তনশীল ওভাররাইড সংজ্ঞায়িত করুন।",
   "environments.profile_name_label": "প্রোফাইল নাম",
   "environments.profile_name_placeholder": "যেমন উন্নয়ন, ci, মঞ্চায়ন",
   "environments.profile_overrides_chip": "ওভাররাইড করে",
@@ -2076,8 +2055,7 @@ export const bnBd: TranslationDict = {
   "scm.modal.checkout_after_create": "সৃষ্টির পর চেকআউট শাখা",
   "scm.modal.reset_mode_hint": "রিসেট মোড নির্বাচন করুন। লক্ষ্য প্রতিশ্রুতিতে বর্তমান হেড সরান:",
   "scm.modal.reset_soft": "নরম রিসেট",
-  "scm.modal.reset_soft_desc":
-    "ওয়ার্কিং ট্রি এবং স্টেজড ইনডেক্সে সমস্ত পরিবর্তন রাখুন, শুধুমাত্র কমিট ইতিহাসকে পূর্বাবস্থায় ফেরান।",
+  "scm.modal.reset_soft_desc": "ওয়ার্কিং ট্রি এবং স্টেজড ইনডেক্সে সমস্ত পরিবর্তন রাখুন, শুধুমাত্র কমিট ইতিহাসকে পূর্বাবস্থায় ফেরান।",
   "scm.modal.reset_mixed": "মিশ্র রিসেট",
   "scm.modal.reset_mixed_desc": "কাজের ট্রি পরিবর্তনগুলি রাখুন, কিন্তু পর্যায়ভুক্ত সূচক রিসেট করুন।",
   "scm.modal.reset_hard": "হার্ড রিসেট",
@@ -2268,8 +2246,7 @@ export const bnBd: TranslationDict = {
   "ports.forward_port": "একটি পোর্ট ফরওয়ার্ড করুন",
   "ports.public_web_title": "পাবলিক পোর্ট নিরাপত্তা সতর্কতা",
   "ports.high_risk_title": "উচ্চ-ঝুঁকি পরিষেবা পাবলিক সতর্কতা",
-  "ports.dont_ask_again_session":
-    "এই সেশনের জন্য আবার জিজ্ঞাসা করবেন না (মানক ওয়েব পরিষেবাগুলি স্বয়ংক্রিয়ভাবে অনুমতি দিন)",
+  "ports.dont_ask_again_session": "এই সেশনের জন্য আবার জিজ্ঞাসা করবেন না (মানক ওয়েব পরিষেবাগুলি স্বয়ংক্রিয়ভাবে অনুমতি দিন)",
   "ports.reset_all_private": "সকলকে প্রাইভেটে রিসেট করুন",
   "ports.reset_all_private_tip": "নিরাপদে সমস্ত পাবলিক পোর্টকে প্রাইভেট মোডে ফিরিয়ে আনুন",
   "ports.keep_private": "ব্যক্তিগত রাখুন",
@@ -2305,8 +2282,7 @@ export const bnBd: TranslationDict = {
   "explorer.add_folder_to_workspace": "কর্মক্ষেত্রে ফোল্ডার যোগ করুন...",
   "explorer.remove_folder_from_workspace": "কর্মক্ষেত্র থেকে ফোল্ডার সরান",
   "explorer.add_folder_title": "কর্মক্ষেত্রে ফোল্ডার যোগ করুন",
-  "explorer.add_folder_desc":
-    "কর্মক্ষেত্রে একটি রুট ফোল্ডার হিসাবে মাউন্ট করার জন্য স্থানীয় ফোল্ডার আপেক্ষিক বা পরম পাথ লিখুন",
+  "explorer.add_folder_desc": "কর্মক্ষেত্রে একটি রুট ফোল্ডার হিসাবে মাউন্ট করার জন্য স্থানীয় ফোল্ডার আপেক্ষিক বা পরম পাথ লিখুন",
   "explorer.folder_path_label": "ফোল্ডার পাথ",
   "explorer.folder_path_placeholder": "যেমন ফ্রন্টএন্ড বা /পাথ/টু/ফোল্ডার",
   "explorer.quick_suggestions": "দ্রুত উপলব্ধ সাবফোল্ডার নির্বাচন করুন:",
@@ -2471,8 +2447,7 @@ export const bnBd: TranslationDict = {
   "guard.logs.copied": "পরিদর্শন লগগুলি ক্লিপবোর্ডে অনুলিপি করা হয়েছে৷",
   "guard.logs.clear": "সাফ লগ",
   "guard.logs.cleared": "কনসোল আউটপুট সাফ করা হয়েছে",
-  "guard.settings.hint":
-    "উন্নত কনফিগারেশন: এক্সটেনশন পাইপলাইন, বাহ্যিক CLI টুল এবং .unirtm.toml ম্যাপিং পরিচালনা করুন।",
+  "guard.settings.hint": "উন্নত কনফিগারেশন: এক্সটেনশন পাইপলাইন, বাহ্যিক CLI টুল এবং .unirtm.toml ম্যাপিং পরিচালনা করুন।",
   "guard.tabs.builtin": "অন্তর্নির্মিত নিয়ম",
   "guard.slots.extensions": "এক্সটেনশন:",
   "guard.slots.check": "চেক করুন:",
@@ -2573,8 +2548,7 @@ export const bnBd: TranslationDict = {
   "git_identity.select_discovered_gpg": "-- একটি আবিষ্কৃত GPG কী নির্বাচন করুন --",
   "git_identity.ssh_agent_ready": "SSH এজেন্ট সক্রিয় করা হয়েছে (স্বয়ংক্রিয়ভাবে পাসওয়ার্ড-মুক্ত)",
   "git_identity.gpg_agent_ready": "GPG এজেন্ট প্রস্তুত",
-  "git_identity.ssh_key_placeholder":
-    "স্বয়ংক্রিয়ভাবে SSH এজেন্ট (পাসওয়ার্ড-মুক্ত পাসথ্রু) ব্যবহার করতে এটি ফাঁকা রাখুন",
+  "git_identity.ssh_key_placeholder": "স্বয়ংক্রিয়ভাবে SSH এজেন্ট (পাসওয়ার্ড-মুক্ত পাসথ্রু) ব্যবহার করতে এটি ফাঁকা রাখুন",
   "git_identity.ssh_key_hint":
     "ফাঁকা রাখা হলে, Git স্বয়ংক্রিয়ভাবে সক্রিয় SSH এজেন্ট এবং সিস্টেম SSH কনফিগারেশনের মাধ্যমে পাসওয়ার্ড-মুক্ত প্রমাণীকরণ সম্পূর্ণ করবে যাতে বারবার ব্যক্তিগত কী পাসওয়ার্ড প্রবেশ করা না হয়।",
   "git_identity.gpg_key_hint":

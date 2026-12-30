@@ -834,8 +834,7 @@ export const faIr: TranslationDict = {
   "marketplace.empty_product_icons": "هیچ تم نماد محصول منطبقی پیدا نشد",
   "marketplace.empty_file_icons": "هیچ تم نماد فایل منطبقی پیدا نشد",
   "marketplace.empty_color_themes": "هیچ تم رنگی منطبقی پیدا نشد",
-  "marketplace.search_product_icons_ph":
-    "تم‌های نماد محصول را در Open VSX جستجو کنید (مثلاً Fluent Icons، Codicons)...",
+  "marketplace.search_product_icons_ph": "تم‌های نماد محصول را در Open VSX جستجو کنید (مثلاً Fluent Icons، Codicons)...",
   "marketplace.search_icons_ph": "جستجوی تم نمادهای فایل در Open VSX (مانند نماد مواد، نمادهای VSCode)...",
   "marketplace.search_themes_ph": "جستجوی تم های رنگی در Open VSX (مانند Dracula، One Dark، Catppuccin)...",
   "marketplace.search_installed_ph": "جستجوی تم های رنگی نصب شده، نمادهای فایل، یا نمادهای محصول...",
@@ -1698,8 +1697,7 @@ export const faIr: TranslationDict = {
   "privilege.scope_title": "محدوده دسترسی",
   "privilege.scope_desc": "به شدت به عملیات درخواستی محدود می شود. داده های داخلی و سیستم دست نخورده و محافظت می شوند.",
   "privilege.safety_title": "ایمنی و شفافیت",
-  "privilege.safety_desc":
-    "اقدامات از اصل حداقل امتیاز، بررسی های ایمنی غیر مخرب و اجرای کاملاً متن باز پیروی می کنند.",
+  "privilege.safety_desc": "اقدامات از اصل حداقل امتیاز، بررسی های ایمنی غیر مخرب و اجرای کاملاً متن باز پیروی می کنند.",
   "privilege.confirm_btn": "اکنون مجوز دهید",
   "privilege.cancel_btn": "لغو کنید",
   "privilege.success_msg": "امتیاز مدیر اعطا شد",
