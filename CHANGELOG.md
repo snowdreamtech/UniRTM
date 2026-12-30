@@ -6,6 +6,132 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.46.0](https://github.com/snowdreamtech/UniRTM/compare/v0.46.0...v0.46.0) (2026-12-30)
+
+
+### 🚀 Features
+
+* **alias:** comprehensive tool alias lifecycle and resolution support ([c5cdd2e](https://github.com/snowdreamtech/UniRTM/commit/c5cdd2ecc467db697f88bbf6550bcbee9e2bd67c))
+* align with template dev and retain unirtm configs ([2c7fc0d](https://github.com/snowdreamtech/UniRTM/commit/2c7fc0de4e0798152efdf6179936bcd2117ff9a7))
+* **cli:** complete universal tool alias resolution across all CLI subcommands ([6075141](https://github.com/snowdreamtech/UniRTM/commit/60751417211bb7c1df9f54a538c939bea5264043))
+* **cli:** resolve tool alias prefix stripping and universal installation matching ([344cd9a](https://github.com/snowdreamtech/UniRTM/commit/344cd9a47bd0fce9bec03af67a75f5ff7f426c4c))
+* **cli:** support tool argument in bin-paths and smart matching in list filter ([aad39f4](https://github.com/snowdreamtech/UniRTM/commit/aad39f43b9bb3459a7a5979e62f61250d43f2300))
+* **config:** refactor environments to multi-file cascading overlays (.unirtm.&lt;env&gt;.toml) ([e6fc4bc](https://github.com/snowdreamtech/UniRTM/commit/e6fc4bc5a7d7fa054a35fe82942e6a68db958513))
+* **config:** support explicit tool alias in tool configuration ([040c7b6](https://github.com/snowdreamtech/UniRTM/commit/040c7b6babd93a3ca9ae0834fdf8d69b1ea3ea6b))
+* **dependabot:** default to monthly interval and skip major auto-merge ([daed794](https://github.com/snowdreamtech/UniRTM/commit/daed794d159444c08ceedb4e199e49bb5ee49d16))
+* **guard:** strictly enforce conventional commits and forbid special headers ([909d00e](https://github.com/snowdreamtech/UniRTM/commit/909d00e8248518bc35a5ee9ca8c09c913938568f))
+* **hook:** add global git hooks support via core.hooksPath ([15d633f](https://github.com/snowdreamtech/UniRTM/commit/15d633f17e1602d247ee1d266bbde72ce30a1a1a))
+* **hook:** ensure git hooks automatically, idempotently and without side effects ([e3db6d7](https://github.com/snowdreamtech/UniRTM/commit/e3db6d725464a230dcd1ca728bf069bfcc5ef7a4))
+* **hook:** seamlessly ensure git hooks across activate, hook-env, and run commands ([99c69ba](https://github.com/snowdreamtech/UniRTM/commit/99c69ba7cec96db1c085c91122db14223ab1425a))
+* **hook:** support subdirectories and custom hooks in git hook auto-configuration ([4ccbf33](https://github.com/snowdreamtech/UniRTM/commit/4ccbf338ce2e9f1332f7ad0b16f3b70c631c34ff))
+* initial release of snowdreamtech project template powered by unirtm ([24e923b](https://github.com/snowdreamtech/UniRTM/commit/24e923b5e147ea84e68241c21d75ab6ef2940f1a))
+* **terminal:** implement binary split tree layout matching VSCode and tmux [speckit] ([b330fac](https://github.com/snowdreamtech/UniRTM/commit/b330fac7b136fa7bc1ed3fc790fdc8c470e8a738))
+* **terminal:** use term.paste for bracketed paste support in context menu [speckit] ([dbf8890](https://github.com/snowdreamtech/UniRTM/commit/dbf8890bb2f037c514050fdb4a0a046c18f4a705))
+* **theme:** align theme marketplace to unified market and installed tabs (Plan A) ([cf29c34](https://github.com/snowdreamtech/UniRTM/commit/cf29c34aa224cb28d87f967ac5e5ee3ad9563135))
+* **theme:** decouple installation lifecycle from appearance configuration ([0718a2f](https://github.com/snowdreamtech/UniRTM/commit/0718a2f61199b31aaac7b0c964a8e4c7e1212291))
+* **toolchain:** isolate heavy CI tools into .unirtm.ci.toml overlay ([f88d680](https://github.com/snowdreamtech/UniRTM/commit/f88d680a0dd9873312c76ae07e441352ef91e08e))
+* **ui:** display notification when git hooks are automatically configured on startup ([c04aa2f](https://github.com/snowdreamtech/UniRTM/commit/c04aa2f9be26ef1b4751f86724343c2b47c86066))
+
+
+### 🐛 Bug Fixes
+
+* **activate:** support tool aliases and prefix stripping in shell activation ([849def3](https://github.com/snowdreamtech/UniRTM/commit/849def3d87a1e842011205cd8f9ceda9b5d4bfc6))
+* **deps:** bump golang.org/x/crypto to v0.58.1-0.20261103070834-3d426ad4de97 to fix GO-2026-5932 ([6807394](https://github.com/snowdreamtech/UniRTM/commit/68073948e88ceec1c13ffaacbcbb373748e8fbc9))
+* **deps:** upgrade dompurify to 3.5.2 in frontend ([49638c5](https://github.com/snowdreamtech/UniRTM/commit/49638c5e404085b9aa0d4b3a585f6fd3391498c4))
+* **devcontainer:** use posix if statement in logging functions to avoid SC2015 ([076cb8c](https://github.com/snowdreamtech/UniRTM/commit/076cb8c8686969f93567963b89238c3c13d4fa97))
+* **frontend:** downgrade typescript to 5.9.3 for vue-tsc compatibility ([40efd57](https://github.com/snowdreamtech/UniRTM/commit/40efd5761b07b9d2be68c75ac91bf58e9554187d))
+* **http:** isolate race contexts to prevent cancelling winner response stream ([54618df](https://github.com/snowdreamtech/UniRTM/commit/54618df5a8a934d305a3e6eeb635449cdb360d16))
+* **provider:** resolve tool binary name for repositories where binary differs from repo name ([7f5df49](https://github.com/snowdreamtech/UniRTM/commit/7f5df4954b6e360b0ae57f35197ce27eee42e93a))
+* resolve cross-platform test assertions and prevent host shell shim hijacking ([7ba76b5](https://github.com/snowdreamtech/UniRTM/commit/7ba76b57f6261120a18f8d81af7bf2975f7fc984))
+* **server:** open only current repo when root is already a git project ([5699a41](https://github.com/snowdreamtech/UniRTM/commit/5699a41d4d37973010ca3119286d4e658a4e1f7a))
+* **server:** remove placeholder 3.2.0 from fallback remote versions ([ced0e88](https://github.com/snowdreamtech/UniRTM/commit/ced0e88d3bcfa810ccb80817705d6a2af931b696))
+* **shim:** allow regenerating existing shims located in shims directory ([52abcaa](https://github.com/snowdreamtech/UniRTM/commit/52abcaadeab84373cdfe84d90d1144c323fe7c5a))
+* **task:** execute shared dependencies once ([e4a2477](https://github.com/snowdreamtech/UniRTM/commit/e4a2477374b0a37cabf76ab377f24cb911237451))
+* **terminal:** align SHELL environment variable with invoked shell path in PTY session ([1959e68](https://github.com/snowdreamtech/UniRTM/commit/1959e68b057aaa613d64a6b33388028712736779))
+* **terminal:** preserve and restore terminal focus on paste and context menu actions [speckit] ([18f08ba](https://github.com/snowdreamtech/UniRTM/commit/18f08baeb7cdedfad48b7a41ed86284a433a7f3d))
+* **test:** skip posix file permission assertion on windows in TestInstallGlobalBridgeScript ([df3cd64](https://github.com/snowdreamtech/UniRTM/commit/df3cd64bc727211d733b9f1f79a852c79ce8b9cb))
+* **test:** stabilize TestFetchLatestRelease_Mock singleflight timing ([b8b55b7](https://github.com/snowdreamtech/UniRTM/commit/b8b55b7f1a4679b04ab675cb6a4222d03c8eeab5))
+* **theme:** ensure correct font MIME types for theme asset serving ([3c105d4](https://github.com/snowdreamtech/UniRTM/commit/3c105d46f70036013c13b5277bda92cc2cd795c2))
+* **updater:** prevent update prompts and checks from corrupting shell eval ([3b9506f](https://github.com/snowdreamtech/UniRTM/commit/3b9506f05d05de8fa71e6bfddb6c4ac30d6470ba))
+* **workbench:** default to root project instead of non-root subfolder ([9d68ba3](https://github.com/snowdreamtech/UniRTM/commit/9d68ba3e5061632e75507aadc020136633d3e44b))
+
+
+### 🛠 Refactoring
+
+* **hook:** rename _UNIRTM_BIN to UNIRTM_BIN in bridge script ([65d3ab4](https://github.com/snowdreamtech/UniRTM/commit/65d3ab45b11ff5ee5c891ac41fa21e1f8bfc3618))
+
+
+### 📖 Documentation
+
+* **unirtm:** fix dead link in unirtm-configuration.md ([4739b04](https://github.com/snowdreamtech/UniRTM/commit/4739b04a552029f057ef2e0699f044f23d7d2fe1))
+* update README with Zero-Footprint MCP architecture and UniRTM workflow ([814ad43](https://github.com/snowdreamtech/UniRTM/commit/814ad438d08f5cb48f4f0a255ca533721f2bb5a8))
+
+
+### ♻️ Miscellaneous Chores
+
+* **deps:** bump dompurify in /docs in the all-dependencies group ([45aeda5](https://github.com/snowdreamtech/UniRTM/commit/45aeda5442d82ce78a029fca4e1aafec83d90b23))
+* **deps:** bump dompurify in /docs in the all-dependencies group ([45c7c7a](https://github.com/snowdreamtech/UniRTM/commit/45c7c7a17105b0029af0eaf03030a99b6d690db6))
+* **deps:** bump postcss in /docs in the all-dependencies group ([bbefbce](https://github.com/snowdreamtech/UniRTM/commit/bbefbcea5cd8adcc50f43efc140eda5e5f3a39ab))
+* **deps:** bump postcss in /docs in the all-dependencies group ([46ee383](https://github.com/snowdreamtech/UniRTM/commit/46ee383d1befeb25ffa1ea0ac7dba59791a0a3fc))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([7f6e0ea](https://github.com/snowdreamtech/UniRTM/commit/7f6e0ea14d29f4ba21aa0dba9b2922ff30190334))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([0241b0f](https://github.com/snowdreamtech/UniRTM/commit/0241b0f6f10e4d6500bfae94e7e78743d99e722a))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([b1536d5](https://github.com/snowdreamtech/UniRTM/commit/b1536d558b54f000fb99749c1e0dbece9deb889a))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([be1fda9](https://github.com/snowdreamtech/UniRTM/commit/be1fda98fe1483fef0997a1cbc3d4675ac61af1d))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([140f19f](https://github.com/snowdreamtech/UniRTM/commit/140f19f2b0600b6b37a98be6bdd557bf0f20166d))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([9ab499c](https://github.com/snowdreamtech/UniRTM/commit/9ab499c85a38402ad43f065d590dff93cb237246))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([9c82837](https://github.com/snowdreamtech/UniRTM/commit/9c828372252d26877fc361fd2e93332e28c4bfc4))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([c4b229a](https://github.com/snowdreamtech/UniRTM/commit/c4b229ac3910a895136e8d7140d536efeff496c6))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([f09c8a6](https://github.com/snowdreamtech/UniRTM/commit/f09c8a61d800fa282c57d30ec28697e3f2ee9d9f))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([887c8dc](https://github.com/snowdreamtech/UniRTM/commit/887c8dcbe8f5ed5d4dd982e4d2ac59e3ef43782d))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([6b41b07](https://github.com/snowdreamtech/UniRTM/commit/6b41b078b24a0495f36f57d307722852f692d0c6))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([3a3aadc](https://github.com/snowdreamtech/UniRTM/commit/3a3aadcb9139001003ade884b98c249ec769d03e))
+* **deps:** bump the all-dependencies group in /frontend with 2 updates ([217642c](https://github.com/snowdreamtech/UniRTM/commit/217642c456a108fd45093c1abb3fb7e52e7c205d))
+* **deps:** bump the all-dependencies group in /frontend with 2 updates ([9b224b8](https://github.com/snowdreamtech/UniRTM/commit/9b224b84c22d804afc363d2b695d35514a3a23d1))
+* **deps:** bump the all-dependencies group in /frontend with 3 updates ([19e91e0](https://github.com/snowdreamtech/UniRTM/commit/19e91e0b94dce4d67e0d0e37d297933aa352605d))
+* **deps:** bump the all-dependencies group in /frontend with 4 updates ([a6b11f9](https://github.com/snowdreamtech/UniRTM/commit/a6b11f9f172404912db3ba0c4c7609d1fc6ddfbf))
+* **deps:** bump the all-dependencies group in /frontend with 4 updates ([1634434](https://github.com/snowdreamtech/UniRTM/commit/163443464d198d5bd1e1b9aff63c30081dfd6fc8))
+* **deps:** bump the all-dependencies group in /frontend with 5 updates ([22031a3](https://github.com/snowdreamtech/UniRTM/commit/22031a3a9688a13c3ff3229e9c9231fdcb0720aa))
+* **deps:** bump the all-dependencies group in /frontend with 5 updates ([0455c19](https://github.com/snowdreamtech/UniRTM/commit/0455c193d59e9c0b6942afbc9cd6da42046ac788))
+* **deps:** bump the all-dependencies group in /frontend with 6 updates ([f984c88](https://github.com/snowdreamtech/UniRTM/commit/f984c88a339cd4683efcf3e4246678e4a6a6c97b))
+* **deps:** bump the all-dependencies group with 2 updates ([978f173](https://github.com/snowdreamtech/UniRTM/commit/978f1737fce715dc142853f6f8e44e0da6ff36b0))
+* **deps:** bump the all-dependencies group with 3 updates ([7026d77](https://github.com/snowdreamtech/UniRTM/commit/7026d77eff7b840484f8f9c14a843ac97cc01b37))
+* **deps:** bump the all-dependencies group with 3 updates ([748532e](https://github.com/snowdreamtech/UniRTM/commit/748532e03dd9d73fa941d15d695bc47254b1871f))
+* **deps:** bump the all-dependencies group with 3 updates ([2d22980](https://github.com/snowdreamtech/UniRTM/commit/2d229802854007afb0861922a109b42daab8e3d7))
+* **deps:** bump the all-dependencies group with 5 updates ([5e4efab](https://github.com/snowdreamtech/UniRTM/commit/5e4efabffa3aed3b7359d3d9db5b0facca64bd3e))
+* **deps:** bump the all-dependencies group with 6 updates ([9a289fe](https://github.com/snowdreamtech/UniRTM/commit/9a289fec134a38449150c05ed0b9c0e01ab166ca))
+* **deps:** bump the all-dependencies group with 6 updates ([52e39fc](https://github.com/snowdreamtech/UniRTM/commit/52e39fc7ac3005fc205e6ed4ee5ad1c87e4fe464))
+* **deps:** bump the all-dependencies group with 6 updates ([8476aeb](https://github.com/snowdreamtech/UniRTM/commit/8476aebbfeb3e049c0a96a6432d53e98a58712f0))
+* **deps:** bump typescript in /frontend in the all-dependencies group ([69243c9](https://github.com/snowdreamtech/UniRTM/commit/69243c973529170ec6e56d2898a2db2c745ae6e6))
+* **deps:** bump vite in /docs in the all-dependencies group ([d82e459](https://github.com/snowdreamtech/UniRTM/commit/d82e4593038f11a664275e1a8a15462d2242098e))
+* **deps:** pin all frontend and docs dependencies to exact versions ([8ab658a](https://github.com/snowdreamtech/UniRTM/commit/8ab658a141c65a9739720a7e539d03629280e93b))
+* **deps:** pin dompurify to exact version ([c32cde7](https://github.com/snowdreamtech/UniRTM/commit/c32cde7fafcdf22fb600a0799ef7088f52c1e240))
+* **deps:** remove commitlint tools and obsolete configs ([1aa1467](https://github.com/snowdreamtech/UniRTM/commit/1aa14677ad6db61d83c2f5eb6c782a51d036d07c))
+* **deps:** sync dependabot config and unirtm toolchain ([5552cf9](https://github.com/snowdreamtech/UniRTM/commit/5552cf9be277a6b168cee3f161b759c582338161))
+* **deps:** sync dependabot config and unirtm toolchain ([6feb16a](https://github.com/snowdreamtech/UniRTM/commit/6feb16a2392181917a9315926cd92a422021c446))
+* **deps:** sync dependabot config and unirtm toolchain ([b670ccb](https://github.com/snowdreamtech/UniRTM/commit/b670ccbd078a7f858c817905799cb43c1dd8eebd))
+* **deps:** sync dependabot config and unirtm toolchain ([395f88e](https://github.com/snowdreamtech/UniRTM/commit/395f88ee87148c6a1ea32365eb38a3f11b0994cc))
+* **deps:** sync dependabot config and unirtm toolchain ([3685ed4](https://github.com/snowdreamtech/UniRTM/commit/3685ed4b8b1b703e6de3843f8d68beab20460b3b))
+* merge upstream/dev into dev ([b7919af](https://github.com/snowdreamtech/UniRTM/commit/b7919afd63f3ce9f89a7eb8f0a151580a470e7b3))
+* merge upstream/dev into dev ([dbd59b7](https://github.com/snowdreamtech/UniRTM/commit/dbd59b72c868bf73f4ca27cbc12e16aeaabe80de))
+* merge upstream/dev into dev ([0520ca2](https://github.com/snowdreamtech/UniRTM/commit/0520ca24c4107ddb32b1969f4dec6c486e1b42ea))
+* release main ([40c50f3](https://github.com/snowdreamtech/UniRTM/commit/40c50f3b6156625aab3e7dac310f2a5cbb96ce44))
+* release main ([01ad6a3](https://github.com/snowdreamtech/UniRTM/commit/01ad6a3152672be9f924d6112a2026828a2da650))
+* release main ([bcdd1c5](https://github.com/snowdreamtech/UniRTM/commit/bcdd1c51280a22763bf3186f55c975f5a2dca532))
+* release main ([e2927ee](https://github.com/snowdreamtech/UniRTM/commit/e2927ee6b0186af23b32c5e683a9b3a6f1518b85))
+* release main ([e157ff4](https://github.com/snowdreamtech/UniRTM/commit/e157ff446e39b46ec6327f238d685d48dedb7f57))
+* release main ([b5ba574](https://github.com/snowdreamtech/UniRTM/commit/b5ba57454b5eff52dc1f87628dd7b045bf088414))
+* release main ([0cb2b76](https://github.com/snowdreamtech/UniRTM/commit/0cb2b76a2ae911e790f0cb2a13e6fbf75a613437))
+* release main ([f98c583](https://github.com/snowdreamtech/UniRTM/commit/f98c58308af7c6aec36d50e713b52fe2b4d7386f))
+* release main ([a8c630c](https://github.com/snowdreamtech/UniRTM/commit/a8c630c330754fdd1e4c8d5332a84adf53d3f7bd))
+* release main ([80422b3](https://github.com/snowdreamtech/UniRTM/commit/80422b3a7cc9968cab27a4d902ae9409083848a9))
+* release main ([72bdaa7](https://github.com/snowdreamtech/UniRTM/commit/72bdaa77106e77ca67751f682df13af72b9c30df))
+* **toolchain:** clean up obsolete runtime environment variables and documentation references ([b3b6f1b](https://github.com/snowdreamtech/UniRTM/commit/b3b6f1be9b820fa4f522cf86af71b721b3412803))
+* **toolchain:** remove unused golang runtime, linters, and migrate shfmt to github ([10188a0](https://github.com/snowdreamtech/UniRTM/commit/10188a077477e79de264a16617f23c69107d0273))
+* **toolchain:** remove unused python runtime, tools, and configuration ([a4b63d4](https://github.com/snowdreamtech/UniRTM/commit/a4b63d4103a59360856a2586bce2bbe52515db2f))
+* **toolchain:** specify alias shfmt for github:mvdan/sh in config ([aef9f07](https://github.com/snowdreamtech/UniRTM/commit/aef9f074abaced3cc51063f4352df19aa6d03220))
+* **toolchain:** upgrade go to 1.27.5 and sync tool versions ([601a906](https://github.com/snowdreamtech/UniRTM/commit/601a90690e2f2597b90f2cca34d9c421187fcecf))
+* **toolchain:** upgrade shellcheck to 0.12.0 and fix POSIX cp flag ([d37ee40](https://github.com/snowdreamtech/UniRTM/commit/d37ee40fb91c12f4fad6d8d4d2ecc0ea053b3a6f))
+
 ## [0.46.0](https://github.com/snowdreamtech/UniRTM/compare/v0.45.0...v0.46.0) (2026-12-30)
 
 
