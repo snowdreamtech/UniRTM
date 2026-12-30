@@ -1585,17 +1585,8 @@ watch(
 // Overflow action menu for installed themes
 const activeMenuThemePkgId = ref<string | null>(null);
 
-function toggleThemeMenu(pkgId: string) {
-  activeMenuThemePkgId.value = activeMenuThemePkgId.value === pkgId ? null : pkgId;
-}
-
 function closeThemeMenu() {
   activeMenuThemePkgId.value = null;
-}
-
-function handleUninstallFromMenu(item: MarketplaceExtension) {
-  closeThemeMenu();
-  onUninstallThemeCard(item);
 }
 
 function handleGlobalClick() {
@@ -2093,22 +2084,6 @@ const isDetailActive = computed(() => {
   return isExtensionActive(activeDetail.value);
 });
 
-async function onApplyDetailTheme(detail: MarketplaceExtensionDetail) {
-  const item: MarketplaceExtension = {
-    namespace: detail.namespace,
-    name: detail.name,
-    displayName: detail.displayName || detail.name,
-    version: detail.version,
-    description: detail.description,
-    downloadCount: detail.downloadCount,
-    averageRating: detail.averageRating,
-    files: detail.files,
-    is_installed: detail.is_installed,
-    package_id: detail.package_id || detail.name,
-  };
-  await onApplyTheme(item);
-}
-
 function onSearchThemes(q?: string) {
   if (activeThemeTypeTab.value === "installed") {
     return;
@@ -2335,113 +2310,6 @@ async function onApplySubProductIconTheme(labelOrId: string) {
     showToast(
       t("marketplace.activated_product_icons", { name: labelOrId }) || `Activated product icon package: ${labelOrId}`,
       "info"
-    );
-  }
-}
-
-async function onApplyTheme(item: MarketplaceExtension) {
-  try {
-    // If local themes list isn't populated yet, fetch first
-    if (colorThemes.value.length <= 4 && iconThemes.value.length <= 2) {
-      await fetchThemes();
-    }
-
-    if (item.is_builtin) {
-      const pkgID = (item.package_id || item.name || "").toLowerCase();
-      if (pkgID.includes("codicon") || item.name.includes("codicon")) {
-        await setActiveTheme(undefined, undefined, undefined, "codicons");
-      } else if (pkgID.includes("seti") || item.name.includes("seti")) {
-        await setActiveTheme(undefined, "seti");
-      } else {
-        await setActiveTheme("default", undefined);
-      }
-      await fetchThemes();
-      const targetName = item.displayName || item.name;
-      feedbackMsg.value = t("marketplace.enabled_theme", { name: targetName }) || `Enabled theme: ${targetName}`;
-      feedbackIsError.value = false;
-      showToast(
-        t("marketplace.enabled_and_applied", { name: targetName }) || `Enabled and applied theme: ${targetName}`,
-        "success"
-      );
-      return;
-    }
-
-    const pkgID = (item.package_id || item.name || "").toLowerCase();
-    const name = item.name.toLowerCase();
-    const fullId = `${item.namespace || ""}.${item.name}`.toLowerCase();
-    const displayName = (item.displayName || "").toLowerCase();
-
-    // Find matching color theme
-    const colorMatch = colorThemes.value.find((c) => {
-      const cPkg = (c.package_id || "").toLowerCase();
-      const cId = c.id.toLowerCase();
-      const cName = c.name.toLowerCase();
-      return (
-        cPkg === pkgID || cPkg === name || cPkg === fullId || cId === pkgID || cId === name || cName === displayName
-      );
-    });
-
-    // Find matching icon theme
-    const iconMatch = iconThemes.value.find((i) => {
-      const iPkg = (i.package_id || "").toLowerCase();
-      const iId = i.id.toLowerCase();
-      const iName = i.name.toLowerCase();
-      return (
-        iPkg === pkgID || iPkg === name || iPkg === fullId || iId === pkgID || iId === name || iName === displayName
-      );
-    });
-
-    // Find matching product icon theme
-    const productMatch = productIconThemes.value.find((p) => {
-      const pPkg = (p.package_id || "").toLowerCase();
-      const pId = p.id.toLowerCase();
-      const pName = p.name.toLowerCase();
-      return (
-        pPkg === pkgID || pPkg === name || pPkg === fullId || pId === pkgID || pId === name || pName === displayName
-      );
-    });
-
-    const targetType = getCardDisplayType(item);
-
-    if (targetType === "product_icon") {
-      if (productMatch) {
-        await setActiveTheme(undefined, undefined, undefined, productMatch.id);
-      } else {
-        await setActiveTheme(undefined, undefined, undefined, item.name);
-      }
-    } else if (targetType === "icon") {
-      if (iconMatch) {
-        await setActiveTheme(undefined, iconMatch.id);
-      } else {
-        await setActiveTheme(undefined, item.name);
-      }
-    } else {
-      if (colorMatch) {
-        await setActiveTheme(colorMatch.id, undefined);
-      } else {
-        await setActiveTheme(item.name, undefined);
-      }
-    }
-
-    // Refresh themes so all UI states sync
-    await fetchThemes();
-
-    const targetName = item.displayName || item.name;
-    feedbackMsg.value = t("marketplace.enabled_theme", { name: targetName }) || `Enabled theme: ${targetName}`;
-    feedbackIsError.value = false;
-    showToast(
-      t("marketplace.enabled_and_applied", { name: targetName }) || `Enabled and applied theme: ${targetName}`,
-      "success"
-    );
-  } catch (err: any) {
-    feedbackMsg.value =
-      t("marketplace.activate_failed", { error: err.message || err }) ||
-      `Failed to activate theme: ${err.message || err}`;
-    feedbackIsError.value = true;
-    showToast(
-      t("marketplace.activate_failed", { error: err.message || err }) ||
-        `Failed to activate theme: ${err.message || err}`,
-      "error"
     );
   }
 }

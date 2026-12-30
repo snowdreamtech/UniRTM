@@ -5,16 +5,17 @@ export default {
 </script>
 
 <script setup lang="ts">
+import { computed } from "vue";
 import type { TerminalLayoutNode, TerminalSession } from "../../composables/useTerminalSessions";
-import type { ActiveProcessInfo } from "../../composables/useTerminalProcessWatcher";
+import type { DetectedProcessInfo } from "../../composables/useTerminalProcessWatcher";
 import XTerminalPane from "./XTerminalPane.vue";
 import { t } from "../../i18n";
 
-defineProps<{
+const props = defineProps<{
   node: TerminalLayoutNode;
   session: TerminalSession;
   activePaneId: string;
-  getActiveProcess: (paneId: string) => ActiveProcessInfo | undefined;
+  getActiveProcess: (paneId: string) => DetectedProcessInfo | null | undefined;
 }>();
 
 const emit = defineEmits<{
@@ -22,6 +23,11 @@ const emit = defineEmits<{
   (e: "splitPane", direction: "vertical" | "horizontal", paneId: string): void;
   (e: "closePane", paneId: string): void;
 }>();
+
+const paneNode = computed(() => (props.node.type === "pane" ? props.node : null));
+const currentPane = computed(() =>
+  paneNode.value ? props.session.panes.find((p) => p.id === paneNode.value!.paneId) : undefined
+);
 </script>
 
 <template>
@@ -57,36 +63,34 @@ const emit = defineEmits<{
 
   <!-- Terminal Leaf Pane -->
   <div
-    v-else-if="node.type === 'pane' && session.panes.find((p) => p.id === node.paneId)"
+    v-else-if="paneNode && currentPane"
     class="terminal-pane"
     :class="{
-      active: node.paneId === activePaneId,
+      active: paneNode.paneId === activePaneId,
       'is-split': (session.panes.length || 0) > 1,
     }"
-    @click="emit('setActivePane', node.paneId)"
+    @click="emit('setActivePane', paneNode.paneId)"
   >
     <!-- Pane Top Header / Status Banner -->
     <div class="terminal-pane-banner">
       <div class="pane-banner-left">
         <span class="term-status-dot"></span>
         <span
-          v-if="getActiveProcess(node.paneId)"
+          v-if="getActiveProcess(paneNode.paneId)"
           class="term-process-badge"
           :style="{
-            backgroundColor: `${getActiveProcess(node.paneId)?.color}25`,
-            color: getActiveProcess(node.paneId)?.color,
-            borderColor: `${getActiveProcess(node.paneId)?.color}60`,
+            backgroundColor: `${getActiveProcess(paneNode.paneId)?.color}25`,
+            color: getActiveProcess(paneNode.paneId)?.color,
+            borderColor: `${getActiveProcess(paneNode.paneId)?.color}60`,
           }"
-          :title="`Running: ${getActiveProcess(node.paneId)?.name}`"
+          :title="`Running: ${getActiveProcess(paneNode.paneId)?.name}`"
         >
-          {{ getActiveProcess(node.paneId)?.name }}
+          {{ getActiveProcess(paneNode.paneId)?.name }}
         </span>
         <span class="term-shell-info font-mono">
-          {{ session.panes.find((p) => p.id === node.paneId)?.shellName }}
+          {{ currentPane.shellName }}
         </span>
-        <span class="term-shell-path font-mono">
-          ({{ session.panes.find((p) => p.id === node.paneId)?.shellPath }})
-        </span>
+        <span class="term-shell-path font-mono"> ({{ currentPane.shellPath }}) </span>
         <span v-if="(session.panes.length || 0) > 1" class="term-split-pill">
           {{
             session.splitDirection === "vertical"
@@ -100,7 +104,7 @@ const emit = defineEmits<{
         <button
           class="pane-banner-btn"
           :title="t('terminal.split_horizontal') || 'Split Terminal Horizontally'"
-          @click.stop="emit('splitPane', 'horizontal', node.paneId)"
+          @click.stop="emit('splitPane', 'horizontal', paneNode.paneId)"
         >
           <svg
             viewBox="0 0 16 16"
@@ -121,7 +125,7 @@ const emit = defineEmits<{
         <button
           class="pane-banner-btn"
           :title="t('terminal.split_vertical') || 'Split Terminal Vertically'"
-          @click.stop="emit('splitPane', 'vertical', node.paneId)"
+          @click.stop="emit('splitPane', 'vertical', paneNode.paneId)"
         >
           <svg
             viewBox="0 0 16 16"
@@ -143,7 +147,7 @@ const emit = defineEmits<{
           v-if="(session.panes.length || 0) > 1"
           class="pane-close-btn"
           :title="t('terminal.kill_terminal') || 'Kill Terminal'"
-          @click.stop="emit('closePane', node.paneId)"
+          @click.stop="emit('closePane', paneNode.paneId)"
         >
           <svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" />
@@ -155,11 +159,11 @@ const emit = defineEmits<{
     <!-- Pane Screen Output and Interactive xterm.js PTY Canvas -->
     <div class="terminal-screen">
       <XTerminalPane
-        :pane-id="node.paneId"
-        :shell-name="session.panes.find((p) => p.id === node.paneId)?.shellName || 'bash'"
-        :shell-path="session.panes.find((p) => p.id === node.paneId)?.shellPath || '/bin/bash'"
-        :is-active="node.paneId === activePaneId"
-        @focus="emit('setActivePane', node.paneId)"
+        :pane-id="paneNode.paneId"
+        :shell-name="currentPane.shellName || 'bash'"
+        :shell-path="currentPane.shellPath || '/bin/bash'"
+        :is-active="paneNode.paneId === activePaneId"
+        @focus="emit('setActivePane', paneNode.paneId)"
       />
     </div>
   </div>

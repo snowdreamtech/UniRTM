@@ -575,7 +575,6 @@ import { useToast } from "../../composables/useToast";
 import { useTerminal, TerminalItem } from "../../composables/useTerminal";
 import { useTerminalSessions, TerminalLayoutNode } from "../../composables/useTerminalSessions";
 
-const XTerminalPane = defineAsyncComponent(() => import("../terminal/XTerminalPane.vue"));
 const TerminalSplitNode = defineAsyncComponent(() => import("../terminal/TerminalSplitNode.vue"));
 const PortsPanelView = defineAsyncComponent(() => import("../ports/PortsPanelView.vue"));
 
